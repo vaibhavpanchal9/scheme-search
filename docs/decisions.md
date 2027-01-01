@@ -590,3 +590,46 @@ the words of such windows in all texts found it.
 
 Each part has one heading of its own. Only on this page a part has more, and all of them belong to the
 windows or to the button. So every further heading inside a part is left out. No other text changes.
+
+## 2027-01-01 (26): the name of a place may stay in a question
+
+Written before the first question. The rule is Vaibhav's. It adds to SPEC.md section 5 and to entry (16).
+
+The name of a state or a place counts as an ordinary word. It may stay in a question, even if it is in
+the title. Reason: people say where they live, and it sets two similar schemes apart.
+
+The tool flags such a word like every word of the title. The writer keeps it with `k`, and it stands in
+the column `note`. So the log can later count these questions too. Four words in a row from the
+document are still a copy, also if one of them is a place.
+
+## 2027-01-01 (27): the pairs are decided, and how the list of schemes is made
+
+**The pairs.** By the rule of entry (24), Claude Code proposed 12 cases, and Vaibhav decided each one.
+
+- Together: "Kanyashree Prakalpa", the official page and the article. Same name, same state, same two
+  payments.
+- Apart, because the one is a part of the other: PM Awas Yojana and PM Gramin Awas Yojana. The
+  disability pension and the National Social Assistance Scheme. The immunization page of Uttarakhand
+  and the Universal Immunisation Programme.
+- Apart, because a new scheme replaced the old one or took it in: Swarna Jayanti Shahari Rozgar Yojana
+  and Deen Dayal Upadhyaya Antyodaya Yojana, which was the most doubtful case. Rashtriya Madhyamik
+  Shiksha Abhiyan and the National Education Mission. Rashtriya Swasthya Bima Yojana and Ayushman
+  Bharat.
+- Apart, because they are different schemes: PM Garib Kalyan Yojana and PM Garib Kalyan Anna Yojana.
+  Kishori Shakti Yojana and Sabla. Jal Jeevan Mission and Jal Shakti Abhiyan. Foster care in Goa and
+  the Integrated Child Protection Scheme. Wells in Gujarat and the SC, ST Sub-Plan of Andhra Pradesh.
+
+What was compared: all titles, short forms and openings, and the sentences about renaming, replacing or
+merging. Nobody read all texts in full. So a pair can be missing.
+
+**What this means for the scores.** Only the documents of a question's own scheme count as right. If a
+search finds the bigger scheme and not its part, it counts as wrong. SPEC.md section 5 asks for a
+detail in each question that sets the scheme apart.
+
+**The files**, written by `schemesearch/schemes.py`:
+
+- `data/schemes.tsv`: one line for each document, sorted by scheme_id, the document that gives the id
+  first.
+- `questions/order.md`: all schemes, sorted by scheme_id and then shuffled by Python's
+  `random.Random(20270101)`. Articles that describe no single scheme, such as "Pensions in India", are
+  in the list too. They are skipped by the rule of the guide, with the reason written down.
