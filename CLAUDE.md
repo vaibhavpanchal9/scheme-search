@@ -47,6 +47,12 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 .venv/bin/python -m schemesearch.corpus                  # cache/ -> data/, no network
 ```
 
+```
+.venv/bin/python -m schemesearch.cli "a question"        # search, with BM25 or the titles alone
+```
+
+**Show no search result on the real documents** before the questions are frozen (log entry 11).
+
 Only `fetch_wikipedia.py` may use the network. A test holds that.
 
 ```
@@ -70,4 +76,7 @@ Only `fetch_wikipedia.py` may use the network. A test holds that.
 - Stage 1 (the Wikipedia articles, the pilot pages): done on 1 January 2027. The counts are in
   `data/manifest.json`. All three pilot pages can be read.
 - Stage 1b (the official pages, the pairs, the passages, the freeze): waits for the saved pages.
+- Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
+  code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
+  log entry (11).
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
