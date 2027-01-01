@@ -525,3 +525,57 @@ for faults with axe, and uses the page with the keyboard alone.
 Entry (20) leaves small words unmarked. The first look at the page showed a result without any mark: it
 was found only through "with" and "a". A visitor cannot see why it is there. So if a passage holds no
 other word of the question, its small words are marked after all.
+
+## 2027-01-01 (22): the saved pages, and five names that did not fit
+
+Vaibhav saved 75 pages: the places 1 to 5 in all 15 categories. All of them can be read.
+
+In 5 files the short name did not fit the scheme inside. They are renamed by the scheme inside. Category
+and number stay, and the files themselves do not change.
+
+| Name before | Name now |
+|---|---|
+| `banking_4_mahila-samruddhi-yojana` | `banking_4_loan-foreign-study` |
+| `business_2_term-loan-gskvn` | `business_2_virasat-ka-samvardhan` |
+| `business_3_micro-finance-shg` | `business_3_meghalaya-sericulture-weaving` |
+| `business_4_swayam-saksham-yojana` | `business_4_mahila-samruddhi-yojana` |
+| `social_3_tuition-sahay-yojana` | `social_3_virasat-ka-samvardhan` |
+
+A sixth one, `science_1`, was called `sukhatme-award-statistics` and held "Market Development
+Assistance". Vaibhav had renamed it himself before.
+
+**What this means.** At these 6 places the saved page may not be the one that the site showed there. So
+"the first 5 schemes of each category" may be wrong at up to 6 of 75 places. The README will say so. No
+page was chosen by its content. For the test this does no harm: a question belongs to a scheme, and not
+to a place in a list of the site.
+
+## 2027-01-01 (23): how data/official.jsonl is built
+
+Written before its code, `schemesearch/official.py`.
+
+- One line for each scheme: `doc_id`, `source` ("official"), `title`, `url`, `saved_on`, `text`. The
+  doc_id is "official-" and the last part of the address.
+- The text is the seven parts of entry (8), in the order of the page, each with its own heading.
+  Nothing is reworded or left out. Only what entry (8) names is not taken: menus, links, small windows.
+- A page that was saved more than once counts once, by its address. The first saving gives the date. If
+  two savings of one address have different texts, the script stops.
+- The manifest names every saved file with its sha256, address, date, category and number, also the ones
+  that count only once. So anyone who has the files can check them. The files stay out of git.
+- The manifest also marks the pages that offer a second way to apply, whose steps are missing
+  (entry 15).
+- `data/ATTRIBUTION.md` names the source, its copyright policy and the dates.
+
+## 2027-01-01 (24): which documents belong to one scheme
+
+Written before the pairs are looked for. The rule is Vaibhav's:
+
+- Two documents belong together only if they describe the same scheme: under the same name, a short form,
+  or an earlier name.
+- A part of a bigger scheme is a scheme of its own. So is the same kind of help in another state.
+- Pairs are looked for between the two sources, and also inside Wikipedia.
+
+Claude Code compares titles, short forms, earlier names and the opening of the texts, and proposes the
+pairs. Vaibhav decides each one. No search of this project is used for it.
+
+`data/schemes.tsv` then has one line for each document. The `scheme_id` is the doc_id of the scheme's
+official page, or else of its first article.
