@@ -123,10 +123,12 @@ Checks that put faults into the code run with the network blocked.
   entries (22) to (28). 282 documents, 281 schemes. **They are frozen: nothing in `data/` and no line of
   `questions/order.md` changes any more.** A test compares them with entry (28).
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
-  code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
-  log entries (11) and (12).
+  code is done on 1 January 2027. The choices are in the log entries (11) and (12).
+- The 30 dev questions are frozen, and dev is scored, since 1 January 2027: log entries (31) to (34).
+  **`questions/dev.tsv` does not change any more.** Vaibhav sees nothing of the results yet (33).
 - Stage 3 (meaning search): the vectors of all passages are in `artifacts/` since 1 January 2027, log
-  entries (13) and (29). The vectors of the questions wait for the freeze of `dev.tsv`.
+  entries (13) and (29). Those of the dev questions too (34). Those of the test questions wait for the
+  log entry of SPEC.md section 7.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on

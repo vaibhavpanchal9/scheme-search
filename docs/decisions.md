@@ -748,3 +748,30 @@ writes other questions. So until the sha256 of `questions/test.tsv` stands in th
   them again, and prints only "the same" or "DIFFERENT".
 - The log names the chosen setting, which is only the length of the passages and whether the title is
   added. It does not say how any method did.
+
+## 2027-01-01 (34): dev is scored, and the setting is chosen
+
+Done after the freeze of entry (32) was committed and pushed. The vectors of the 30 questions were made by
+the way of entry (13). Then all four settings were scored by entry (17).
+
+The chosen setting: `passages_300_title`. It is the one that choice 7 of entry (11) gives, and it counts for all
+methods. Nothing else is tuned. By entry (33) this entry says nothing about how any method did.
+
+| File | sha256 |
+|---|---|
+| `artifacts/questions_dev.npy` | `80efd79591f4d8e6bd1196da6185865941f703756d96b458ac9b0390c2aa100f` |
+| `results/dev_choice.json` | `3eb37000390f91d38b35b586dcf706ae76c365539b5b1b6b46a6c6e4ab562329` |
+| `results/dev_passages_150.json` | `3bf644103aa313da9cee6acebf30adcc751e77e45b1b7b61326e8538b2000db4` |
+| `results/dev_passages_150_title.json` | `0b2cc25b63339ee10474f1b93e715455258124d4dedf61d80e7091af01d7b470` |
+| `results/dev_passages_300.json` | `098402c43d6a6f76438bf4c373e5dd88472944447432a475626809e2a4377535` |
+| `results/dev_passages_300_title.json` | `b1d092f18c5cddc3c36848efe071b43ec2effd73943ac16250c62bd781251e7e` |
+| `results/dev_tables.md` | `8a23f9dec322c34865fadbb80f9c9ffeb772a96f1ef2799a8cff182a81379d88` |
+
+Checked, each with "yes" or "no" as the only answer:
+
+- `evaluate.py check` computed all result files again. They are the same.
+- A second program, written separately, scored dev too. It shares only the cut passages and the saved
+  vectors with the first one. For every question, method and setting it finds the same place of the right
+  scheme and the same top 10, and by the rule it chooses the same setting.
+- The vectors of the 30 questions were made a second time, with the average made by hand. No number
+  differs by 0.000001 or more.

@@ -5,6 +5,8 @@ import pytest
 
 from schemesearch import corpus, dense, embed
 from schemesearch.chunk import SETTINGS, cut, name_of
+from schemesearch.folders import Folders
+from schemesearch.questions import read_questions, read_schemes
 
 
 @pytest.mark.parametrize(("limit", "with_title"), SETTINGS)
@@ -13,6 +15,15 @@ def test_the_vectors_are_unchanged_and_made_from_the_frozen_passages(limit, with
     # load() compares the sha256 of the file and of the texts, and stops if one is different.
     vectors = dense.load(name_of(limit, with_title), [embed.for_passage(p) for p in passages])
     assert vectors.shape == (len(passages), 384) and vectors.dtype == np.float32
+    assert np.allclose(np.linalg.norm(vectors, axis=1), 1, atol=1e-5)
+
+
+def test_the_vectors_of_the_dev_questions_are_made_from_the_frozen_questions():
+    folders = Folders()
+    questions = read_questions(folders.part("dev"), read_schemes(folders.schemes))
+    texts = [embed.for_question(q["question"]) for q in questions]
+    vectors = dense.load("questions_dev", texts)
+    assert vectors.shape == (30, 384) and vectors.dtype == np.float32
     assert np.allclose(np.linalg.norm(vectors, axis=1), 1, atol=1e-5)
 
 

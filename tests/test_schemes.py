@@ -78,6 +78,18 @@ def test_the_order_names_every_scheme_once():
             ("data/wiki.jsonl", "data/official.jsonl", "data/schemes.tsv", "questions/order.md"),
         ),
         ("the 30 dev questions are frozen", ("questions/dev.tsv",)),
+        (
+            "dev is scored, and the setting is chosen",
+            (
+                "artifacts/questions_dev.npy",
+                "results/dev_choice.json",
+                "results/dev_passages_150.json",
+                "results/dev_passages_150_title.json",
+                "results/dev_passages_300.json",
+                "results/dev_passages_300_title.json",
+                "results/dev_tables.md",
+            ),
+        ),
     ],
 )
 def test_the_frozen_files_are_the_ones_that_the_log_names(heading, paths):

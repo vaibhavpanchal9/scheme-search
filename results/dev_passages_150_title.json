@@ -1,0 +1,6092 @@
+{
+ "part": "dev",
+ "setting": {
+  "name": "passages_150_title",
+  "words": 150,
+  "with_title": true
+ },
+ "made_from": {
+  "data/wiki.jsonl": "e23b93302852ef2e892d54ae4dbbb790662b0c43966c382c19e12946a74cb6bd",
+  "data/official.jsonl": "a7378f9ba94b27ffaf715e08a39d04a5898dc1afb63cca9d99309c695799840c",
+  "data/schemes.tsv": "3f5453139b1c22f10ed7ec3c3ca7508f34b3669543d5ce16563ccd27001f8ff6",
+  "questions/dev.tsv": "d0d63c77a3e180ed1d6b136b493a736e8d50946f26ffd8b211c520a9bbd39a71",
+  "artifacts/passages_150_title.npy": "36831886c281288e3e5d32a284d8b8b5dbd3047b2a1fd71ba2dae7dd62dfc354",
+  "artifacts/questions_dev.npy": "80efd79591f4d8e6bd1196da6185865941f703756d96b458ac9b0390c2aa100f"
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20270101
+ },
+ "each_number_is": [
+  "value",
+  "low end of the 95% range",
+  "high end"
+ ],
+ "questions": 30,
+ "documents": 282,
+ "passages": 1715,
+ "methods": {
+  "title": {
+   "recall@1": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "recall@5": [
+    0.033333,
+    0.0,
+    0.1
+   ],
+   "recall@10": [
+    0.033333,
+    0.0,
+    0.1
+   ],
+   "mrr@10": [
+    0.008333,
+    0.0,
+    0.025
+   ]
+  },
+  "bm25": {
+   "recall@1": [
+    0.266667,
+    0.1,
+    0.433333
+   ],
+   "recall@5": [
+    0.533333,
+    0.366667,
+    0.7
+   ],
+   "recall@10": [
+    0.633333,
+    0.466667,
+    0.8
+   ],
+   "mrr@10": [
+    0.365966,
+    0.224851,
+    0.514339
+   ]
+  },
+  "meaning": {
+   "recall@1": [
+    0.2,
+    0.066667,
+    0.366667
+   ],
+   "recall@5": [
+    0.466667,
+    0.3,
+    0.633333
+   ],
+   "recall@10": [
+    0.6,
+    0.433333,
+    0.766667
+   ],
+   "mrr@10": [
+    0.318135,
+    0.1873,
+    0.461433
+   ]
+  },
+  "hybrid": {
+   "recall@1": [
+    0.3,
+    0.133333,
+    0.466667
+   ],
+   "recall@5": [
+    0.6,
+    0.433333,
+    0.766667
+   ],
+   "recall@10": [
+    0.7,
+    0.533333,
+    0.866667
+   ],
+   "mrr@10": [
+    0.426243,
+    0.28444,
+    0.574659
+   ]
+  }
+ },
+ "differences": [
+  {
+   "first": "meaning",
+   "second": "bm25",
+   "difference": {
+    "recall@1": [
+     -0.066667,
+     -0.266667,
+     0.1
+    ],
+    "recall@5": [
+     -0.066667,
+     -0.3,
+     0.166667
+    ],
+    "recall@10": [
+     -0.033333,
+     -0.233333,
+     0.166667
+    ],
+    "mrr@10": [
+     -0.047831,
+     -0.214366,
+     0.123797
+    ]
+   }
+  },
+  {
+   "first": "hybrid",
+   "second": "bm25",
+   "difference": {
+    "recall@1": [
+     0.033333,
+     -0.1,
+     0.166667
+    ],
+    "recall@5": [
+     0.066667,
+     -0.1,
+     0.233333
+    ],
+    "recall@10": [
+     0.066667,
+     -0.1,
+     0.233333
+    ],
+    "mrr@10": [
+     0.060278,
+     -0.059265,
+     0.169352
+    ]
+   }
+  },
+  {
+   "first": "hybrid",
+   "second": "meaning",
+   "difference": {
+    "recall@1": [
+     0.1,
+     -0.066667,
+     0.266667
+    ],
+    "recall@5": [
+     0.133333,
+     -0.066667,
+     0.333333
+    ],
+    "recall@10": [
+     0.1,
+     -0.033333,
+     0.233333
+    ],
+    "mrr@10": [
+     0.108108,
+     -0.029273,
+     0.242783
+    ]
+   }
+  }
+ ],
+ "by_source_alone": {
+  "wikipedia": {
+   "questions": 21,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.047619,
+      0.0,
+      0.142857
+     ],
+     "recall@10": [
+      0.047619,
+      0.0,
+      0.142857
+     ],
+     "mrr@10": [
+      0.015873,
+      0.0,
+      0.047619
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.238095,
+      0.095238,
+      0.428571
+     ],
+     "recall@5": [
+      0.428571,
+      0.238095,
+      0.620238
+     ],
+     "recall@10": [
+      0.619048,
+      0.380952,
+      0.809524
+     ],
+     "mrr@10": [
+      0.343386,
+      0.181481,
+      0.522778
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.285714,
+      0.095238,
+      0.47619
+     ],
+     "recall@5": [
+      0.52381,
+      0.333333,
+      0.714286
+     ],
+     "recall@10": [
+      0.714286,
+      0.52381,
+      0.904762
+     ],
+     "mrr@10": [
+      0.402494,
+      0.235544,
+      0.581066
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.428571,
+      0.238095,
+      0.619048
+     ],
+     "recall@5": [
+      0.571429,
+      0.380952,
+      0.761905
+     ],
+     "recall@10": [
+      0.714286,
+      0.52381,
+      0.904762
+     ],
+     "mrr@10": [
+      0.496429,
+      0.30754,
+      0.690476
+     ]
+    }
+   }
+  },
+  "official": {
+   "questions": 9,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@10": [
+      0.111111,
+      0.0,
+      0.333333
+     ],
+     "mrr@10": [
+      0.015873,
+      0.0,
+      0.047619
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.555556,
+      0.222222,
+      0.888889
+     ],
+     "recall@5": [
+      0.777778,
+      0.444444,
+      1.0
+     ],
+     "recall@10": [
+      0.888889,
+      0.666667,
+      1.0
+     ],
+     "mrr@10": [
+      0.659259,
+      0.388889,
+      0.9
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.333333,
+      0.0,
+      0.666667
+     ],
+     "recall@5": [
+      0.666667,
+      0.333333,
+      0.888889
+     ],
+     "recall@10": [
+      0.777778,
+      0.444444,
+      1.0
+     ],
+     "mrr@10": [
+      0.451235,
+      0.191358,
+      0.722222
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.333333,
+      0.0,
+      0.666667
+     ],
+     "recall@5": [
+      0.777778,
+      0.444444,
+      1.0
+     ],
+     "recall@10": [
+      0.888889,
+      0.666667,
+      1.0
+     ],
+     "mrr@10": [
+      0.550926,
+      0.324074,
+      0.777778
+     ]
+    }
+   }
+  }
+ },
+ "by_language": {
+  "en": {
+   "questions": 20,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.05,
+      0.0,
+      0.15
+     ],
+     "recall@10": [
+      0.05,
+      0.0,
+      0.15
+     ],
+     "mrr@10": [
+      0.0125,
+      0.0,
+      0.0375
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.3,
+      0.1,
+      0.5
+     ],
+     "recall@5": [
+      0.5,
+      0.3,
+      0.7
+     ],
+     "recall@10": [
+      0.55,
+      0.35,
+      0.75
+     ],
+     "mrr@10": [
+      0.360476,
+      0.18381,
+      0.55431
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.3,
+      0.1,
+      0.5
+     ],
+     "recall@5": [
+      0.6,
+      0.4,
+      0.8
+     ],
+     "recall@10": [
+      0.65,
+      0.45,
+      0.85
+     ],
+     "mrr@10": [
+      0.40881,
+      0.235119,
+      0.595833
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.3,
+      0.1,
+      0.5
+     ],
+     "recall@5": [
+      0.55,
+      0.35,
+      0.75
+     ],
+     "recall@10": [
+      0.7,
+      0.5,
+      0.9
+     ],
+     "mrr@10": [
+      0.412698,
+      0.240542,
+      0.599286
+     ]
+    }
+   }
+  },
+  "hinglish": {
+   "questions": 10,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@10": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mrr@10": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.2,
+      0.0,
+      0.5
+     ],
+     "recall@5": [
+      0.6,
+      0.3,
+      0.9
+     ],
+     "recall@10": [
+      0.8,
+      0.5,
+      1.0
+     ],
+     "mrr@10": [
+      0.376944,
+      0.171389,
+      0.606944
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.2,
+      0.0,
+      0.5
+     ],
+     "recall@10": [
+      0.5,
+      0.2,
+      0.8
+     ],
+     "mrr@10": [
+      0.136786,
+      0.0325,
+      0.26
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.3,
+      0.0,
+      0.6
+     ],
+     "recall@5": [
+      0.7,
+      0.4,
+      1.0
+     ],
+     "recall@10": [
+      0.7,
+      0.4,
+      1.0
+     ],
+     "mrr@10": [
+      0.453333,
+      0.216667,
+      0.7
+     ]
+    }
+   }
+  }
+ },
+ "first_right_document_is": {
+  "title": {
+   "wikipedia": [
+    0.033333,
+    0.0,
+    0.1
+   ],
+   "official": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "not in the top 10": [
+    0.966667,
+    0.9,
+    1.0
+   ]
+  },
+  "bm25": {
+   "wikipedia": [
+    0.4,
+    0.233333,
+    0.566667
+   ],
+   "official": [
+    0.233333,
+    0.1,
+    0.4
+   ],
+   "not in the top 10": [
+    0.366667,
+    0.2,
+    0.533333
+   ]
+  },
+  "meaning": {
+   "wikipedia": [
+    0.4,
+    0.233333,
+    0.566667
+   ],
+   "official": [
+    0.2,
+    0.066667,
+    0.366667
+   ],
+   "not in the top 10": [
+    0.4,
+    0.233333,
+    0.566667
+   ]
+  },
+  "hybrid": {
+   "wikipedia": [
+    0.466667,
+    0.3,
+    0.633333
+   ],
+   "official": [
+    0.233333,
+    0.1,
+    0.4
+   ],
+   "not in the top 10": [
+    0.3,
+    0.133333,
+    0.466667
+   ]
+  }
+ },
+ "by_question": [
+  {
+   "id": "q002",
+   "question": "We have lived in our village house for three generations but have no paper to show it is ours. I heard a drone will measure the homes, how do I get proof?",
+   "lang": "en",
+   "scheme_id": "wiki-68533102",
+   "right": [
+    "wiki-68533102"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-ptpapmh",
+       5.950117
+      ],
+      [
+       "wiki-77435167",
+       5.474608
+      ],
+      [
+       "official-tssad",
+       5.284604
+      ],
+      [
+       "official-sfsa",
+       4.912312
+      ],
+      [
+       "official-nattfeivtaed",
+       4.895369
+      ],
+      [
+       "wiki-39595000",
+       4.517873
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       3.995937
+      ],
+      [
+       "official-atwtctc",
+       3.878638
+      ],
+      [
+       "official-itg",
+       3.604176
+      ],
+      [
+       "wiki-51397340",
+       3.476038
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "official-wbkanyashree",
+       27.379231
+      ],
+      [
+       "wiki-44620322",
+       22.411672
+      ],
+      [
+       "official-sfsa",
+       20.033733
+      ],
+      [
+       "official-flftcp",
+       19.743507
+      ],
+      [
+       "official-msp",
+       18.790003
+      ],
+      [
+       "wiki-64462283",
+       17.85492
+      ],
+      [
+       "official-1pmy",
+       17.795822
+      ],
+      [
+       "official-svayhr",
+       17.476695
+      ],
+      [
+       "official-tssad",
+       17.360214
+      ],
+      [
+       "official-mpmgarssc",
+       16.851313
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-1pmy",
+       0.831735
+      ],
+      [
+       "wiki-22899601",
+       0.828159
+      ],
+      [
+       "official-pduaydcw",
+       0.826091
+      ],
+      [
+       "official-pm-vikas",
+       0.822929
+      ],
+      [
+       "official-pcardbpt",
+       0.822833
+      ],
+      [
+       "wiki-46661517",
+       0.821752
+      ],
+      [
+       "official-cmhisn",
+       0.821416
+      ],
+      [
+       "wiki-47676374",
+       0.819793
+      ],
+      [
+       "official-snas",
+       0.818581
+      ],
+      [
+       "official-fcsv",
+       0.816869
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "official-1pmy",
+       0.031319
+      ],
+      [
+       "official-wbkanyashree",
+       0.028893
+      ],
+      [
+       "official-msp",
+       0.028372
+      ],
+      [
+       "official-sfsa",
+       0.026626
+      ],
+      [
+       "official-mgpny",
+       0.026547
+      ],
+      [
+       "wiki-46661517",
+       0.026263
+      ],
+      [
+       "official-tssad",
+       0.026121
+      ],
+      [
+       "official-flftcp",
+       0.025726
+      ],
+      [
+       "official-scsp-ewscf",
+       0.024954
+      ],
+      [
+       "official-pcardbpt",
+       0.02473
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q003",
+   "question": "Bhai Gujarat mein 2 hectare mein aam aur chiku ka bagicha lagana hai, paudhe bahut mehnge hain. Sarkar kitna kharcha deti hai?",
+   "lang": "hinglish",
+   "scheme_id": "official-ptpapmh",
+   "right": [
+    "official-ptpapmh"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-pm-vikas",
+       4.996639
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-ptpapmh",
+       14.076342
+      ],
+      [
+       "official-pm-vikas",
+       12.502759
+      ],
+      [
+       "wiki-53651539",
+       12.418348
+      ],
+      [
+       "official-apvcrrm",
+       11.401203
+      ],
+      [
+       "official-cdpnerec",
+       7.828514
+      ],
+      [
+       "wiki-49473880",
+       7.321639
+      ],
+      [
+       "official-uasebcote",
+       6.302963
+      ],
+      [
+       "official-dcs-tl",
+       5.977292
+      ],
+      [
+       "wiki-74588587",
+       5.474096
+      ],
+      [
+       "official-sdd",
+       5.383144
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-mpmgarssc",
+       0.831964
+      ],
+      [
+       "official-pduaydcw",
+       0.825257
+      ],
+      [
+       "official-kvny",
+       0.819646
+      ],
+      [
+       "wiki-56851090",
+       0.818593
+      ],
+      [
+       "wiki-43579033",
+       0.815778
+      ],
+      [
+       "wiki-43881386",
+       0.814553
+      ],
+      [
+       "official-1pmy",
+       0.813288
+      ],
+      [
+       "wiki-3536072",
+       0.812909
+      ],
+      [
+       "official-rkvp",
+       0.812878
+      ],
+      [
+       "wiki-82432574",
+       0.812824
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "official-apvcrrm",
+       0.02971
+      ],
+      [
+       "official-mpmgarssc",
+       0.029551
+      ],
+      [
+       "wiki-49473880",
+       0.02885
+      ],
+      [
+       "official-pduaydcw",
+       0.028787
+      ],
+      [
+       "official-uasebcote",
+       0.027746
+      ],
+      [
+       "official-1pmy",
+       0.027425
+      ],
+      [
+       "official-pm-vikas",
+       0.026999
+      ],
+      [
+       "wiki-43881386",
+       0.026646
+      ],
+      [
+       "official-sdd",
+       0.026481
+      ],
+      [
+       "official-hhs",
+       0.026235
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q004",
+   "question": "I own 3 acres near Warangal and never have cash for seeds and fertiliser before sowing. Does the state pay landowners for this?",
+   "lang": "en",
+   "scheme_id": "wiki-56850666",
+   "right": [
+    "wiki-56850666"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-tssad",
+       8.850621
+      ],
+      [
+       "wiki-51397340",
+       7.307846
+      ],
+      [
+       "wiki-30968552",
+       4.589371
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ],
+      [
+       "official-atwtctc",
+       3.640837
+      ],
+      [
+       "official-pdytcsc",
+       3.640837
+      ],
+      [
+       "official-pcardbpt",
+       3.419562
+      ],
+      [
+       "official-nattfeivtaed",
+       3.048956
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-56850666",
+       17.046454
+      ],
+      [
+       "official-msp",
+       16.690663
+      ],
+      [
+       "official-scsp-ewscf",
+       14.896203
+      ],
+      [
+       "official-pmmrc",
+       13.911882
+      ],
+      [
+       "official-1pmy",
+       13.715452
+      ],
+      [
+       "official-vp-goa",
+       12.368798
+      ],
+      [
+       "official-sfsa",
+       12.035451
+      ],
+      [
+       "official-ptpapmh",
+       11.974605
+      ],
+      [
+       "wiki-49473880",
+       11.962392
+      ],
+      [
+       "official-cmenspy",
+       11.88694
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 4,
+     "top": [
+      [
+       "official-mda-fert",
+       0.844738
+      ],
+      [
+       "official-pcardbpt",
+       0.841764
+      ],
+      [
+       "official-faftcc",
+       0.837257
+      ],
+      [
+       "wiki-56850666",
+       0.834819
+      ],
+      [
+       "wiki-35699892",
+       0.834078
+      ],
+      [
+       "wiki-12104225",
+       0.833678
+      ],
+      [
+       "official-ptpapmh",
+       0.833213
+      ],
+      [
+       "wiki-31106854",
+       0.831926
+      ],
+      [
+       "official-msws",
+       0.831873
+      ],
+      [
+       "official-ptvsme",
+       0.830901
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-56850666",
+       0.032018
+      ],
+      [
+       "official-ptpapmh",
+       0.029631
+      ],
+      [
+       "official-mda-fert",
+       0.028589
+      ],
+      [
+       "wiki-49473880",
+       0.028191
+      ],
+      [
+       "wiki-5892435",
+       0.027973
+      ],
+      [
+       "wiki-31106854",
+       0.027052
+      ],
+      [
+       "official-pmmrc",
+       0.026989
+      ],
+      [
+       "official-scsp-ewscf",
+       0.026182
+      ],
+      [
+       "official-vp-goa",
+       0.026141
+      ],
+      [
+       "official-1pmy",
+       0.024476
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q005",
+   "question": "I work for a small town council. Nobody will lend to us alone, can we join with other towns to borrow for drains and water pipes?",
+   "lang": "en",
+   "scheme_id": "wiki-33385352",
+   "right": [
+    "wiki-33385352"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-sbsdaadc",
+       7.254958
+      ],
+      [
+       "wiki-34431817",
+       6.767855
+      ],
+      [
+       "official-atwtctc",
+       5.845686
+      ],
+      [
+       "official-nattfeivtaed",
+       4.895369
+      ],
+      [
+       "official-ptpapmh",
+       4.463917
+      ],
+      [
+       "official-tcbprwrsgisa",
+       4.446233
+      ],
+      [
+       "official-uasebcote",
+       4.416696
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-46361672",
+       17.904559
+      ],
+      [
+       "wiki-8031984",
+       17.430483
+      ],
+      [
+       "wiki-47694621",
+       16.371956
+      ],
+      [
+       "wiki-30167302",
+       15.773377
+      ],
+      [
+       "wiki-64462283",
+       14.622284
+      ],
+      [
+       "official-psw",
+       13.818632
+      ],
+      [
+       "wiki-57150286",
+       12.888175
+      ],
+      [
+       "wiki-53651539",
+       12.548772
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       12.479521
+      ],
+      [
+       "wiki-44620322",
+       12.474677
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 5,
+     "top": [
+      [
+       "wiki-12104225",
+       0.822965
+      ],
+      [
+       "wiki-48392643",
+       0.818164
+      ],
+      [
+       "official-ptvsme",
+       0.813921
+      ],
+      [
+       "wiki-5892435",
+       0.812821
+      ],
+      [
+       "wiki-33385352",
+       0.810307
+      ],
+      [
+       "wiki-46361672",
+       0.808828
+      ],
+      [
+       "official-pcardbpt",
+       0.808642
+      ],
+      [
+       "wiki-8031984",
+       0.807645
+      ],
+      [
+       "official-pm-vikas",
+       0.80722
+      ],
+      [
+       "official-mgpny",
+       0.807013
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-46361672",
+       0.031545
+      ],
+      [
+       "wiki-8031984",
+       0.030835
+      ],
+      [
+       "wiki-12104225",
+       0.029052
+      ],
+      [
+       "official-mgpny",
+       0.028175
+      ],
+      [
+       "wiki-48392643",
+       0.027894
+      ],
+      [
+       "official-dcs-tl",
+       0.027598
+      ],
+      [
+       "wiki-47676374",
+       0.026334
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.025604
+      ],
+      [
+       "official-psw",
+       0.024767
+      ],
+      [
+       "wiki-47694621",
+       0.024645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q006",
+   "question": "Bihar mein hamare zile mein sabke 4-5 bacche hote hain. Mere do hain, aur nahi chahiye. Goli ya Copper-T free mein kahan milegi?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-80661627",
+   "right": [
+    "wiki-80661627"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-83785344",
+       4.589371
+      ],
+      [
+       "wiki-40007229",
+       3.852354
+      ],
+      [
+       "wiki-43063591",
+       3.104513
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-25163313",
+       12.026622
+      ],
+      [
+       "wiki-35555334",
+       10.394421
+      ],
+      [
+       "official-pm-vikas",
+       10.377491
+      ],
+      [
+       "wiki-34629197",
+       8.560305
+      ],
+      [
+       "official-mgpny",
+       8.222149
+      ],
+      [
+       "wiki-14099632",
+       7.773722
+      ],
+      [
+       "wiki-64462283",
+       7.761691
+      ],
+      [
+       "wiki-59507194",
+       7.474938
+      ],
+      [
+       "wiki-74588587",
+       7.362565
+      ],
+      [
+       "official-wbkanyashree",
+       7.178889
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-kvny",
+       0.823995
+      ],
+      [
+       "official-pm-vikas",
+       0.823123
+      ],
+      [
+       "wiki-39875383",
+       0.820495
+      ],
+      [
+       "official-mgpny",
+       0.820327
+      ],
+      [
+       "wiki-14890682",
+       0.814815
+      ],
+      [
+       "wiki-40007229",
+       0.814325
+      ],
+      [
+       "official-sbbs",
+       0.813572
+      ],
+      [
+       "wiki-31106854",
+       0.812146
+      ],
+      [
+       "wiki-56054176",
+       0.811796
+      ],
+      [
+       "wiki-59507194",
+       0.811256
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "official-pm-vikas",
+       0.032002
+      ],
+      [
+       "official-mgpny",
+       0.03101
+      ],
+      [
+       "wiki-59507194",
+       0.028992
+      ],
+      [
+       "wiki-875125",
+       0.027222
+      ],
+      [
+       "wiki-43881386",
+       0.026847
+      ],
+      [
+       "official-wbkanyashree",
+       0.026786
+      ],
+      [
+       "wiki-56054176",
+       0.026121
+      ],
+      [
+       "wiki-64462283",
+       0.025678
+      ],
+      [
+       "wiki-49122173",
+       0.023513
+      ],
+      [
+       "official-kvny",
+       0.023386
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q007",
+   "question": "If I put 50,000 rupees in the post office for just two years, how much interest do I get?",
+   "lang": "en",
+   "scheme_id": "official-nstdtd",
+   "right": [
+    "official-nstdtd"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-tssad",
+       5.284604
+      ],
+      [
+       "official-pg-igssgc",
+       5.016102
+      ],
+      [
+       "official-sfsa",
+       4.912312
+      ],
+      [
+       "wiki-39595000",
+       4.517873
+      ],
+      [
+       "wiki-51397340",
+       3.476038
+      ],
+      [
+       "official-pmsscsn",
+       3.342313
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ],
+      [
+       "wiki-43963934",
+       3.215453
+      ],
+      [
+       "wiki-52480443",
+       3.215453
+      ],
+      [
+       "wiki-5892435",
+       3.215453
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 5,
+     "top": [
+      [
+       "official-flftcp",
+       20.67835
+      ],
+      [
+       "wiki-45231744",
+       17.639372
+      ],
+      [
+       "official-wbkanyashree",
+       17.398055
+      ],
+      [
+       "wiki-39721876",
+       17.022808
+      ],
+      [
+       "official-nstdtd",
+       16.690007
+      ],
+      [
+       "official-scsp-ewscf",
+       14.875478
+      ],
+      [
+       "wiki-37356277",
+       14.198322
+      ],
+      [
+       "wiki-61137599",
+       14.161697
+      ],
+      [
+       "official-cpy",
+       14.130551
+      ],
+      [
+       "official-mgpny",
+       13.963999
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-45231744",
+       0.863394
+      ],
+      [
+       "official-nstdtd",
+       0.860119
+      ],
+      [
+       "wiki-59829175",
+       0.858842
+      ],
+      [
+       "official-lfs-sebc",
+       0.857357
+      ],
+      [
+       "wiki-52925658",
+       0.851965
+      ],
+      [
+       "official-rkvp",
+       0.851036
+      ],
+      [
+       "wiki-78510558",
+       0.849981
+      ],
+      [
+       "official-flftcp",
+       0.849485
+      ],
+      [
+       "official-nattfeivtaed",
+       0.848291
+      ],
+      [
+       "wiki-47676374",
+       0.846508
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-45231744",
+       0.032522
+      ],
+      [
+       "official-nstdtd",
+       0.031514
+      ],
+      [
+       "official-flftcp",
+       0.031099
+      ],
+      [
+       "official-wbkanyashree",
+       0.029762
+      ],
+      [
+       "official-lfs-sebc",
+       0.029139
+      ],
+      [
+       "official-sbsdaadc",
+       0.026491
+      ],
+      [
+       "wiki-37356277",
+       0.026289
+      ],
+      [
+       "official-cpy",
+       0.026257
+      ],
+      [
+       "wiki-14099632",
+       0.026044
+      ],
+      [
+       "official-1pmy",
+       0.025479
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q008",
+   "question": "We are a Talaviya family in a village near Navsari, living in a mud hut. Can we get money to build a proper home?",
+   "lang": "en",
+   "scheme_id": "official-hhs",
+   "right": [
+    "official-hhs"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-25163313",
+       8.382477
+      ],
+      [
+       "official-ptpapmh",
+       5.950117
+      ],
+      [
+       "official-itg",
+       3.604176
+      ],
+      [
+       "official-nattfeivtaed",
+       3.493684
+      ],
+      [
+       "official-psw",
+       3.259407
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ],
+      [
+       "wiki-43963934",
+       3.215453
+      ],
+      [
+       "wiki-52480443",
+       3.215453
+      ],
+      [
+       "wiki-5892435",
+       3.215453
+      ],
+      [
+       "wiki-14099632",
+       2.907869
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-hhs",
+       21.423751
+      ],
+      [
+       "official-wbkanyashree",
+       14.888735
+      ],
+      [
+       "wiki-42328287",
+       14.167056
+      ],
+      [
+       "wiki-48916986",
+       13.476683
+      ],
+      [
+       "wiki-30167302",
+       12.765009
+      ],
+      [
+       "wiki-35555334",
+       12.565349
+      ],
+      [
+       "wiki-64462283",
+       12.478797
+      ],
+      [
+       "wiki-22899601",
+       12.476215
+      ],
+      [
+       "wiki-5892435",
+       12.30715
+      ],
+      [
+       "wiki-39787559",
+       11.982473
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 4,
+     "top": [
+      [
+       "wiki-57616727",
+       0.843706
+      ],
+      [
+       "wiki-47676374",
+       0.843052
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.836868
+      ],
+      [
+       "official-hhs",
+       0.833306
+      ],
+      [
+       "official-pduaydcw",
+       0.831805
+      ],
+      [
+       "wiki-31106854",
+       0.831556
+      ],
+      [
+       "wiki-12104225",
+       0.829412
+      ],
+      [
+       "official-fcsv",
+       0.828484
+      ],
+      [
+       "official-1pmy",
+       0.82595
+      ],
+      [
+       "wiki-44080361",
+       0.825885
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-hhs",
+       0.032018
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.028373
+      ],
+      [
+       "wiki-44080361",
+       0.027799
+      ],
+      [
+       "official-wbkanyashree",
+       0.027118
+      ],
+      [
+       "wiki-30167302",
+       0.026621
+      ],
+      [
+       "official-fcsv",
+       0.026334
+      ],
+      [
+       "wiki-39787559",
+       0.02619
+      ],
+      [
+       "wiki-47676374",
+       0.026129
+      ],
+      [
+       "wiki-48916986",
+       0.025829
+      ],
+      [
+       "wiki-31106854",
+       0.025253
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q009",
+   "question": "Main private company mein hoon, bhai sarkari naukri mein, aur papa garib hain, 65 ke. Budhape mein teeno ko har mahine paisa kahan se milega?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-33624996",
+   "right": [
+    "wiki-33624996"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-61512537",
+       5.463541
+      ],
+      [
+       "wiki-72186128",
+       4.940909
+      ],
+      [
+       "wiki-52925658",
+       4.509536
+      ],
+      [
+       "wiki-64462283",
+       4.147438
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 9,
+     "top": [
+      [
+       "wiki-61512537",
+       9.81214
+      ],
+      [
+       "wiki-49473880",
+       9.66727
+      ],
+      [
+       "wiki-72186128",
+       8.821933
+      ],
+      [
+       "wiki-53651539",
+       8.213308
+      ],
+      [
+       "wiki-63506922",
+       7.870596
+      ],
+      [
+       "wiki-875125",
+       7.831756
+      ],
+      [
+       "wiki-43881386",
+       7.352802
+      ],
+      [
+       "official-sfsa",
+       7.045428
+      ],
+      [
+       "wiki-33624996",
+       6.957417
+      ],
+      [
+       "wiki-38169567",
+       6.929983
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 10,
+     "top": [
+      [
+       "wiki-54459794",
+       0.823156
+      ],
+      [
+       "wiki-46661517",
+       0.819569
+      ],
+      [
+       "wiki-46661619",
+       0.818331
+      ],
+      [
+       "official-pm-vikas",
+       0.817433
+      ],
+      [
+       "wiki-46661388",
+       0.815654
+      ],
+      [
+       "wiki-78364876",
+       0.811512
+      ],
+      [
+       "official-kvny",
+       0.811502
+      ],
+      [
+       "wiki-74390725",
+       0.811478
+      ],
+      [
+       "wiki-14099632",
+       0.810068
+      ],
+      [
+       "wiki-33624996",
+       0.809886
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "official-pm-vikas",
+       0.028783
+      ],
+      [
+       "wiki-33624996",
+       0.028778
+      ],
+      [
+       "wiki-14099632",
+       0.028191
+      ],
+      [
+       "wiki-49473880",
+       0.026655
+      ],
+      [
+       "wiki-74390725",
+       0.025817
+      ],
+      [
+       "wiki-63506922",
+       0.025286
+      ],
+      [
+       "official-yeteyoyess",
+       0.024749
+      ],
+      [
+       "wiki-46661619",
+       0.024723
+      ],
+      [
+       "wiki-25790874",
+       0.023533
+      ],
+      [
+       "wiki-52925658",
+       0.023333
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q010",
+   "question": "I deliver food for an app, so no company counts me as staff. Does any law give people like me accident cover and money for old age?",
+   "lang": "en",
+   "scheme_id": "wiki-65396642",
+   "right": [
+    "wiki-65396642"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-34431817",
+       6.767855
+      ],
+      [
+       "wiki-50287691",
+       5.474608
+      ],
+      [
+       "wiki-51150571",
+       5.463541
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ],
+      [
+       "official-atwtctc",
+       3.640837
+      ],
+      [
+       "official-pdytcsc",
+       3.640837
+      ],
+      [
+       "official-pcardbpt",
+       3.419562
+      ],
+      [
+       "official-nattfeivtaed",
+       3.048956
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "official-psw",
+       19.124665
+      ],
+      [
+       "wiki-63340356",
+       19.05001
+      ],
+      [
+       "wiki-14099632",
+       17.097831
+      ],
+      [
+       "official-cmenspy",
+       16.911471
+      ],
+      [
+       "wiki-31014942",
+       16.095662
+      ],
+      [
+       "wiki-49122173",
+       15.438567
+      ],
+      [
+       "wiki-33361548",
+       14.405696
+      ],
+      [
+       "wiki-46661388",
+       14.223094
+      ],
+      [
+       "wiki-54459794",
+       14.169236
+      ],
+      [
+       "wiki-39875383",
+       14.15057
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-mms",
+       0.837132
+      ],
+      [
+       "official-ptvsme",
+       0.836501
+      ],
+      [
+       "official-maapbandocwwb",
+       0.833586
+      ],
+      [
+       "official-igndps",
+       0.830551
+      ],
+      [
+       "wiki-54459794",
+       0.830291
+      ],
+      [
+       "wiki-30968552",
+       0.829225
+      ],
+      [
+       "official-cmenspy",
+       0.825979
+      ],
+      [
+       "official-1pmy",
+       0.82517
+      ],
+      [
+       "official-msydaadc",
+       0.823412
+      ],
+      [
+       "official-psw",
+       0.820043
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "official-psw",
+       0.030679
+      ],
+      [
+       "official-cmenspy",
+       0.03055
+      ],
+      [
+       "wiki-54459794",
+       0.029877
+      ],
+      [
+       "wiki-14099632",
+       0.029206
+      ],
+      [
+       "official-igndps",
+       0.029139
+      ],
+      [
+       "wiki-33361548",
+       0.028814
+      ],
+      [
+       "official-1pmy",
+       0.028039
+      ],
+      [
+       "official-mms",
+       0.027263
+      ],
+      [
+       "official-maapbandocwwb",
+       0.026862
+      ],
+      [
+       "official-sfaleopc",
+       0.026857
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q011",
+   "question": "My uncle has been coughing blood for a month and is losing weight. Where can he get the lung test and all the medicines without paying?",
+   "lang": "en",
+   "scheme_id": "wiki-11483483",
+   "right": [
+    "wiki-11483483"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-tssad",
+       5.284604
+      ],
+      [
+       "wiki-51397340",
+       4.962238
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ],
+      [
+       "official-atwtctc",
+       3.640837
+      ],
+      [
+       "official-pdytcsc",
+       3.640837
+      ],
+      [
+       "official-pcardbpt",
+       3.419562
+      ],
+      [
+       "official-nattfeivtaed",
+       3.048956
+      ],
+      [
+       "wiki-43063591",
+       2.926897
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-49122173",
+       22.642193
+      ],
+      [
+       "wiki-48916986",
+       15.693644
+      ],
+      [
+       "official-scsp-ewscf",
+       15.281605
+      ],
+      [
+       "official-mda-fert",
+       14.899467
+      ],
+      [
+       "wiki-54459794",
+       14.719685
+      ],
+      [
+       "official-pmfms",
+       14.008778
+      ],
+      [
+       "official-sdd",
+       13.45577
+      ],
+      [
+       "official-cmenspy",
+       13.041567
+      ],
+      [
+       "wiki-30167302",
+       12.984228
+      ],
+      [
+       "wiki-31164570",
+       12.951463
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-49122173",
+       0.844816
+      ],
+      [
+       "wiki-11483483",
+       0.837825
+      ],
+      [
+       "official-igndps",
+       0.830697
+      ],
+      [
+       "official-cmhisn",
+       0.830313
+      ],
+      [
+       "wiki-46661517",
+       0.826642
+      ],
+      [
+       "official-maapbandocwwb",
+       0.826436
+      ],
+      [
+       "official-rcmrf-mh",
+       0.826299
+      ],
+      [
+       "wiki-34564790",
+       0.825971
+      ],
+      [
+       "official-ipuk",
+       0.825848
+      ],
+      [
+       "wiki-38693784",
+       0.824482
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-49122173",
+       0.032787
+      ],
+      [
+       "wiki-11483483",
+       0.02895
+      ],
+      [
+       "official-ipuk",
+       0.028382
+      ],
+      [
+       "wiki-48916986",
+       0.028324
+      ],
+      [
+       "wiki-54459794",
+       0.028043
+      ],
+      [
+       "official-mda-fert",
+       0.027971
+      ],
+      [
+       "official-maapbandocwwb",
+       0.027497
+      ],
+      [
+       "official-cmhisn",
+       0.027119
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.026145
+      ],
+      [
+       "wiki-46661517",
+       0.026023
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q012",
+   "question": "Gehun chhod ke phool aur masale ki kheti shuru karni hai, MP mein. Centre se kuch madad milti hai kya?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-31882139",
+   "right": [
+    "wiki-31882139"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-34628259",
+       5.474608
+      ],
+      [
+       "wiki-61512537",
+       5.463541
+      ],
+      [
+       "wiki-72186128",
+       4.940909
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-69520441",
+       12.402735
+      ],
+      [
+       "wiki-50969103",
+       10.172418
+      ],
+      [
+       "wiki-61512537",
+       9.81214
+      ],
+      [
+       "wiki-12104225",
+       9.457656
+      ],
+      [
+       "wiki-2865841",
+       9.147954
+      ],
+      [
+       "wiki-72186128",
+       8.821933
+      ],
+      [
+       "official-sfsa",
+       7.045428
+      ],
+      [
+       "wiki-63774814",
+       6.450846
+      ],
+      [
+       "official-pm-vikas",
+       6.219812
+      ],
+      [
+       "wiki-43881386",
+       6.031818
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "wiki-875125",
+       0.830957
+      ],
+      [
+       "official-ptvsme",
+       0.829247
+      ],
+      [
+       "wiki-12104225",
+       0.826688
+      ],
+      [
+       "wiki-14890682",
+       0.825906
+      ],
+      [
+       "official-mms",
+       0.825398
+      ],
+      [
+       "official-mpmgarssc",
+       0.824321
+      ],
+      [
+       "wiki-21488758",
+       0.821704
+      ],
+      [
+       "wiki-39881620",
+       0.820264
+      ],
+      [
+       "wiki-31106854",
+       0.818872
+      ],
+      [
+       "wiki-50632717",
+       0.818563
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-12104225",
+       0.031498
+      ],
+      [
+       "wiki-21488758",
+       0.027746
+      ],
+      [
+       "wiki-57150286",
+       0.027072
+      ],
+      [
+       "wiki-2865841",
+       0.026496
+      ],
+      [
+       "wiki-39881620",
+       0.026471
+      ],
+      [
+       "official-pm-vikas",
+       0.026121
+      ],
+      [
+       "wiki-875125",
+       0.025827
+      ],
+      [
+       "wiki-43881386",
+       0.02578
+      ],
+      [
+       "wiki-61512537",
+       0.024882
+      ],
+      [
+       "wiki-25790874",
+       0.023222
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q013",
+   "question": "Our small town has an old airstrip but no planes. When will we get cheap flights?",
+   "lang": "en",
+   "scheme_id": "wiki-53651539",
+   "right": [
+    "wiki-53651539"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-sbsdaadc",
+       4.996639
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 3,
+     "top": [
+      [
+       "wiki-61512537",
+       15.346735
+      ],
+      [
+       "wiki-47694621",
+       14.952669
+      ],
+      [
+       "wiki-53651539",
+       13.861405
+      ],
+      [
+       "wiki-61137599",
+       12.859371
+      ],
+      [
+       "wiki-64462283",
+       12.790796
+      ],
+      [
+       "wiki-66473770",
+       12.66927
+      ],
+      [
+       "official-psw",
+       12.105281
+      ],
+      [
+       "wiki-72808156",
+       11.965872
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       11.788201
+      ],
+      [
+       "wiki-5892435",
+       11.384826
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-53651539",
+       0.824577
+      ],
+      [
+       "official-mms",
+       0.814929
+      ],
+      [
+       "official-sbbs",
+       0.814729
+      ],
+      [
+       "official-ptvsme",
+       0.814321
+      ],
+      [
+       "official-mpmgarssc",
+       0.811064
+      ],
+      [
+       "official-sdd",
+       0.810475
+      ],
+      [
+       "wiki-41374154",
+       0.80953
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.808267
+      ],
+      [
+       "wiki-12104225",
+       0.80724
+      ],
+      [
+       "official-lfs-sebc",
+       0.806682
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-53651539",
+       0.032266
+      ],
+      [
+       "official-sdd",
+       0.028139
+      ],
+      [
+       "wiki-5892435",
+       0.026631
+      ],
+      [
+       "official-1pmy",
+       0.026133
+      ],
+      [
+       "official-wbkanyashree",
+       0.025016
+      ],
+      [
+       "wiki-41374154",
+       0.024925
+      ],
+      [
+       "wiki-46661517",
+       0.024184
+      ],
+      [
+       "official-dcs-tl",
+       0.024152
+      ],
+      [
+       "wiki-64462283",
+       0.02408
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.024017
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q014",
+   "question": "Most families in our village are Dalit, and we have no proper road, drains or water. Is there money to improve the whole village?",
+   "lang": "en",
+   "scheme_id": "wiki-35555334",
+   "right": [
+    "wiki-35555334"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-nattfeivtaed",
+       5.140955
+      ],
+      [
+       "official-atwtctc",
+       4.171898
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       3.995937
+      ],
+      [
+       "wiki-51397340",
+       3.69761
+      ],
+      [
+       "official-itg",
+       3.604176
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       3.455635
+      ],
+      [
+       "official-tssad",
+       3.361997
+      ],
+      [
+       "official-psw",
+       3.259407
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ],
+      [
+       "wiki-43963934",
+       3.215453
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 5,
+     "top": [
+      [
+       "wiki-8031984",
+       19.606294
+      ],
+      [
+       "wiki-43881386",
+       18.606366
+      ],
+      [
+       "wiki-56808939",
+       18.332895
+      ],
+      [
+       "wiki-34629197",
+       17.944505
+      ],
+      [
+       "wiki-35555334",
+       17.480224
+      ],
+      [
+       "wiki-47694621",
+       16.649153
+      ],
+      [
+       "wiki-46661517",
+       16.015082
+      ],
+      [
+       "wiki-61512537",
+       15.604522
+      ],
+      [
+       "wiki-22899601",
+       15.187759
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       14.961044
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "wiki-12104225",
+       0.841964
+      ],
+      [
+       "official-pm-vikas",
+       0.838835
+      ],
+      [
+       "wiki-6914082",
+       0.838751
+      ],
+      [
+       "wiki-14890682",
+       0.834092
+      ],
+      [
+       "wiki-61351660",
+       0.833152
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.83096
+      ],
+      [
+       "official-faftcc",
+       0.830713
+      ],
+      [
+       "wiki-9940286",
+       0.830429
+      ],
+      [
+       "wiki-33385352",
+       0.829436
+      ],
+      [
+       "official-pduaydcw",
+       0.828125
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 9,
+     "top": [
+      [
+       "official-farsrwhrisewsaadc",
+       0.029437
+      ],
+      [
+       "wiki-9940286",
+       0.028039
+      ],
+      [
+       "official-pduaydcw",
+       0.027799
+      ],
+      [
+       "wiki-8031984",
+       0.026703
+      ],
+      [
+       "official-mgpny",
+       0.026585
+      ],
+      [
+       "wiki-46661517",
+       0.026289
+      ],
+      [
+       "wiki-22899601",
+       0.026121
+      ],
+      [
+       "wiki-43881386",
+       0.025653
+      ],
+      [
+       "wiki-35555334",
+       0.025589
+      ],
+      [
+       "wiki-14890682",
+       0.024475
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q015",
+   "question": "Rajkot se hoon, SC family, Antyodaya ration card hai. Chai-nashte ki dukaan ke liye 1 lakh udhaar chahiye kam byaj pe, kahan milega?",
+   "lang": "hinglish",
+   "scheme_id": "official-sbsdaadc",
+   "right": [
+    "official-sbsdaadc"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-42328287",
+       11.128511
+      ],
+      [
+       "wiki-25163313",
+       5.474608
+      ],
+      [
+       "wiki-37494037",
+       5.463541
+      ],
+      [
+       "wiki-61512537",
+       5.463541
+      ],
+      [
+       "wiki-72186128",
+       4.940909
+      ],
+      [
+       "wiki-45603023",
+       4.589371
+      ],
+      [
+       "wiki-44330312",
+       4.509536
+      ],
+      [
+       "wiki-32615958",
+       4.188689
+      ],
+      [
+       "wiki-39741023",
+       4.147438
+      ],
+      [
+       "official-mpmgarssc",
+       3.139181
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 5,
+     "top": [
+      [
+       "wiki-61512537",
+       23.895595
+      ],
+      [
+       "wiki-64462283",
+       19.851257
+      ],
+      [
+       "wiki-49122173",
+       18.485666
+      ],
+      [
+       "wiki-42328287",
+       17.214075
+      ],
+      [
+       "official-sbsdaadc",
+       16.917761
+      ],
+      [
+       "wiki-37494037",
+       16.697976
+      ],
+      [
+       "official-msydaadc",
+       14.118011
+      ],
+      [
+       "official-mpmgarssc",
+       13.398992
+      ],
+      [
+       "wiki-31014942",
+       12.095428
+      ],
+      [
+       "wiki-50969103",
+       10.517556
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 8,
+     "top": [
+      [
+       "wiki-42328287",
+       0.844204
+      ],
+      [
+       "wiki-64462283",
+       0.840507
+      ],
+      [
+       "wiki-49122173",
+       0.833681
+      ],
+      [
+       "official-msydaadc",
+       0.833019
+      ],
+      [
+       "official-pm-vikas",
+       0.832996
+      ],
+      [
+       "official-wbedrj",
+       0.832715
+      ],
+      [
+       "official-svayhr",
+       0.832392
+      ],
+      [
+       "official-sbsdaadc",
+       0.83239
+      ],
+      [
+       "wiki-59507194",
+       0.831528
+      ],
+      [
+       "official-pduaydcw",
+       0.827892
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 5,
+     "top": [
+      [
+       "wiki-64462283",
+       0.032258
+      ],
+      [
+       "wiki-42328287",
+       0.032018
+      ],
+      [
+       "wiki-49122173",
+       0.031746
+      ],
+      [
+       "official-msydaadc",
+       0.03055
+      ],
+      [
+       "official-sbsdaadc",
+       0.03009
+      ],
+      [
+       "wiki-59507194",
+       0.028006
+      ],
+      [
+       "wiki-31014942",
+       0.027313
+      ],
+      [
+       "wiki-37494037",
+       0.027056
+      ],
+      [
+       "official-mpmgarssc",
+       0.02607
+      ],
+      [
+       "wiki-47694161",
+       0.025448
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q016",
+   "question": "My baby is 14 months old and missed most of her injections because we keep moving for work. Where can she get the rest for free?",
+   "lang": "en",
+   "scheme_id": "wiki-44847728",
+   "right": [
+    "wiki-44847728"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-43063591",
+       8.181867
+      ],
+      [
+       "official-tssad",
+       7.754739
+      ],
+      [
+       "wiki-34431817",
+       6.767855
+      ],
+      [
+       "wiki-51397340",
+       4.962238
+      ],
+      [
+       "wiki-83785344",
+       4.589371
+      ],
+      [
+       "official-tcbprwrsgisa",
+       4.446233
+      ],
+      [
+       "official-flftcp",
+       4.392742
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-56282264",
+       24.24928
+      ],
+      [
+       "official-sdd",
+       17.422702
+      ],
+      [
+       "wiki-39721876",
+       17.405471
+      ],
+      [
+       "wiki-875125",
+       16.272887
+      ],
+      [
+       "wiki-34431817",
+       16.24829
+      ],
+      [
+       "official-psw",
+       16.140214
+      ],
+      [
+       "wiki-42328287",
+       15.428904
+      ],
+      [
+       "official-kdy",
+       15.11279
+      ],
+      [
+       "wiki-61512537",
+       15.008156
+      ],
+      [
+       "wiki-14099632",
+       14.830872
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-ipuk",
+       0.846891
+      ],
+      [
+       "wiki-38693784",
+       0.843123
+      ],
+      [
+       "wiki-22899601",
+       0.831745
+      ],
+      [
+       "wiki-49122173",
+       0.827153
+      ],
+      [
+       "wiki-48916986",
+       0.82633
+      ],
+      [
+       "wiki-1104894",
+       0.82432
+      ],
+      [
+       "wiki-56883659",
+       0.823816
+      ],
+      [
+       "official-fcsv",
+       0.823077
+      ],
+      [
+       "wiki-33106995",
+       0.823058
+      ],
+      [
+       "wiki-56282264",
+       0.821975
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-56282264",
+       0.030679
+      ],
+      [
+       "official-ipuk",
+       0.030092
+      ],
+      [
+       "wiki-14099632",
+       0.02837
+      ],
+      [
+       "wiki-49122173",
+       0.027253
+      ],
+      [
+       "wiki-33106995",
+       0.026688
+      ],
+      [
+       "wiki-39721876",
+       0.02629
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.025992
+      ],
+      [
+       "wiki-1104894",
+       0.02579
+      ],
+      [
+       "wiki-48916986",
+       0.025589
+      ],
+      [
+       "official-psw",
+       0.024161
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q017",
+   "question": "The fuel for my diesel pump is eating up what I earn from my field. Will the government pay part of it if I switch to a solar one?",
+   "lang": "en",
+   "scheme_id": "wiki-66483001",
+   "right": [
+    "wiki-66483001"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-43063591",
+       8.780692
+      ],
+      [
+       "official-tssad",
+       7.754739
+      ],
+      [
+       "wiki-78459302",
+       6.7
+      ],
+      [
+       "wiki-51292651",
+       6.223306
+      ],
+      [
+       "official-ptpapmh",
+       6.088691
+      ],
+      [
+       "wiki-27091917",
+       6.053692
+      ],
+      [
+       "wiki-51397340",
+       6.001316
+      ],
+      [
+       "wiki-72808156",
+       5.930701
+      ],
+      [
+       "wiki-50069953",
+       5.074819
+      ],
+      [
+       "official-sfaleopc",
+       5.048961
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-66483001",
+       24.243925
+      ],
+      [
+       "official-wbkanyashree",
+       23.310749
+      ],
+      [
+       "official-scsp-ewscf",
+       23.018156
+      ],
+      [
+       "official-1pmy",
+       21.345682
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       20.810809
+      ],
+      [
+       "official-kdy",
+       20.567798
+      ],
+      [
+       "wiki-45231744",
+       17.9256
+      ],
+      [
+       "official-flftcp",
+       17.646412
+      ],
+      [
+       "official-lfs-sebc",
+       17.462353
+      ],
+      [
+       "official-sdd",
+       17.340113
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-66483001",
+       0.846956
+      ],
+      [
+       "official-scsp-ewscf",
+       0.830799
+      ],
+      [
+       "wiki-35699892",
+       0.8293
+      ],
+      [
+       "official-ptvsme",
+       0.828358
+      ],
+      [
+       "wiki-50287691",
+       0.827408
+      ],
+      [
+       "wiki-2865841",
+       0.826625
+      ],
+      [
+       "wiki-27091917",
+       0.826221
+      ],
+      [
+       "official-agjy",
+       0.824018
+      ],
+      [
+       "official-mda-fert",
+       0.821906
+      ],
+      [
+       "wiki-50632717",
+       0.820275
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-66483001",
+       0.032787
+      ],
+      [
+       "official-scsp-ewscf",
+       0.032002
+      ],
+      [
+       "official-mda-fert",
+       0.027651
+      ],
+      [
+       "wiki-50287691",
+       0.026748
+      ],
+      [
+       "official-wbkanyashree",
+       0.02623
+      ],
+      [
+       "official-igndps",
+       0.026199
+      ],
+      [
+       "official-agjy",
+       0.025942
+      ],
+      [
+       "official-1pmy",
+       0.025526
+      ],
+      [
+       "wiki-27091917",
+       0.025235
+      ],
+      [
+       "wiki-30167302",
+       0.024695
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q018",
+   "question": "Meri maa gharon mein kaam karti hai, uska kisi bank mein khaata nahi hai. Bina paise jama kiye khul sakta hai kya?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-43680437",
+   "right": [
+    "wiki-43680437"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-72186128",
+       5.474608
+      ],
+      [
+       "wiki-82514170",
+       4.188689
+      ],
+      [
+       "wiki-46361672",
+       3.566016
+      ],
+      [
+       "official-pcardbpt",
+       2.915833
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-72186128",
+       10.452555
+      ],
+      [
+       "wiki-43680437",
+       9.910625
+      ],
+      [
+       "wiki-38169567",
+       9.052549
+      ],
+      [
+       "wiki-69520441",
+       6.726003
+      ],
+      [
+       "wiki-63506922",
+       3.863805
+      ],
+      [
+       "wiki-42328287",
+       3.82161
+      ],
+      [
+       "official-wbkanyashree",
+       3.792617
+      ],
+      [
+       "official-itg",
+       3.740442
+      ],
+      [
+       "official-pcardbpt",
+       3.67899
+      ],
+      [
+       "wiki-46661388",
+       3.658552
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 7,
+     "top": [
+      [
+       "wiki-49473880",
+       0.833008
+      ],
+      [
+       "wiki-46661517",
+       0.828638
+      ],
+      [
+       "wiki-31106854",
+       0.82744
+      ],
+      [
+       "wiki-52925658",
+       0.823647
+      ],
+      [
+       "wiki-39875383",
+       0.823128
+      ],
+      [
+       "wiki-46661388",
+       0.820236
+      ],
+      [
+       "wiki-43680437",
+       0.819705
+      ],
+      [
+       "official-pm-vikas",
+       0.819037
+      ],
+      [
+       "wiki-64462283",
+       0.81903
+      ],
+      [
+       "official-kvny",
+       0.817266
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-43680437",
+       0.031054
+      ],
+      [
+       "wiki-38169567",
+       0.029572
+      ],
+      [
+       "wiki-46661388",
+       0.029437
+      ],
+      [
+       "official-wbkanyashree",
+       0.028814
+      ],
+      [
+       "wiki-46661517",
+       0.028629
+      ],
+      [
+       "official-kvny",
+       0.027444
+      ],
+      [
+       "wiki-45231744",
+       0.025794
+      ],
+      [
+       "official-psw",
+       0.024548
+      ],
+      [
+       "wiki-42328287",
+       0.022727
+      ],
+      [
+       "wiki-83412446",
+       0.022364
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q019",
+   "question": "My farmhouse is far from the village in Mehsana and the lights go off every evening. How can we get electricity all day and night?",
+   "lang": "en",
+   "scheme_id": "wiki-39220990",
+   "right": [
+    "wiki-39220990"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-51397340",
+       6.222888
+      ],
+      [
+       "wiki-40007229",
+       4.595428
+      ],
+      [
+       "wiki-74383877",
+       4.509536
+      ],
+      [
+       "official-tssad",
+       3.361997
+      ],
+      [
+       "official-nattfeivtaed",
+       3.294542
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ],
+      [
+       "wiki-43963934",
+       3.215453
+      ],
+      [
+       "wiki-52480443",
+       3.215453
+      ],
+      [
+       "wiki-5892435",
+       3.215453
+      ],
+      [
+       "wiki-43063591",
+       2.926897
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-44620322",
+       19.112545
+      ],
+      [
+       "wiki-47343813",
+       17.603349
+      ],
+      [
+       "wiki-30167302",
+       16.565222
+      ],
+      [
+       "official-scsp-ewscf",
+       15.806844
+      ],
+      [
+       "wiki-56054176",
+       14.725508
+      ],
+      [
+       "official-kdy",
+       14.27463
+      ],
+      [
+       "wiki-64462283",
+       13.921564
+      ],
+      [
+       "official-cmhisn",
+       13.893671
+      ],
+      [
+       "official-msp",
+       13.620619
+      ],
+      [
+       "wiki-77435167",
+       13.432511
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 3,
+     "top": [
+      [
+       "wiki-66483001",
+       0.842863
+      ],
+      [
+       "wiki-30167302",
+       0.842079
+      ],
+      [
+       "wiki-39220990",
+       0.838148
+      ],
+      [
+       "official-agjy",
+       0.836617
+      ],
+      [
+       "official-sbbs",
+       0.836034
+      ],
+      [
+       "wiki-40007229",
+       0.833754
+      ],
+      [
+       "wiki-44620322",
+       0.83045
+      ],
+      [
+       "official-scsp-ewscf",
+       0.825931
+      ],
+      [
+       "wiki-56054176",
+       0.825846
+      ],
+      [
+       "wiki-78364876",
+       0.825069
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 7,
+     "top": [
+      [
+       "wiki-30167302",
+       0.032002
+      ],
+      [
+       "wiki-44620322",
+       0.031319
+      ],
+      [
+       "official-scsp-ewscf",
+       0.030331
+      ],
+      [
+       "wiki-56054176",
+       0.029877
+      ],
+      [
+       "wiki-47343813",
+       0.029116
+      ],
+      [
+       "official-agjy",
+       0.028612
+      ],
+      [
+       "wiki-39220990",
+       0.02629
+      ],
+      [
+       "wiki-66483001",
+       0.025653
+      ],
+      [
+       "wiki-40007229",
+       0.024955
+      ],
+      [
+       "official-sbbs",
+       0.024908
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q020",
+   "question": "The borewell water in our village in Nalgonda is spoiling my children's teeth. Can we get a tap at home with clean river water?",
+   "lang": "en",
+   "scheme_id": "wiki-56622016",
+   "right": [
+    "wiki-56622016"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-dbrasvpcdbrali",
+       7.494737
+      ],
+      [
+       "wiki-51292651",
+       5.474608
+      ],
+      [
+       "official-ptpapmh",
+       4.284248
+      ],
+      [
+       "wiki-57616727",
+       3.455966
+      ],
+      [
+       "official-tssad",
+       3.361997
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ],
+      [
+       "wiki-43963934",
+       3.215453
+      ],
+      [
+       "wiki-52480443",
+       3.215453
+      ],
+      [
+       "wiki-5892435",
+       3.215453
+      ],
+      [
+       "official-cmhisn",
+       3.199091
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-56622016",
+       23.393924
+      ],
+      [
+       "wiki-43881386",
+       18.19013
+      ],
+      [
+       "wiki-61351660",
+       17.642072
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       15.630204
+      ],
+      [
+       "wiki-61512537",
+       15.369205
+      ],
+      [
+       "wiki-47694621",
+       15.275475
+      ],
+      [
+       "wiki-63774814",
+       14.394332
+      ],
+      [
+       "wiki-70207116",
+       14.226244
+      ],
+      [
+       "wiki-53651539",
+       13.759365
+      ],
+      [
+       "official-mgpny",
+       13.484906
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-56622016",
+       0.835496
+      ],
+      [
+       "official-mgpny",
+       0.834063
+      ],
+      [
+       "wiki-61351660",
+       0.82909
+      ],
+      [
+       "wiki-47694621",
+       0.818389
+      ],
+      [
+       "wiki-12104225",
+       0.816675
+      ],
+      [
+       "wiki-48392643",
+       0.816013
+      ],
+      [
+       "wiki-70207116",
+       0.811851
+      ],
+      [
+       "wiki-30167302",
+       0.810756
+      ],
+      [
+       "wiki-48916986",
+       0.809995
+      ],
+      [
+       "wiki-35694307",
+       0.809903
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-56622016",
+       0.032787
+      ],
+      [
+       "wiki-61351660",
+       0.031746
+      ],
+      [
+       "wiki-47694621",
+       0.030777
+      ],
+      [
+       "official-mgpny",
+       0.030415
+      ],
+      [
+       "wiki-70207116",
+       0.029631
+      ],
+      [
+       "wiki-43881386",
+       0.029462
+      ],
+      [
+       "wiki-48916986",
+       0.028382
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.027971
+      ],
+      [
+       "wiki-30167302",
+       0.027526
+      ],
+      [
+       "official-mda-fert",
+       0.027222
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q021",
+   "question": "Hamare gaon mein community hall nahi hai. Kya hum apne MP saab se bol sakte hain ki apne fund se banwa dein?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-12104225",
+   "right": [
+    "wiki-12104225"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-38676185",
+       4.875346
+      ],
+      [
+       "wiki-63506922",
+       4.35965
+      ],
+      [
+       "wiki-2865841",
+       3.942614
+      ],
+      [
+       "wiki-33385352",
+       3.598398
+      ],
+      [
+       "wiki-57616727",
+       3.309461
+      ],
+      [
+       "official-rcmrf-mh",
+       2.851527
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-12104225",
+       12.52758
+      ],
+      [
+       "wiki-69520441",
+       12.402735
+      ],
+      [
+       "wiki-50969103",
+       10.172418
+      ],
+      [
+       "wiki-2865841",
+       10.047931
+      ],
+      [
+       "wiki-56808939",
+       10.008665
+      ],
+      [
+       "wiki-25994706",
+       9.480862
+      ],
+      [
+       "official-sfsa",
+       7.045428
+      ],
+      [
+       "wiki-59335054",
+       6.90903
+      ],
+      [
+       "wiki-34629197",
+       6.841577
+      ],
+      [
+       "wiki-63774814",
+       6.450846
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-54459794",
+       0.834147
+      ],
+      [
+       "wiki-12104225",
+       0.829852
+      ],
+      [
+       "official-rvy",
+       0.827593
+      ],
+      [
+       "wiki-46661619",
+       0.824539
+      ],
+      [
+       "wiki-30167302",
+       0.823824
+      ],
+      [
+       "official-pm-vikas",
+       0.820922
+      ],
+      [
+       "wiki-56850666",
+       0.820786
+      ],
+      [
+       "wiki-31106854",
+       0.820537
+      ],
+      [
+       "wiki-39875383",
+       0.820166
+      ],
+      [
+       "wiki-40007229",
+       0.819615
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-12104225",
+       0.032522
+      ],
+      [
+       "wiki-59829175",
+       0.026334
+      ],
+      [
+       "wiki-2865841",
+       0.02524
+      ],
+      [
+       "wiki-57150286",
+       0.024451
+      ],
+      [
+       "wiki-69520441",
+       0.024194
+      ],
+      [
+       "wiki-44080361",
+       0.024128
+      ],
+      [
+       "wiki-22899601",
+       0.023669
+      ],
+      [
+       "wiki-63506922",
+       0.023431
+      ],
+      [
+       "wiki-30167302",
+       0.023018
+      ],
+      [
+       "official-rcmrf-mh",
+       0.022989
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q022",
+   "question": "I earn well now and don't need the money I get back on my gas cylinder. How do I stop it so that a poorer family benefits?",
+   "lang": "en",
+   "scheme_id": "wiki-50287691",
+   "right": [
+    "wiki-50287691"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-25163313",
+       5.474608
+      ],
+      [
+       "official-htevel",
+       4.752123
+      ],
+      [
+       "official-tcbprwrsgisa",
+       3.979583
+      ],
+      [
+       "wiki-65396642",
+       3.757694
+      ],
+      [
+       "wiki-51397340",
+       3.69761
+      ],
+      [
+       "wiki-35694196",
+       3.455966
+      ],
+      [
+       "wiki-69480041",
+       3.455966
+      ],
+      [
+       "official-tssad",
+       3.361997
+      ],
+      [
+       "wiki-43063591",
+       2.926897
+      ],
+      [
+       "official-ptpapmh",
+       2.798049
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "official-scsp-ewscf",
+       22.33054
+      ],
+      [
+       "official-wbkanyashree",
+       22.06625
+      ],
+      [
+       "wiki-64462283",
+       21.114723
+      ],
+      [
+       "wiki-50632717",
+       20.710801
+      ],
+      [
+       "wiki-30167302",
+       19.181059
+      ],
+      [
+       "wiki-38169567",
+       18.579605
+      ],
+      [
+       "official-svayhr",
+       18.223438
+      ],
+      [
+       "official-1pmy",
+       18.097346
+      ],
+      [
+       "official-mda-fert",
+       17.893035
+      ],
+      [
+       "wiki-875125",
+       17.546555
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-50287691",
+       0.845938
+      ],
+      [
+       "wiki-52925658",
+       0.832547
+      ],
+      [
+       "wiki-50632717",
+       0.830967
+      ],
+      [
+       "wiki-31106854",
+       0.825047
+      ],
+      [
+       "official-cmhisn",
+       0.824855
+      ],
+      [
+       "official-pm-vikas",
+       0.824529
+      ],
+      [
+       "wiki-46661517",
+       0.82393
+      ],
+      [
+       "official-ptvsme",
+       0.823448
+      ],
+      [
+       "wiki-66483001",
+       0.823326
+      ],
+      [
+       "official-mms",
+       0.822911
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 10,
+     "top": [
+      [
+       "wiki-50632717",
+       0.031498
+      ],
+      [
+       "official-cmhisn",
+       0.029469
+      ],
+      [
+       "official-wbkanyashree",
+       0.02724
+      ],
+      [
+       "official-1pmy",
+       0.026901
+      ],
+      [
+       "wiki-46661517",
+       0.026553
+      ],
+      [
+       "official-cpy",
+       0.026519
+      ],
+      [
+       "wiki-5892435",
+       0.026389
+      ],
+      [
+       "wiki-66483001",
+       0.025987
+      ],
+      [
+       "official-scsp-ewscf",
+       0.025402
+      ],
+      [
+       "wiki-50287691",
+       0.025402
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q023",
+   "question": "The anganwadi in our village has a leaking roof and no toys. I heard a private company makes them new and also teaches women a skill, how do we ask for that?",
+   "lang": "en",
+   "scheme_id": "wiki-69520441",
+   "right": [
+    "wiki-69520441"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-39595000",
+       8.66531
+      ],
+      [
+       "wiki-16387185",
+       7.677994
+      ],
+      [
+       "official-atwtctc",
+       6.98315
+      ],
+      [
+       "wiki-23355542",
+       6.769775
+      ],
+      [
+       "wiki-48535552",
+       6.769775
+      ],
+      [
+       "official-tssad",
+       5.284604
+      ],
+      [
+       "wiki-51397340",
+       4.962238
+      ],
+      [
+       "official-sfsa",
+       4.912312
+      ],
+      [
+       "official-nattfeivtaed",
+       4.696227
+      ],
+      [
+       "official-ptpapmh",
+       4.284248
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 7,
+     "top": [
+      [
+       "wiki-16387185",
+       22.466553
+      ],
+      [
+       "official-wbkanyashree",
+       20.909618
+      ],
+      [
+       "wiki-47694621",
+       18.326612
+      ],
+      [
+       "wiki-44620322",
+       17.870851
+      ],
+      [
+       "wiki-30167302",
+       17.341709
+      ],
+      [
+       "wiki-31014942",
+       16.744375
+      ],
+      [
+       "wiki-69520441",
+       16.712142
+      ],
+      [
+       "wiki-64462283",
+       15.738805
+      ],
+      [
+       "wiki-61512537",
+       15.493959
+      ],
+      [
+       "official-nattfeivtaed",
+       14.9571
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-pm-vikas",
+       0.831722
+      ],
+      [
+       "wiki-31882139",
+       0.829095
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.828876
+      ],
+      [
+       "wiki-39881620",
+       0.826011
+      ],
+      [
+       "official-ptvsme",
+       0.824973
+      ],
+      [
+       "wiki-48916986",
+       0.824045
+      ],
+      [
+       "wiki-16387185",
+       0.821608
+      ],
+      [
+       "wiki-12104225",
+       0.819949
+      ],
+      [
+       "wiki-14890682",
+       0.818699
+      ],
+      [
+       "wiki-27091917",
+       0.818565
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-16387185",
+       0.031319
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.02886
+      ],
+      [
+       "wiki-48916986",
+       0.028665
+      ],
+      [
+       "wiki-12104225",
+       0.027052
+      ],
+      [
+       "official-wbkanyashree",
+       0.026999
+      ],
+      [
+       "wiki-39721876",
+       0.025603
+      ],
+      [
+       "wiki-47694621",
+       0.025488
+      ],
+      [
+       "official-nattfeivtaed",
+       0.024702
+      ],
+      [
+       "wiki-39881620",
+       0.024634
+      ],
+      [
+       "official-fcsv",
+       0.023529
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q024",
+   "question": "Hindi medium se BSc kar raha hoon, physics ki acchi kitaabein sirf English mein hain. Apni bhasha mein kahan milengi?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-25790874",
+   "right": [
+    "wiki-25790874"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-68050613",
+       9.993278
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 3,
+     "top": [
+      [
+       "wiki-68050613",
+       22.518686
+      ],
+      [
+       "wiki-8228501",
+       13.922179
+      ],
+      [
+       "wiki-25790874",
+       13.779595
+      ],
+      [
+       "wiki-43881386",
+       9.163806
+      ],
+      [
+       "official-sfsa",
+       7.045428
+      ],
+      [
+       "wiki-53651539",
+       6.522684
+      ],
+      [
+       "wiki-16387185",
+       6.235659
+      ],
+      [
+       "wiki-8031984",
+       6.145517
+      ],
+      [
+       "official-pmsscsn",
+       5.97283
+      ],
+      [
+       "wiki-57150286",
+       5.884583
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "official-kvny",
+       0.838349
+      ],
+      [
+       "wiki-25790874",
+       0.830877
+      ],
+      [
+       "wiki-8228501",
+       0.828288
+      ],
+      [
+       "wiki-21488758",
+       0.818181
+      ],
+      [
+       "official-pm-vikas",
+       0.815713
+      ],
+      [
+       "wiki-68050613",
+       0.81484
+      ],
+      [
+       "wiki-60073694",
+       0.8087
+      ],
+      [
+       "wiki-44310194",
+       0.80858
+      ],
+      [
+       "wiki-49473880",
+       0.807169
+      ],
+      [
+       "wiki-43881386",
+       0.807026
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-25790874",
+       0.032002
+      ],
+      [
+       "wiki-8228501",
+       0.032002
+      ],
+      [
+       "wiki-68050613",
+       0.031545
+      ],
+      [
+       "wiki-43881386",
+       0.029911
+      ],
+      [
+       "wiki-14890682",
+       0.025679
+      ],
+      [
+       "wiki-75036329",
+       0.024846
+      ],
+      [
+       "wiki-41815414",
+       0.024286
+      ],
+      [
+       "wiki-48565717",
+       0.023528
+      ],
+      [
+       "official-sfsa",
+       0.02152
+      ],
+      [
+       "official-pmsscsn",
+       0.021437
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q025",
+   "question": "I am from an SC family in Puducherry. I dream of seeing where Babasaheb was born and the Nagpur ground where he became a Buddhist. Is there a free group tour?",
+   "lang": "en",
+   "scheme_id": "official-dbrasvpcdbrali",
+   "right": [
+    "official-dbrasvpcdbrali"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-25163313",
+       8.382477
+      ],
+      [
+       "wiki-43063591",
+       8.181867
+      ],
+      [
+       "wiki-51397340",
+       6.222888
+      ],
+      [
+       "official-ptpapmh",
+       5.909021
+      ],
+      [
+       "official-tssad",
+       5.832132
+      ],
+      [
+       "official-mpmgarssc",
+       5.158943
+      ],
+      [
+       "wiki-83785344",
+       4.589371
+      ],
+      [
+       "wiki-74383877",
+       4.509536
+      ],
+      [
+       "wiki-39741023",
+       4.147438
+      ],
+      [
+       "official-cdpnerec",
+       3.867261
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-dbrasvpcdbrali",
+       23.677844
+      ],
+      [
+       "wiki-40007229",
+       19.315535
+      ],
+      [
+       "official-mpmgarssc",
+       18.53703
+      ],
+      [
+       "official-tssad",
+       16.820385
+      ],
+      [
+       "official-scsp-ewscf",
+       16.63763
+      ],
+      [
+       "wiki-25163313",
+       15.485906
+      ],
+      [
+       "wiki-5892435",
+       14.964019
+      ],
+      [
+       "wiki-43881386",
+       14.91969
+      ],
+      [
+       "official-ssdcws",
+       14.897272
+      ],
+      [
+       "official-wbkanyashree",
+       13.909534
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "official-dbrasvpcdbrali",
+       0.850529
+      ],
+      [
+       "wiki-83785344",
+       0.830466
+      ],
+      [
+       "official-mpmgarssc",
+       0.821391
+      ],
+      [
+       "wiki-21488758",
+       0.819657
+      ],
+      [
+       "wiki-44310194",
+       0.817661
+      ],
+      [
+       "wiki-56054176",
+       0.816167
+      ],
+      [
+       "official-pduaydcw",
+       0.813343
+      ],
+      [
+       "wiki-39595000",
+       0.811994
+      ],
+      [
+       "wiki-875125",
+       0.8119
+      ],
+      [
+       "wiki-43881386",
+       0.81085
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-dbrasvpcdbrali",
+       0.032787
+      ],
+      [
+       "official-mpmgarssc",
+       0.031746
+      ],
+      [
+       "wiki-43881386",
+       0.028992
+      ],
+      [
+       "wiki-56054176",
+       0.026646
+      ],
+      [
+       "wiki-40007229",
+       0.026129
+      ],
+      [
+       "wiki-83785344",
+       0.025653
+      ],
+      [
+       "wiki-21488758",
+       0.024971
+      ],
+      [
+       "wiki-59507194",
+       0.024877
+      ],
+      [
+       "wiki-39595000",
+       0.02388
+      ],
+      [
+       "wiki-54459794",
+       0.023148
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q026",
+   "question": "I want my daughter to learn everything in English, but private fees in Raipur are too high. Is there a free government option till class 8?",
+   "lang": "en",
+   "scheme_id": "wiki-68050613",
+   "right": [
+    "wiki-68050613"
+   ],
+   "methods": {
+    "title": {
+     "place": 4,
+     "top": [
+      [
+       "wiki-43063591",
+       6.80785
+      ],
+      [
+       "wiki-40007229",
+       6.588325
+      ],
+      [
+       "official-ptpapmh",
+       5.950117
+      ],
+      [
+       "wiki-68050613",
+       4.996639
+      ],
+      [
+       "wiki-83785344",
+       4.589371
+      ],
+      [
+       "official-uasebcote",
+       4.463917
+      ],
+      [
+       "official-itg",
+       3.604176
+      ],
+      [
+       "official-nattfeivtaed",
+       3.493684
+      ],
+      [
+       "official-psw",
+       3.259407
+      ],
+      [
+       "wiki-33624996",
+       3.215453
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 3,
+     "top": [
+      [
+       "official-lfs-sebc",
+       21.324241
+      ],
+      [
+       "official-mda-fert",
+       19.939173
+      ],
+      [
+       "wiki-68050613",
+       18.869368
+      ],
+      [
+       "official-scsp-ewscf",
+       16.908452
+      ],
+      [
+       "wiki-39595000",
+       16.331037
+      ],
+      [
+       "official-uasebcote",
+       16.326232
+      ],
+      [
+       "official-svayhr",
+       16.240647
+      ],
+      [
+       "wiki-39803018",
+       14.945954
+      ],
+      [
+       "official-cpy",
+       14.366338
+      ],
+      [
+       "wiki-6914082",
+       13.597515
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-uasebcote",
+       0.849282
+      ],
+      [
+       "wiki-39721876",
+       0.846415
+      ],
+      [
+       "wiki-39803018",
+       0.843512
+      ],
+      [
+       "official-dcs-tl",
+       0.838135
+      ],
+      [
+       "official-pm-vikas",
+       0.836825
+      ],
+      [
+       "wiki-39595000",
+       0.836329
+      ],
+      [
+       "official-kvny",
+       0.83509
+      ],
+      [
+       "wiki-39881620",
+       0.834982
+      ],
+      [
+       "official-1pmy",
+       0.834926
+      ],
+      [
+       "wiki-5892435",
+       0.834608
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 5,
+     "top": [
+      [
+       "official-uasebcote",
+       0.031545
+      ],
+      [
+       "wiki-39803018",
+       0.030579
+      ],
+      [
+       "wiki-39595000",
+       0.030536
+      ],
+      [
+       "official-dcs-tl",
+       0.028612
+      ],
+      [
+       "wiki-68050613",
+       0.028531
+      ],
+      [
+       "official-1pmy",
+       0.028382
+      ],
+      [
+       "official-kvny",
+       0.028083
+      ],
+      [
+       "official-lfs-sebc",
+       0.027888
+      ],
+      [
+       "official-wbkanyashree",
+       0.025479
+      ],
+      [
+       "official-sfsa",
+       0.024697
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q027",
+   "question": "22 saal ka hoon, graduation ho gaya par experience nahi hai. Sarkar kisi badi company mein ek saal kaam seekhne ka mauka dilati hai kya?",
+   "lang": "hinglish",
+   "scheme_id": "wiki-80493431",
+   "right": [
+    "wiki-80493431"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-pm-vikas",
+       4.996639
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-69520441",
+       11.285214
+      ],
+      [
+       "wiki-80493431",
+       10.605458
+      ],
+      [
+       "official-itg",
+       7.351388
+      ],
+      [
+       "official-pg-igssgc",
+       7.262857
+      ],
+      [
+       "official-pm-vikas",
+       6.985438
+      ],
+      [
+       "wiki-49473880",
+       6.764669
+      ],
+      [
+       "wiki-41815414",
+       6.726003
+      ],
+      [
+       "wiki-46547504",
+       6.609279
+      ],
+      [
+       "official-mms",
+       5.750429
+      ],
+      [
+       "official-msws",
+       5.691658
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-kvny",
+       0.832599
+      ],
+      [
+       "official-mpmgarssc",
+       0.822431
+      ],
+      [
+       "official-pduaydcw",
+       0.821478
+      ],
+      [
+       "official-pm-vikas",
+       0.819851
+      ],
+      [
+       "official-sbsdaadc",
+       0.819027
+      ],
+      [
+       "official-vp-goa",
+       0.818622
+      ],
+      [
+       "official-htevel",
+       0.818493
+      ],
+      [
+       "wiki-77435167",
+       0.818423
+      ],
+      [
+       "official-lfs-sebc",
+       0.817431
+      ],
+      [
+       "wiki-56851090",
+       0.817396
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "official-pm-vikas",
+       0.03101
+      ],
+      [
+       "wiki-80493431",
+       0.030214
+      ],
+      [
+       "official-pg-igssgc",
+       0.02782
+      ],
+      [
+       "wiki-49473880",
+       0.026646
+      ],
+      [
+       "official-msws",
+       0.026631
+      ],
+      [
+       "official-itg",
+       0.025774
+      ],
+      [
+       "official-mms",
+       0.025482
+      ],
+      [
+       "wiki-30968552",
+       0.025321
+      ],
+      [
+       "official-tcbprwrsgisa",
+       0.024568
+      ],
+      [
+       "official-ptvsme",
+       0.024503
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q028",
+   "question": "My neighbour in Goa will be in hospital for months and her two children have nobody. How can our family take them in for some time?",
+   "lang": "en",
+   "scheme_id": "official-fcsv",
+   "right": [
+    "official-fcsv"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-25163313",
+       8.382477
+      ],
+      [
+       "official-nstdtd",
+       4.996639
+      ],
+      [
+       "official-sfsa",
+       4.912312
+      ],
+      [
+       "official-nattfeivtaed",
+       4.696227
+      ],
+      [
+       "wiki-39595000",
+       4.517873
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ],
+      [
+       "wiki-48392643",
+       4.182069
+      ],
+      [
+       "wiki-35699892",
+       3.89273
+      ],
+      [
+       "official-atwtctc",
+       3.640837
+      ],
+      [
+       "official-pdytcsc",
+       3.640837
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-fcsv",
+       19.738915
+      ],
+      [
+       "official-cmhisn",
+       18.856637
+      ],
+      [
+       "wiki-25163313",
+       18.3209
+      ],
+      [
+       "official-maapbandocwwb",
+       18.261799
+      ],
+      [
+       "official-mda-fert",
+       18.249016
+      ],
+      [
+       "official-cpy",
+       18.232652
+      ],
+      [
+       "wiki-63774814",
+       16.336444
+      ],
+      [
+       "official-sdd",
+       16.33449
+      ],
+      [
+       "official-rcmrf-mh",
+       15.487204
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       15.438283
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 7,
+     "top": [
+      [
+       "wiki-46661517",
+       0.853837
+      ],
+      [
+       "official-cmhisn",
+       0.843898
+      ],
+      [
+       "wiki-38693784",
+       0.840336
+      ],
+      [
+       "official-mms",
+       0.837878
+      ],
+      [
+       "official-igndps",
+       0.836642
+      ],
+      [
+       "wiki-62933042",
+       0.83535
+      ],
+      [
+       "official-fcsv",
+       0.83479
+      ],
+      [
+       "official-rvy",
+       0.834576
+      ],
+      [
+       "wiki-49122173",
+       0.834454
+      ],
+      [
+       "wiki-1104894",
+       0.833715
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "official-cmhisn",
+       0.032258
+      ],
+      [
+       "official-fcsv",
+       0.031319
+      ],
+      [
+       "official-cpy",
+       0.028139
+      ],
+      [
+       "official-igndps",
+       0.02773
+      ],
+      [
+       "wiki-37356277",
+       0.027402
+      ],
+      [
+       "official-wbkanyashree",
+       0.027397
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.027106
+      ],
+      [
+       "official-rcmrf-mh",
+       0.026993
+      ],
+      [
+       "wiki-46661517",
+       0.026494
+      ],
+      [
+       "official-maapbandocwwb",
+       0.026263
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q029",
+   "question": "My daughter is in class 11 in Sikar and has taken agriculture. Does Rajasthan give any money to young women who study farming?",
+   "lang": "en",
+   "scheme_id": "official-itg",
+   "right": [
+    "official-itg"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "official-atwtctc",
+       7.514211
+      ],
+      [
+       "official-sfsa",
+       7.163529
+      ],
+      [
+       "wiki-39595000",
+       6.588325
+      ],
+      [
+       "official-uasebcote",
+       5.950117
+      ],
+      [
+       "wiki-50287691",
+       5.474608
+      ],
+      [
+       "wiki-35699892",
+       5.42244
+      ],
+      [
+       "official-nattfeivtaed",
+       5.140955
+      ],
+      [
+       "official-pcardbpt",
+       4.763333
+      ],
+      [
+       "official-wbedrj",
+       4.509536
+      ],
+      [
+       "wiki-35694196",
+       3.852354
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "official-sfsa",
+       21.797619
+      ],
+      [
+       "wiki-56850666",
+       16.567001
+      ],
+      [
+       "wiki-8228501",
+       15.619944
+      ],
+      [
+       "official-cmenspy",
+       15.277416
+      ],
+      [
+       "official-wbedrj",
+       15.166009
+      ],
+      [
+       "official-pcardbpt",
+       14.289283
+      ],
+      [
+       "official-atwtctc",
+       14.147275
+      ],
+      [
+       "wiki-48565717",
+       14.054506
+      ],
+      [
+       "official-pduaydcw",
+       13.924205
+      ],
+      [
+       "wiki-75036329",
+       13.86383
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "official-itg",
+       0.9025
+      ],
+      [
+       "official-wbedrj",
+       0.861694
+      ],
+      [
+       "official-sfsa",
+       0.857644
+      ],
+      [
+       "official-rkvp",
+       0.853477
+      ],
+      [
+       "wiki-48494550",
+       0.852517
+      ],
+      [
+       "official-pm-vikas",
+       0.852434
+      ],
+      [
+       "official-cmenspy",
+       0.852049
+      ],
+      [
+       "official-kvny",
+       0.849066
+      ],
+      [
+       "official-sbsdaadc",
+       0.84857
+      ],
+      [
+       "official-vp-goa",
+       0.848147
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 5,
+     "top": [
+      [
+       "official-sfsa",
+       0.032266
+      ],
+      [
+       "official-wbedrj",
+       0.031514
+      ],
+      [
+       "official-cmenspy",
+       0.03055
+      ],
+      [
+       "wiki-56850666",
+       0.029116
+      ],
+      [
+       "official-itg",
+       0.028442
+      ],
+      [
+       "official-rkvp",
+       0.027119
+      ],
+      [
+       "official-pduaydcw",
+       0.026257
+      ],
+      [
+       "official-vp-goa",
+       0.025397
+      ],
+      [
+       "wiki-48565717",
+       0.02491
+      ],
+      [
+       "wiki-37356277",
+       0.024853
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q030",
+   "question": "Kohima se hoon, ST hoon, BA first year mein admission liya hai. Papa saal ka 2 lakh kamate hain, fees ke liye madad milegi kya?",
+   "lang": "hinglish",
+   "scheme_id": "official-pmsscsn",
+   "right": [
+    "official-pmsscsn"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-61512537",
+       5.463541
+      ],
+      [
+       "official-pm-vikas",
+       4.996639
+      ],
+      [
+       "wiki-77528040",
+       4.996639
+      ],
+      [
+       "wiki-72186128",
+       4.940909
+      ],
+      [
+       "wiki-39741023",
+       4.595428
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 8,
+     "top": [
+      [
+       "wiki-69520441",
+       16.961945
+      ],
+      [
+       "official-lfs-sebc",
+       14.763184
+      ],
+      [
+       "official-pg-igssgc",
+       13.157895
+      ],
+      [
+       "wiki-82432574",
+       12.923138
+      ],
+      [
+       "wiki-47694161",
+       12.367603
+      ],
+      [
+       "wiki-77528040",
+       11.259129
+      ],
+      [
+       "wiki-37356277",
+       10.876203
+      ],
+      [
+       "official-pmsscsn",
+       10.811953
+      ],
+      [
+       "wiki-61512537",
+       10.323744
+      ],
+      [
+       "wiki-6914082",
+       9.965547
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-wbkanyashree",
+       0.838409
+      ],
+      [
+       "official-kvny",
+       0.833925
+      ],
+      [
+       "official-cmenspy",
+       0.831554
+      ],
+      [
+       "wiki-74390725",
+       0.831067
+      ],
+      [
+       "wiki-46661517",
+       0.830986
+      ],
+      [
+       "wiki-49122173",
+       0.82782
+      ],
+      [
+       "official-mpmgarssc",
+       0.827477
+      ],
+      [
+       "official-msydaadc",
+       0.827288
+      ],
+      [
+       "official-sfsa",
+       0.827074
+      ],
+      [
+       "wiki-48494550",
+       0.826253
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 3,
+     "top": [
+      [
+       "wiki-37356277",
+       0.02901
+      ],
+      [
+       "official-sfsa",
+       0.028191
+      ],
+      [
+       "official-pmsscsn",
+       0.027864
+      ],
+      [
+       "wiki-47694161",
+       0.02758
+      ],
+      [
+       "official-kvny",
+       0.027493
+      ],
+      [
+       "wiki-49122173",
+       0.026916
+      ],
+      [
+       "official-lfs-sebc",
+       0.026882
+      ],
+      [
+       "official-pg-igssgc",
+       0.026743
+      ],
+      [
+       "official-cmhisn",
+       0.026671
+      ],
+      [
+       "wiki-45231744",
+       0.02532
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q001",
+   "question": "I live in Ahmedabad and came back last month from the holy mountain and lake in Tibet. The trip cost me a lot, can the state give me some money for it?",
+   "lang": "en",
+   "scheme_id": "official-kdy",
+   "right": [
+    "official-kdy"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": [
+      [
+       "wiki-51397340",
+       9.833123
+      ],
+      [
+       "official-tssad",
+       8.850621
+      ],
+      [
+       "wiki-50287691",
+       5.474608
+      ],
+      [
+       "official-sfsa",
+       4.912312
+      ],
+      [
+       "official-nattfeivtaed",
+       4.696227
+      ],
+      [
+       "wiki-30968552",
+       4.589371
+      ],
+      [
+       "wiki-39595000",
+       4.517873
+      ],
+      [
+       "wiki-74383877",
+       4.509536
+      ],
+      [
+       "official-ptpapmh",
+       4.284248
+      ],
+      [
+       "official-apvcrrm",
+       4.262854
+      ]
+     ]
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "official-scsp-ewscf",
+       17.415854
+      ],
+      [
+       "wiki-37356277",
+       16.520709
+      ],
+      [
+       "wiki-5892435",
+       14.38153
+      ],
+      [
+       "official-sdd",
+       14.154826
+      ],
+      [
+       "official-msws",
+       13.771092
+      ],
+      [
+       "official-igndps",
+       13.635909
+      ],
+      [
+       "wiki-2865841",
+       12.722439
+      ],
+      [
+       "official-psw",
+       12.711793
+      ],
+      [
+       "wiki-56282264",
+       12.701842
+      ],
+      [
+       "wiki-8031984",
+       12.68631
+      ]
+     ]
+    },
+    "meaning": {
+     "place": null,
+     "top": [
+      [
+       "official-faftcc",
+       0.836681
+      ],
+      [
+       "official-dbrasvpcdbrali",
+       0.833084
+      ],
+      [
+       "official-tdp-mdtlhv",
+       0.829622
+      ],
+      [
+       "wiki-53651539",
+       0.829216
+      ],
+      [
+       "official-ptvsme",
+       0.8292
+      ],
+      [
+       "official-farsrwhrisewsaadc",
+       0.828407
+      ],
+      [
+       "wiki-875125",
+       0.828042
+      ],
+      [
+       "wiki-49122173",
+       0.825582
+      ],
+      [
+       "official-sfaleopc",
+       0.82536
+      ],
+      [
+       "official-sbsdaadc",
+       0.824829
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-49122173",
+       0.027864
+      ],
+      [
+       "wiki-5892435",
+       0.027778
+      ],
+      [
+       "wiki-59826197",
+       0.027778
+      ],
+      [
+       "official-sdd",
+       0.027119
+      ],
+      [
+       "official-scsp-ewscf",
+       0.026393
+      ],
+      [
+       "wiki-875125",
+       0.025564
+      ],
+      [
+       "wiki-53651539",
+       0.024634
+      ],
+      [
+       "wiki-38693784",
+       0.024611
+      ],
+      [
+       "official-igndps",
+       0.02408
+      ],
+      [
+       "official-tdp-mdtlhv",
+       0.024003
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

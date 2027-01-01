@@ -46,5 +46,17 @@
   "torch": "2.16.0",
   "transformers": "5.27.1",
   "sentence-transformers": "6.3.0"
+ },
+ "questions_dev": {
+  "file": "questions_dev.npy",
+  "sha256": "80efd79591f4d8e6bd1196da6185865941f703756d96b458ac9b0390c2aa100f",
+  "rows": 30,
+  "numbers_per_row": 384,
+  "sha256_of_texts": "a36dd340f44425687bbd17481ca4a293e2a75583d0e908632b1df1f6b15084cd",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "sentence-transformers": "6.3.0"
  }
 }

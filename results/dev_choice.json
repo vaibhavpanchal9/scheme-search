@@ -1,0 +1,26 @@
+{
+ "rule": "the highest average MRR@10 of BM25 and meaning search on dev; on a tie the shorter passages, then no title",
+ "mrr@10": {
+  "passages_150": {
+   "bm25": 0.386481,
+   "meaning": 0.320728,
+   "average": 0.353604
+  },
+  "passages_150_title": {
+   "bm25": 0.365966,
+   "meaning": 0.318135,
+   "average": 0.342051
+  },
+  "passages_300": {
+   "bm25": 0.371878,
+   "meaning": 0.362169,
+   "average": 0.367024
+  },
+  "passages_300_title": {
+   "bm25": 0.336283,
+   "meaning": 0.461111,
+   "average": 0.398697
+  }
+ },
+ "chosen": "passages_300_title"
+}
