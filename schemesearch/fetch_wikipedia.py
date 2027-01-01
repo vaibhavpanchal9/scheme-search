@@ -3,10 +3,10 @@
     python -m schemesearch.fetch_wikipedia list     which pages are in the category
     python -m schemesearch.fetch_wikipedia texts    the text of each page, one request for each
 
-This is the only file of the project that uses the network, and it asks one address only: the API of
-the English Wikipedia. Every answer is saved in cache/wikipedia/ as it came. What is in the cache is
-never asked for again, so a stopped run goes on where it stopped, and a change to the cleaning
-(corpus.py) needs no second fetch.
+It asks one address only: the API of the English Wikipedia. The one other file that uses the network
+is embed.py, which downloads the model once. Every answer is saved in cache/wikipedia/ as it came.
+What is in the cache is never asked for again, so a stopped run goes on where it stopped, and a
+change to the cleaning (corpus.py) needs no second fetch.
 """
 
 import argparse

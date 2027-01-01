@@ -141,10 +141,16 @@ def test_text_and_revision_id_are_asked_for_in_one_request():
     assert "ids" in params["rvprop"]
 
 
-def test_only_this_script_uses_the_network_and_only_for_wikipedia():
-    """SPEC.md section 9, rule 2: no code of this project may open the official site."""
-    network = re.compile(r"urllib\.request|http\.client|import (requests|httpx|aiohttp|socket)")
-    users = [p.name for p in CODE.glob("*.py") if network.search(p.read_text(encoding="utf-8"))]
-    assert users == ["fetch_wikipedia.py"]
+def test_only_two_files_use_the_network_and_none_opens_the_official_site():
+    """SPEC.md section 9, rule 2. embed.py downloads the model, and this script asks Wikipedia."""
+    network = re.compile(
+        r"urllib\.request|http\.client|import (requests|httpx|aiohttp|socket)|huggingface_hub"
+    )
+    texts = {p.name: p.read_text(encoding="utf-8") for p in CODE.glob("*.py")}
+    assert sorted(n for n, t in texts.items() if network.search(t)) == [
+        "embed.py",
+        "fetch_wikipedia.py",
+    ]
+    assert not re.search(r"https?://|myscheme", texts["embed.py"])
     code = (CODE / "fetch_wikipedia.py").read_text(encoding="utf-8")
     assert set(re.findall(r"https?://([\w.]+)", code)) == {"en.wikipedia.org", "github.com"}

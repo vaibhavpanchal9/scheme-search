@@ -301,3 +301,23 @@ no test in CI needs the model.
 **The saved vectors** go into `artifacts/`, with a list that holds the sha256 of each file, the sha256
 of the texts they were made from, the model and its revision. So nobody can mix up the vectors of one
 setting with the passages of another: the program refuses them.
+
+## 2027-01-01 (14): the model is on the Mac, and what was checked
+
+Packages and model together take about 1.6 GB on the disk. Only the eight files of entry (13) were
+downloaded. `transformers` 5.27.1 and `tokenizers` 0.23.3 are pinned too, because they decide how a
+text is cut into tokens.
+
+Checked with the real model, on a few made-up sentences and with the network blocked:
+
+- The file of weights has the sha256 that its page names.
+- The vectors are the same as vectors made by hand with average pooling and length 1. The largest
+  difference in any number was 0.000000015.
+- A second run gives exactly the same vectors. If a text goes in alone and not with others, a number
+  changes by 0.0000001 at most. So the saved vectors count, and the order of the texts is fixed.
+- A text of more than 512 tokens is cut off there: a change after that place changes nothing.
+- The first version of the token counter counted a space at the end of a text as one token more than
+  the model does. Now the counter is the model's own tokenizer.
+
+This check is no result of the project. No real document and no question of Vaibhav was used, and
+nothing was chosen by it.

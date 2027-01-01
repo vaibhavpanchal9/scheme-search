@@ -53,7 +53,15 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 
 **Show no search result on the real documents** before the questions are frozen (log entry 11).
 
-Only `fetch_wikipedia.py` may use the network. A test holds that.
+```
+.venv/bin/python -m pip install -r requirements-model.txt   # ask first: only to make vectors
+.venv/bin/python -m schemesearch.embed download             # ask first: the model, once
+.venv/bin/python -m schemesearch.embed lengths              # after the freeze: what is too long
+.venv/bin/python -m schemesearch.embed passages             # after the freeze: the vectors
+```
+
+Only `fetch_wikipedia.py` and `embed.py download` may use the network. A test holds that. No test may
+need the model.
 
 ```
 .venv/bin/python -m schemesearch.parse_official          # check the saved pages, no network
@@ -66,7 +74,8 @@ Only `fetch_wikipedia.py` may use the network. A test holds that.
 - `data/`: the frozen documents, with manifest and attribution.
 - `official_raw/`: the official pages, as Vaibhav saved them. **Not in git.** The manifest keeps the
   sha256 of each. No test may need them: the parser is tested on a small made-up page.
-- `cache/`: the raw answers of Wikipedia's API. **Not in git.**
+- `cache/`: the raw answers of Wikipedia's API, and the model for meaning search. **Not in git.**
+- `artifacts/`: the saved vectors, with their sha256 (from stage 3).
 - `private/`: the author's own notes. **Not in git.**
 - `docs/decisions.md`: the log of decisions.
 
@@ -79,4 +88,6 @@ Only `fetch_wikipedia.py` may use the network. A test holds that.
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
   code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
   log entries (11) and (12).
+- Stage 3 (meaning search): prepared on 1 January 2027, log entry (13). The model is on the Mac. The
+  vectors wait for the freeze of stage 1b.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

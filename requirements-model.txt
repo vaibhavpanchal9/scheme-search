@@ -1,0 +1,8 @@
+# Only for a machine that makes vectors (schemesearch/embed.py). CI does not install this file: it works
+# from the saved vectors. About 200 MB to download, and about 490 MB for the model itself.
+-r requirements.txt
+torch==2.16.0
+sentence-transformers==6.3.0
+# Pinned too, because these two decide how a text is cut into tokens.
+transformers==5.27.1
+tokenizers==0.23.3

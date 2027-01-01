@@ -16,8 +16,8 @@ private/
 # their link, their date and their sha256 (SPEC.md section 4.2; docs/decisions.md, 2027-01-01 (4)).
 official_raw/
 
-# The raw answers of Wikipedia's API. Kept on the Mac so that a change to the cleaning needs no
-# second fetch.
+# The raw answers of Wikipedia's API, kept on the Mac so that a change to the cleaning needs no second
+# fetch. And the model for meaning search: requirements-model.txt and embed.py get it again.
 cache/
 
 # macOS

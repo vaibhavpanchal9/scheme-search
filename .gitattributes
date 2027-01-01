@@ -1,2 +1,3 @@
 # The sha256 of the frozen files must hold on every computer: git may not change their line ends.
 data/** -text
+artifacts/** -text
