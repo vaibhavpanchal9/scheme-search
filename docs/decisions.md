@@ -181,3 +181,58 @@ of a scheme's own results stay, such as the books of the "National Translation M
 
 The files in `data/` are built again from the same raw answers. The documents are not frozen yet, and
 no question is written yet.
+
+## 2027-01-01 (11): how the search and the measuring work, before their code
+
+Vaibhav's seven choices for stage 2, written before the code and before any question exists. Under
+each one, "in detail" says what the code does where the choice leaves something open.
+
+**1. Words.** Accents are removed, everything is lowercase, and a word is a run of a-z and 0-9. No
+stop words and no stemming. The browser's search must be able to do exactly the same.
+
+- In detail: the text is taken apart into letters and accents (Unicode NFD), and the signs U+0300 to
+  U+036F are dropped. So "Yojanā" becomes "yojana". Python and a browser both have this step.
+- What follows: "6,000" is the two words "6" and "000", and "farmer's" is "farmer" and "s". Words in
+  Hindi letters are no words for the keyword search. Documents and questions are treated alike.
+
+**2. Passages.** Whole sentences, at most 150 or 300 words, no overlap. A line end also ends a
+sentence. A sentence longer than the limit is cut at the limit. A title that is added does not count.
+
+- In detail: a word is a word of choice 1. A passage takes sentences as long as they fit, also across
+  a line end. A sentence ends at ".", "!" or "?" before a space and a capital letter. So "Rs. 6,000"
+  is not cut in two. "Dr. Singh" can be cut, but only if a passage is full just there.
+- A cut inside a long sentence falls on a space, so a number such as "1,00,000" stays whole.
+- A passage is a piece of the document, letter for letter. Nothing is lost between two passages.
+
+**3. BM25 over passages.** k1 = 1.2, b = 0.75, idf = ln(1 + (N - n + 0.5) / (n + 0.5)). Each
+different word of the question counts once.
+
+- In detail: N is the number of passages, n the number of passages with the word. A word adds
+  idf * tf * (k1 + 1) / (tf + k1 * (1 - b + b * length / average length)), where tf says how often the
+  word is in the passage. If the title is added, its words count in tf and in the length.
+- Title-only search is the same formula. Each title is then one passage.
+
+**4. Ranking.** A document gets the score of its best passage. A document that shares no word with the
+question is not ranked. Ties go by doc_id.
+
+- In detail: doc_ids are compared as text, from small to large. Meaning search shares no words by
+  design, so it ranks every document.
+
+**5. Hybrid.** Add up 1 / (60 + place) from the two document rankings. A document that is missing from
+a ranking gets nothing from it.
+
+- In detail: the first place is 1. The whole rankings are merged, not only their top 10.
+
+**6. Bootstrap.** 10,000 draws of the questions with replacement, a fixed seed, the same draws for all
+methods, and the range from the 2.5 to the 97.5 percentile.
+
+- In detail: the seed is 20270101. The range of a difference comes from the differences question by
+  question. For a part of the questions, such as Hinglish, the draws are made from that part alone.
+  Between two values the percentile is read on a straight line, as numpy does by default.
+
+**7. The two settings on dev.** One choice for all methods: the pair (passage length, title or not)
+with the highest average MRR@10 of BM25 and meaning search. On a tie, the shorter passages, then no
+title.
+
+**No search on the real documents is shown before the questions are frozen.** Reason: whoever has seen
+what a search finds writes other questions. The tests use small made-up documents.
