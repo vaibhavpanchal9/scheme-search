@@ -700,3 +700,18 @@ Written before the change. The data stay made up, and the page is not online yet
 
 The made-up `index.json` and `test.json` do not change. The made-up dev questions ask about the same
 invented schemes.
+
+## 2027-01-01 (31): no two questions may have the same text (adds to entry 16)
+
+Written before the change of the code, and before the freeze of `dev.tsv`.
+
+Vaibhav found a gap in the tool: question 1 had the same text as question 2, and nothing flagged it. Two
+equal questions for two schemes cannot both be right, and one of them would count twice.
+
+- The tool refuses a text that another question already has, and names that question. It cannot be kept
+  with `k`. The check of all saved questions refuses it too. Both look at `dev.tsv` and `test.tsv`
+  together.
+- "The same text" means: the same words in the same order, by entries (11) and (12). So a capital letter
+  or a question mark does not make another question.
+- A refused double does not count as "reworded". That word stays for copied words and words of the title,
+  as in entry (16).
