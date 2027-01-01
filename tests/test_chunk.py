@@ -30,9 +30,13 @@ def test_a_sentence_longer_than_the_limit_is_cut_at_the_limit():
     assert passages(text, 3) == ["Start here.", "One two three", "four five six", "seven. End."]
 
 
-def test_the_cut_inside_a_long_sentence_never_cuts_a_number():
-    # "1,00,000" is three words for the search: 1, 00, 000. Only one of them would still fit.
-    assert passages("it pays 1,00,000 rupees now", 3) == ["it pays", "1,00,000", "rupees now"]
+def test_the_cut_inside_a_long_sentence_falls_on_a_space():
+    # "2018-19" is two words for the search. Only one of them would still fit.
+    assert passages("it began in 2018-19 and ended", 4) == ["it began in", "2018-19 and ended"]
+
+
+def test_a_number_with_commas_is_one_word_of_the_limit():
+    assert passages("it pays 1,00,000 rupees now", 3) == ["it pays 1,00,000", "rupees now"]
 
 
 def test_an_added_title_is_searched_and_does_not_count_for_the_limit():

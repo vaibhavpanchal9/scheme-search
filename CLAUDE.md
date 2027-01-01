@@ -78,5 +78,5 @@ Only `fetch_wikipedia.py` may use the network. A test holds that.
 - Stage 1b (the official pages, the pairs, the passages, the freeze): waits for the saved pages.
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
   code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
-  log entry (11).
+  log entries (11) and (12).
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

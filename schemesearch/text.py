@@ -16,13 +16,17 @@ def tidy(text):
 
 
 ACCENTS = re.compile("[\u0300-\u036f]")
+# The comma in 6,000 and in 1,00,000, but not the one in 17,18 or 2019,2020. ASCII means that \d is
+# 0 to 9 only, as in JavaScript.
+NUMBER_COMMA = re.compile(r"(\d),(?=(?:\d{2,3},)*\d{3}(?!\d))", re.ASCII)
 WORD = re.compile("[a-z0-9]+")
 
 
 def words(text):
-    """The words of a text: no accents, small letters, runs of a-z and 0-9 (log entry 11, choice 1).
+    """The words of a text: runs of a-z and 0-9, without accents, in small letters.
 
-    The browser's search does the same three steps: normalize("NFD"), toLowerCase(), one pattern.
+    A comma inside a number is dropped: 6,000 is the word 6000 (log entries 11 and 12). The search
+    in the browser takes the same steps in the same order.
     """
-    letters_and_accents = unicodedata.normalize("NFD", text)
-    return WORD.findall(ACCENTS.sub("", letters_and_accents).lower())
+    plain = ACCENTS.sub("", unicodedata.normalize("NFD", text))
+    return WORD.findall(NUMBER_COMMA.sub(r"\1", plain).lower())

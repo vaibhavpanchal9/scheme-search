@@ -236,3 +236,30 @@ title.
 
 **No search on the real documents is shown before the questions are frozen.** Reason: whoever has seen
 what a search finds writes other questions. The tests use small made-up documents.
+
+## 2027-01-01 (12): a comma inside a number is dropped (corrects choice 1 of entry 11)
+
+Entry (11) made two words of "6,000": "6" and "000". Now the comma inside a number is dropped before
+the words are made. So "6,000" is the word "6000", and "1,00,000" is the word "100000".
+
+Reason: people type "6000" in a question. With entry (11) that question could not match "6,000" in a
+document. 140 of the 215 articles have at least one number with such a comma. The change was made
+before any question existed.
+
+The pattern for the comma is the same in Python and in JavaScript:
+
+    (\d),(?=(?:\d{2,3},)*\d{3}(?!\d))
+
+In words: a comma after a digit, if groups of two or three digits follow and the last group has
+exactly three. It fits the Indian way (1,00,000) and the western way (100,000). Lists stay lists:
+"17,18" and "2019,2020" stay two numbers each.
+
+- In detail: in Python the pattern reads only the digits 0 to 9, because JavaScript does the same. The
+  order of the steps is: accents, commas, small letters, words.
+- What it changes in the 215 articles: 673 numbers. Only one other pair of digits has a comma between
+  them, in the years "2007-08,08-09", and it stays as it is.
+- What it cannot tell: two numbers of a list without a space, such as "500,600", become one. All 68
+  places in the articles that have this shape were read, and each one is an amount.
+- A number such as "1,00,000" now counts as one word for the length of a passage. Before, it was three.
+
+Everything else in entry (11) stays.
