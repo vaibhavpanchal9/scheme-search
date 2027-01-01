@@ -775,3 +775,62 @@ Checked, each with "yes" or "no" as the only answer:
   scheme and the same top 10, and by the rule it chooses the same setting.
 - The vectors of the 30 questions were made a second time, with the average made by hand. No number
   differs by 0.000001 or more.
+
+## 2027-01-01 (35): the analysis of the test, fixed before the test
+
+Written before its code. The test questions are not finished, and no test result exists. So nobody can
+choose what to look at by what looks good. The code is tested with made-up data only.
+
+`python -m schemesearch.analysis` reads `results/test.json` and writes `results/test_analysis.md`. From
+`data/` it takes only the titles of the schemes. The file has three parts:
+
+1. **By language and by source.** Two tables, one for MRR@10 and one for "in the first 5" (Recall@5). The
+   rows: all questions, English, Hinglish, only Wikipedia's documents, only official pages. The last two
+   are the views of entry (17): the collection holds only that source. Each row names its number of
+   questions, and each value has its 95% range.
+2. **Missed by every method.** The questions where none of the four searches has a right document in the
+   top 10. With the question, its language and the right scheme.
+3. **The three pairs of entry (17).** For each pair: how many questions have a right document in the top 5
+   with both, with only the first, with only the second, and with none. Then the questions of the two
+   middle groups, each with both places.
+
+**No claim is made from it.** The groups are small, and there are many of them. So some will look
+interesting by chance. The file says this at its top. The only claims are the three of entry (17).
+
+Nothing is left out because of what it shows. A later look at something else gets its own file and the
+label "after the test".
+
+## 2027-01-01 (36): how the numbers get into the README and onto the page
+
+Written before its code.
+
+**What counts as the real result.** One function in `guard.py` decides, for the analysis, the README and the
+page. It says no if one of these is not true:
+
+1. `results/test.json` exists, is about the test, and has no mark that it is made up.
+2. The sha256 of every file that it was made from is the one of the file here now. So an invented file
+   without its mark is refused too.
+3. The committed log has the entry "before the test is scored", and it names this `test.tsv`.
+4. Its setting is the one that dev has chosen.
+
+**The README.** `python -m schemesearch.readme` writes the part "What was found" between two markers: the
+three claims word for word, and the table of the four methods with ranges. Nobody writes there by hand.
+Tests hold it:
+
+- Between the markers stands exactly what the script writes. Before the test, that is "Comes after the
+  test."
+- Outside the markers every number is on a list in the test, and the counts come from the files. So no
+  number of a result can stand there.
+- After the test the README may not say any more that the test has not run.
+
+**The page.** `python -m schemesearch.page write` makes the three files of the real page: the index for the
+chosen setting, `test.json`, and the dev file of the same setting. After the build, `page check` compares
+each of them with the built page, byte for byte.
+
+**The workflow** `page.yml` publishes on GitHub Pages. It starts only by hand, never with a push, because
+Vaibhav sees a picture of the real page before it goes online. Its order: is the result real, then all
+checks of `ci.yml`, then the build and `page check`, and only then the deploy.
+
+**The browser's search.** SPEC.md section 8 promises that its check against Python uses the questions too.
+From now on it uses the 30 dev questions, and the test questions only if `results/test.json` exists. It
+prints only how many are the same.
