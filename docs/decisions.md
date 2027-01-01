@@ -673,3 +673,30 @@ holds the files to the frozen passages, without the model.
 
 No question was compared with them. `questions/` is now also under the rule that git changes no line
 ends, because its files are frozen by their sha256 too.
+
+## 2027-01-01 (30): the page after Vaibhav's first look (changes entry 20)
+
+Written before the change. The data stay made up, and the page is not online yet.
+
+- **Author.** Under the headline stands "by Vaibhav Panchal", with a link to the GitHub profile.
+- **The finding comes first.** The three claims of `test.json` stand above the search box, with a link to
+  the numbers. They stand only there. The section with the numbers keeps the rule for a claim and the
+  three differences behind the sentences.
+- **A chart of MRR@10** stands above the table. One row for each method, in the fixed order: a dot for the
+  value and a line for its 95% range, on an axis from 0 to 1. One colour for all, and no mark for the
+  best. The table is its text version. The page says that overlapping lines do not decide anything: a
+  claim looks at the difference, question by question.
+- **The table.** MRR@10 comes first, because it is the main number. The other columns have plain words,
+  with the technical name below: "at place 1" (Recall@1), "in the first 5" (Recall@5), "in the first 10"
+  (Recall@10).
+- **All questions, in two groups:** the test questions, and the dev questions that only served to choose
+  the settings. The dev questions come from a third file, `dev.json`. It is the file that `evaluate.py`
+  writes for dev with the chosen setting. The page shows no average of it, because the settings were
+  chosen on these questions. So their numbers would look too good.
+- **"How it was made"** says who did what, and links to the part of the README about what is weak or
+  missing.
+- **The width.** On a wide screen everything stands in one centred column of 880 pixels. Running text
+  stays a little narrower, because very long lines are hard to read.
+
+The made-up `index.json` and `test.json` do not change. The made-up dev questions ask about the same
+invented schemes.
