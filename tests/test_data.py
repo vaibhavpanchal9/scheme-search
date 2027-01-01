@@ -87,6 +87,8 @@ def test_the_texts_are_clean(articles):
 
 
 def test_the_attribution_names_every_article_with_link_and_revision(manifest):
-    assert (DATA / "ATTRIBUTION.md").read_text(encoding="utf-8") == corpus.attribution(manifest)
+    # The official pages follow after it (tests/test_official_data.py).
+    text = (DATA / "ATTRIBUTION.md").read_text(encoding="utf-8")
+    assert text.startswith(corpus.attribution(manifest))
     for d in manifest["documents"]:
         assert f"(<{d['url']}>) | [{d['revision_id']}]" in corpus.attribution(manifest)

@@ -88,6 +88,7 @@ need the model.
 
 ```
 .venv/bin/python -m schemesearch.parse_official          # check the saved pages, no network
+.venv/bin/python -m schemesearch.official                # official_raw/ -> data/, after corpus
 ```
 
 ## Where things are

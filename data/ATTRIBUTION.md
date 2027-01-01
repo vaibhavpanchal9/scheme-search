@@ -232,3 +232,92 @@ changed since then. The link on each revision id opens the exact version that wa
 | [Vajpayee Arogyasri Yojana](<https://en.wikipedia.org/wiki/Vajpayee_Arogyasri_Yojana>) | [1388084518](https://en.wikipedia.org/w/index.php?oldid=1388084518) |
 | [Welfare schemes for women in India](<https://en.wikipedia.org/wiki/Welfare_schemes_for_women_in_India>) | [1365991841](https://en.wikipedia.org/w/index.php?oldid=1365991841) |
 | [West Bengal Centralised Admission Portal](<https://en.wikipedia.org/wiki/West_Bengal_Centralised_Admission_Portal>) | [1385623795](https://en.wikipedia.org/w/index.php?oldid=1385623795) |
+
+## The official pages
+
+`data/official.jsonl` holds the text of 67 pages of [myScheme](https://www.myscheme.gov.in/), the site
+of the Government of India about its schemes. The source of these texts is myScheme, and not this
+project.
+
+**The site's copyright policy.** It allows to reproduce the material free of charge, if this is done
+accurately and not in a misleading way, and if the source is named:
+[www.myscheme.gov.in/copyright-policy](https://www.myscheme.gov.in/copyright-policy). The MIT licence of this repository is for the code
+only.
+
+**How they were saved.** By hand, in a browser, on 2027-01-01. The pages may have changed since
+then. The site is the place to look before anyone applies for a scheme. This project is not
+connected to it.
+
+**What was changed.** Nothing was reworded. The site's menus, its list of links and its small
+windows are left out. On 2 pages that offer two ways to apply, "Online" and "Offline", only the
+steps of the way that was open are there.
+
+| Page | Saved on |
+|---|---|
+| [100% Penalty Mafi Yojana](<https://www.myscheme.gov.in/schemes/1pmy>) | 2027-01-01 |
+| [A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops](<https://www.myscheme.gov.in/schemes/ptpapmh>) | 2027-01-01 |
+| [Assistance for Planting Vegetable Crops for Raw and Ripe Mandap](<https://www.myscheme.gov.in/schemes/apvcrrm>) | 2027-01-01 |
+| [Assistance to Women for Trainer and Coaches Training Course](<https://www.myscheme.gov.in/schemes/atwtctc>) | 2027-01-01 |
+| [Atal Graha Jyoti Yojana](<https://www.myscheme.gov.in/schemes/agjy>) | 2027-01-01 |
+| [Chief Minister Ekal Nari Samman Pension Yojana](<https://www.myscheme.gov.in/schemes/cmenspy>) | 2027-01-01 |
+| [Chief Minister’s Health Insurance Scheme - Nagaland](<https://www.myscheme.gov.in/schemes/cmhisn>) | 2027-01-01 |
+| [Chikitsa Pratipoorti Yojana](<https://www.myscheme.gov.in/schemes/cpy>) | 2027-01-01 |
+| [Coffee Development Programme in North Eastern Region: Expansion of Coffee](<https://www.myscheme.gov.in/schemes/cdpnerec>) | 2027-01-01 |
+| [Dr. B.R. Ambedkar’s Yatra Scheme to visit the places connected with Dr. B.R. Ambedkar’s life in India](<https://www.myscheme.gov.in/schemes/dbrasvpcdbrali>) | 2027-01-01 |
+| [Establishment and Operation of STEM (Science, Technology, Engineering, Mathematics) Laboratories](<https://www.myscheme.gov.in/schemes/eosteml>) | 2027-01-01 |
+| [Financial Assistance For Renovation And Special Repair Works To Hindu Religious Institutions Situated In Economically Weaker Section Areas / Adi-Dravidar Colonies](<https://www.myscheme.gov.in/schemes/farsrwhrisewsaadc>) | 2027-01-01 |
+| [Financial Assistance for Tagore Cultural Complexes (TCC)](<https://www.myscheme.gov.in/schemes/faftcc>) | 2027-01-01 |
+| [Financial Loan for Training of Commercial Pilot](<https://www.myscheme.gov.in/schemes/flftcp>) | 2027-01-01 |
+| [Foster Care Scheme (Vatsalaya)](<https://www.myscheme.gov.in/schemes/fcsv>) | 2027-01-01 |
+| [Halpati Housing Scheme](<https://www.myscheme.gov.in/schemes/hhs>) | 2027-01-01 |
+| [Hands-on Training and Exposure Visits under Experiential Learning](<https://www.myscheme.gov.in/schemes/htevel>) | 2027-01-01 |
+| [Immunization Programme - Uttarakhand](<https://www.myscheme.gov.in/schemes/ipuk>) | 2027-01-01 |
+| [Incentive To Girls](<https://www.myscheme.gov.in/schemes/itg>) | 2027-01-01 |
+| [Indira Gandhi National Disability Pension Scheme](<https://www.myscheme.gov.in/schemes/igndps>) | 2027-01-01 |
+| [Kailash Darshan Yatra](<https://www.myscheme.gov.in/schemes/kdy>) | 2027-01-01 |
+| [Kanyashree Prakalpa](<https://www.myscheme.gov.in/schemes/wbkanyashree>) | 2027-01-01 |
+| [Krishi Vidya Nidhi Yojana](<https://www.myscheme.gov.in/schemes/kvny>) | 2027-01-01 |
+| [Loan For Foreign Study (S.E.B.C.)](<https://www.myscheme.gov.in/schemes/lfs-sebc>) | 2027-01-01 |
+| [Loan for Small Businesses (DAADC)](<https://www.myscheme.gov.in/schemes/sbsdaadc>) | 2027-01-01 |
+| [Low Altitude Guide Course](<https://www.myscheme.gov.in/schemes/lowaltitudeuk>) | 2027-01-01 |
+| [Mahila Samruddhi Yojana (DAADC)](<https://www.myscheme.gov.in/schemes/msydaadc>) | 2027-01-01 |
+| [Mamasaheb Phadke Management of Govt Adarsh Residential Schools (SC) Scheme](<https://www.myscheme.gov.in/schemes/mpmgarssc>) | 2027-01-01 |
+| [Map Simplification Process](<https://www.myscheme.gov.in/schemes/msp>) | 2027-01-01 |
+| [Market Development Assistance](<https://www.myscheme.gov.in/schemes/mda-fert>) | 2027-01-01 |
+| [Medical Assistance (APB&OCWWB)](<https://www.myscheme.gov.in/schemes/maapbandocwwb>) | 2027-01-01 |
+| [Meghalaya Motorcaravan Scheme](<https://www.myscheme.gov.in/schemes/mms>) | 2027-01-01 |
+| [Meghalaya Sericulture & Weaving Scheme](<https://www.myscheme.gov.in/schemes/msws>) | 2027-01-01 |
+| [Mukhyamantri Gramin Peyjal Nishchay Yojana](<https://www.myscheme.gov.in/schemes/mgpny>) | 2027-01-01 |
+| [Mumkin - Livelihood Generation Scheme](<https://www.myscheme.gov.in/schemes/mlgs>) | 2027-01-01 |
+| [National Award to Teachers (For Excellence in Vocational Training and Entrepreneurship Development)](<https://www.myscheme.gov.in/schemes/nattfeivtaed>) | 2027-01-01 |
+| [National Savings Time Deposit (TD)](<https://www.myscheme.gov.in/schemes/nstdtd>) | 2027-01-01 |
+| [Pandit Dindayal Upadhyay Awas Yojana-Developing Caste Welfare](<https://www.myscheme.gov.in/schemes/pduaydcw>) | 2027-01-01 |
+| [Pension Scheme to Widow](<https://www.myscheme.gov.in/schemes/psw>) | 2027-01-01 |
+| [Personality Development and Yogasan Training Camp for Schedule Caste](<https://www.myscheme.gov.in/schemes/pdytcsc>) | 2027-01-01 |
+| [Police Medal for Meritorious Service](<https://www.myscheme.gov.in/schemes/pmfms>) | 2027-01-01 |
+| [Post Graduate Indira Gandhi Scholarship For Single Girl Child](<https://www.myscheme.gov.in/schemes/pg-igssgc>) | 2027-01-01 |
+| [Post Matric Scholarship To Scheduled Caste Students Of Nagaland](<https://www.myscheme.gov.in/schemes/pmsscsn>) | 2027-01-01 |
+| [Pradhan Mantri Virasat ka Samvardhan](<https://www.myscheme.gov.in/schemes/pm-vikas>) | 2027-01-01 |
+| [Primary Cooperative Agriculture and Rural Development Bank: For Power Tiller](<https://www.myscheme.gov.in/schemes/pcardbpt>) | 2027-01-01 |
+| [Prime Tourism Vehicle Scheme-Meghalaya](<https://www.myscheme.gov.in/schemes/ptvsme>) | 2027-01-01 |
+| [Protection Against Domestic Violence](<https://www.myscheme.gov.in/schemes/padv>) | 2027-01-01 |
+| [Providing Model Maps for Residential Construction](<https://www.myscheme.gov.in/schemes/pmmrc>) | 2027-01-01 |
+| [Raah-Veer Yojana](<https://www.myscheme.gov.in/schemes/rvy>) | 2027-01-01 |
+| [Rajasthan Chief Minister's Relief Fund - Medical Help](<https://www.myscheme.gov.in/schemes/rcmrf-mh>) | 2027-01-01 |
+| [Rashtriya Krishi Vigyan Puraskar](<https://www.myscheme.gov.in/schemes/rkvp>) | 2027-01-01 |
+| [Saral Bijli Bill Scheme](<https://www.myscheme.gov.in/schemes/sbbs>) | 2027-01-01 |
+| [Satfera Samuhlagna (DCW) Scheme](<https://www.myscheme.gov.in/schemes/ssdcws>) | 2027-01-01 |
+| [Scheduled Caste Sub Plan (SCSP): Electrification of Wells of Scheduled Caste Farmers](<https://www.myscheme.gov.in/schemes/scsp-ewscf>) | 2027-01-01 |
+| [Scheme For Study In Abroad](<https://www.myscheme.gov.in/schemes/sfsa>) | 2027-01-01 |
+| [Scheme of Financial Assistance to Literary/Educational Institutions for Organizing Programs/Conferences](<https://www.myscheme.gov.in/schemes/sfaleopc>) | 2027-01-01 |
+| [Sindhu Darshan Scheme](<https://www.myscheme.gov.in/schemes/sdd>) | 2027-01-01 |
+| [Sukhatme National Award in Statistics](<https://www.myscheme.gov.in/schemes/snas>) | 2027-01-01 |
+| [Term Loan Scheme (GSKVN)](<https://www.myscheme.gov.in/schemes/dcs-tl>) | 2027-01-01 |
+| [The Scheme Of State Award For Disabled](<https://www.myscheme.gov.in/schemes/tssad>) | 2027-01-01 |
+| [Training/Capacity Building Programmes/Research work on Remote Sensing and GIS Applications](<https://www.myscheme.gov.in/schemes/tcbprwrsgisa>) | 2027-01-01 |
+| [Tribals Development Plan: Motor Driving Training [Light & Heavy Vehicles]](<https://www.myscheme.gov.in/schemes/tdp-mdtlhv>) | 2027-01-01 |
+| [Uniform Assistance for Socially and Educationally Backward Class Students Studying Standard 1st to 8th](<https://www.myscheme.gov.in/schemes/uasebcote>) | 2027-01-01 |
+| [Varanasi and Amritsar Yatra Scheme](<https://www.myscheme.gov.in/schemes/svayhr>) | 2027-01-01 |
+| [Veerjyoti Puraskars](<https://www.myscheme.gov.in/schemes/vp-goa>) | 2027-01-01 |
+| [Widow B.Ed Scheme-Rajasthan](<https://www.myscheme.gov.in/schemes/wbedrj>) | 2027-01-01 |
+| [Youth Engagement through Empowered Youth Organisations (YESS)](<https://www.myscheme.gov.in/schemes/yeteyoyess>) | 2027-01-01 |

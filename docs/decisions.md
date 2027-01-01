@@ -579,3 +579,14 @@ pairs. Vaibhav decides each one. No search of this project is used for it.
 
 `data/schemes.tsv` then has one line for each document. The `scheme_id` is the doc_id of the scheme's
 official page, or else of its first article.
+
+## 2027-01-01 (25): small windows inside a part are left out
+
+Entry (23) says that small windows are not taken. On one page of 67, the "Indira Gandhi National
+Disability Pension Scheme", the site puts its windows inside the part "Application Process". So seven
+lines such as "You need to sign in before applying for schemes" and "Apply Now" stood in the text.
+Neither of the two readings of entry (8) could see that, because both took the whole part. A look for
+the words of such windows in all texts found it.
+
+Each part has one heading of its own. Only on this page a part has more, and all of them belong to the
+windows or to the button. So every further heading inside a part is left out. No other text changes.

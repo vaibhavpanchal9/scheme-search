@@ -2969,5 +2969,1428 @@
     ]
    }
   ]
+ },
+ "official": {
+  "file": {
+   "path": "data/official.jsonl",
+   "bytes": 399694,
+   "sha256": "a7378f9ba94b27ffaf715e08a39d04a5898dc1afb63cca9d99309c695799840c"
+  },
+  "site": "https://www.myscheme.gov.in",
+  "copyright_policy": "https://www.myscheme.gov.in/copyright-policy",
+  "saved_from": "2027-01-01T15:24:34+05:30",
+  "saved_to": "2027-01-01T18:00:51+05:30",
+  "pages_saved": 75,
+  "schemes": 67,
+  "documents": [
+   {
+    "doc_id": "official-1pmy",
+    "title": "100% Penalty Mafi Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/1pmy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 9298,
+    "sha256": "7e2e6f8774e3db578c6da734db709f432e08fc51165f6832eb058be03d506166"
+   },
+   {
+    "doc_id": "official-ptpapmh",
+    "title": "A Program to Provide 90 Percent Assistance in Planting Material of Horticultural Fruit Crops",
+    "url": "https://www.myscheme.gov.in/schemes/ptpapmh",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 4823,
+    "sha256": "52fb6cb89a8ba3e8595ddb78434432e625ad225b4d99b066f56baca986ffee7f"
+   },
+   {
+    "doc_id": "official-apvcrrm",
+    "title": "Assistance for Planting Vegetable Crops for Raw and Ripe Mandap",
+    "url": "https://www.myscheme.gov.in/schemes/apvcrrm",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 4285,
+    "sha256": "1f39504f0269eaf51cb9551724fe8de186643b575202a4a38292401d7130c877"
+   },
+   {
+    "doc_id": "official-atwtctc",
+    "title": "Assistance to Women for Trainer and Coaches Training Course",
+    "url": "https://www.myscheme.gov.in/schemes/atwtctc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 5524,
+    "sha256": "529279473ce5e1bb0ff41ec2b51c49f4adb1594219deffad642aceb01758a9d2"
+   },
+   {
+    "doc_id": "official-agjy",
+    "title": "Atal Graha Jyoti Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/agjy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3830,
+    "sha256": "9e7ef9290fa3143e60e5d32592e0da920f7177e0db455787189cb00469fd4fba"
+   },
+   {
+    "doc_id": "official-cmenspy",
+    "title": "Chief Minister Ekal Nari Samman Pension Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/cmenspy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 4025,
+    "sha256": "f62201680c9ed6cafdf0af264e78b982146e2791084653a0dd654e3537bbe632"
+   },
+   {
+    "doc_id": "official-cmhisn",
+    "title": "Chief Minister’s Health Insurance Scheme - Nagaland",
+    "url": "https://www.myscheme.gov.in/schemes/cmhisn",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 9910,
+    "sha256": "39b6c288945949c9f34d6a56add316a1a86b1925d21065269de22491afc3dd3e"
+   },
+   {
+    "doc_id": "official-cpy",
+    "title": "Chikitsa Pratipoorti Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/cpy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 10590,
+    "sha256": "06c152071498bcfd009fdfdd160a4af8fbfd06cbde65be7defa592da1852abca"
+   },
+   {
+    "doc_id": "official-cdpnerec",
+    "title": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
+    "url": "https://www.myscheme.gov.in/schemes/cdpnerec",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 10891,
+    "sha256": "1598f03f483f6a633a44e04f86775ce520d2a809963c36e02e5c276121a1204a"
+   },
+   {
+    "doc_id": "official-dbrasvpcdbrali",
+    "title": "Dr. B.R. Ambedkar’s Yatra Scheme to visit the places connected with Dr. B.R. Ambedkar’s life in India",
+    "url": "https://www.myscheme.gov.in/schemes/dbrasvpcdbrali",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 8823,
+    "sha256": "6539f6c6a568e55d516aea54e5d1c24ec6d88564fbb6bc020b079f2178c4183e"
+   },
+   {
+    "doc_id": "official-eosteml",
+    "title": "Establishment and Operation of STEM (Science, Technology, Engineering, Mathematics) Laboratories",
+    "url": "https://www.myscheme.gov.in/schemes/eosteml",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 2323,
+    "sha256": "d8f0e5b3c3b628b17343e415a86330dddfdec1e7d6038dccbb5eb5a1ed2ff66c"
+   },
+   {
+    "doc_id": "official-farsrwhrisewsaadc",
+    "title": "Financial Assistance For Renovation And Special Repair Works To Hindu Religious Institutions Situated In Economically Weaker Section Areas / Adi-Dravidar Colonies",
+    "url": "https://www.myscheme.gov.in/schemes/farsrwhrisewsaadc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 9504,
+    "sha256": "2273f5b5c289e0256edcc784ab64b65a832b62a43195a0754db4519ec33ced4d"
+   },
+   {
+    "doc_id": "official-faftcc",
+    "title": "Financial Assistance for Tagore Cultural Complexes (TCC)",
+    "url": "https://www.myscheme.gov.in/schemes/faftcc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 8035,
+    "sha256": "985083ef50e9f1b91b04ac5c8c07ca6af4d111177dfbaf1d45d5638a82318cc1"
+   },
+   {
+    "doc_id": "official-flftcp",
+    "title": "Financial Loan for Training of Commercial Pilot",
+    "url": "https://www.myscheme.gov.in/schemes/flftcp",
+    "saved_on": "2027-01-01",
+    "times_saved": 2,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5263,
+    "sha256": "49d61cb49b7b0d59c2bb8fed7916d3df6e38ede09897136a71bead2a135ea553"
+   },
+   {
+    "doc_id": "official-fcsv",
+    "title": "Foster Care Scheme (Vatsalaya)",
+    "url": "https://www.myscheme.gov.in/schemes/fcsv",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 11511,
+    "sha256": "7b399bf13170a895741bace747fb8e992f3d4c7ef8ec51bc929b6b2474305037"
+   },
+   {
+    "doc_id": "official-hhs",
+    "title": "Halpati Housing Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/hhs",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 3108,
+    "sha256": "703cc1fd6a3657e20abb61a11bbe568bdf4e57a9810672b25506aea81e860fb0"
+   },
+   {
+    "doc_id": "official-htevel",
+    "title": "Hands-on Training and Exposure Visits under Experiential Learning",
+    "url": "https://www.myscheme.gov.in/schemes/htevel",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 2454,
+    "sha256": "5ac94b5bbea1dc9f41953f5851eb8dfc00b73ffd64c77d7665a7dcbc0b139326"
+   },
+   {
+    "doc_id": "official-ipuk",
+    "title": "Immunization Programme - Uttarakhand",
+    "url": "https://www.myscheme.gov.in/schemes/ipuk",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 2695,
+    "sha256": "c05606229bf4ec42dfe659af6f68d7794179072aa3dbdf36f7cd00921f89c42b"
+   },
+   {
+    "doc_id": "official-itg",
+    "title": "Incentive To Girls",
+    "url": "https://www.myscheme.gov.in/schemes/itg",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3044,
+    "sha256": "9e7f73f1fcb21f536ff51233a15b369ebc351a1b6f991e5eddaec1a966c95c14"
+   },
+   {
+    "doc_id": "official-igndps",
+    "title": "Indira Gandhi National Disability Pension Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/igndps",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online",
+     "Offline"
+    ],
+    "characters": 2794,
+    "sha256": "8235f2b71f5a8a6469727c41a671a9eccaea6387a5c7fa48dac47461cf75440a"
+   },
+   {
+    "doc_id": "official-kdy",
+    "title": "Kailash Darshan Yatra",
+    "url": "https://www.myscheme.gov.in/schemes/kdy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 3452,
+    "sha256": "9d875fa9a6df0afd8efe9de4bacbc683db32ed6e817d9264e3ee8a828a23352a"
+   },
+   {
+    "doc_id": "official-wbkanyashree",
+    "title": "Kanyashree Prakalpa",
+    "url": "https://www.myscheme.gov.in/schemes/wbkanyashree",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 9548,
+    "sha256": "d0f35c17ffdbb2f1856ec41d5821c6d6399b80f97a45411e8434fbb60dec53fb"
+   },
+   {
+    "doc_id": "official-kvny",
+    "title": "Krishi Vidya Nidhi Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/kvny",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 11827,
+    "sha256": "ffd7e65c701c6c2f70295d36875e4d1c31c21a5a2f6315c037418c990fb5268d"
+   },
+   {
+    "doc_id": "official-lfs-sebc",
+    "title": "Loan For Foreign Study (S.E.B.C.)",
+    "url": "https://www.myscheme.gov.in/schemes/lfs-sebc",
+    "saved_on": "2027-01-01",
+    "times_saved": 2,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 9715,
+    "sha256": "925ffd9c8b84e6c6f5969ea31daf61ac4a535336d85f4c3aafb7a89ac624dbb0"
+   },
+   {
+    "doc_id": "official-sbsdaadc",
+    "title": "Loan for Small Businesses (DAADC)",
+    "url": "https://www.myscheme.gov.in/schemes/sbsdaadc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3269,
+    "sha256": "ae2d21a0ce93b6b54872c6dd0e3b24d822753fa2bad1c57199791d382293c129"
+   },
+   {
+    "doc_id": "official-lowaltitudeuk",
+    "title": "Low Altitude Guide Course",
+    "url": "https://www.myscheme.gov.in/schemes/lowaltitudeuk",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 2015,
+    "sha256": "6734ae3f7e6df21d48a0e25b3247f19a2602ca3769645b08941ef5d578e705ce"
+   },
+   {
+    "doc_id": "official-msydaadc",
+    "title": "Mahila Samruddhi Yojana (DAADC)",
+    "url": "https://www.myscheme.gov.in/schemes/msydaadc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3253,
+    "sha256": "106df0639aeb654353ccbf5a4d186ebe8ad88f19578bafacfd1a1dd70ab836a3"
+   },
+   {
+    "doc_id": "official-mpmgarssc",
+    "title": "Mamasaheb Phadke Management of Govt Adarsh Residential Schools (SC) Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/mpmgarssc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3780,
+    "sha256": "ee2e42ce0c3b5d9ea99ec0109e7d29d353c24ce887080bc4d2b6f6ae6b0c505f"
+   },
+   {
+    "doc_id": "official-msp",
+    "title": "Map Simplification Process",
+    "url": "https://www.myscheme.gov.in/schemes/msp",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 1521,
+    "sha256": "2d6e7f1257c0ea6aca111a1ec00406821b1e9d33377ea810232bd055d8de80ef"
+   },
+   {
+    "doc_id": "official-mda-fert",
+    "title": "Market Development Assistance",
+    "url": "https://www.myscheme.gov.in/schemes/mda-fert",
+    "saved_on": "2027-01-01",
+    "times_saved": 2,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 12916,
+    "sha256": "85f29f70d4644c85d0eec5c86013cc7eb9ee237b24b672a0bf8cdca16f58ed67"
+   },
+   {
+    "doc_id": "official-maapbandocwwb",
+    "title": "Medical Assistance (APB&OCWWB)",
+    "url": "https://www.myscheme.gov.in/schemes/maapbandocwwb",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 4337,
+    "sha256": "f85f0aa7d5642f33d82cdbb998cec88fb6e102a7f89fe1ba3b645e78578e9fad"
+   },
+   {
+    "doc_id": "official-mms",
+    "title": "Meghalaya Motorcaravan Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/mms",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 8845,
+    "sha256": "62ece01e319803f40cb43e0d1ffb09fcf4aff5b96c7db1e9676915864b38a377"
+   },
+   {
+    "doc_id": "official-msws",
+    "title": "Meghalaya Sericulture & Weaving Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/msws",
+    "saved_on": "2027-01-01",
+    "times_saved": 3,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 8464,
+    "sha256": "be7aee62568e9f91d85119a64456f72d33a44af6d7284c01c542c732c93cad4e"
+   },
+   {
+    "doc_id": "official-mgpny",
+    "title": "Mukhyamantri Gramin Peyjal Nishchay Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/mgpny",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 3622,
+    "sha256": "b3e8f9c044e13b067d530ca384b2b68d094993745016f8de56c7aeaeff8a9f55"
+   },
+   {
+    "doc_id": "official-mlgs",
+    "title": "Mumkin - Livelihood Generation Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/mlgs",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3520,
+    "sha256": "01bd285fa72f52e6e935681eebf85ea01c0cbc4bc43b0d8e789072dafa008567"
+   },
+   {
+    "doc_id": "official-nattfeivtaed",
+    "title": "National Award to Teachers (For Excellence in Vocational Training and Entrepreneurship Development)",
+    "url": "https://www.myscheme.gov.in/schemes/nattfeivtaed",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5977,
+    "sha256": "3e7b18be2283029e7aa7b969920b1f04c91340b7e97498cfea73e18c5c454ad2"
+   },
+   {
+    "doc_id": "official-nstdtd",
+    "title": "National Savings Time Deposit (TD)",
+    "url": "https://www.myscheme.gov.in/schemes/nstdtd",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 4426,
+    "sha256": "a307681b9b11eeb8aa9ecc336a882a0f7af7e3ec5156289c1b5ecb922a4a5a07"
+   },
+   {
+    "doc_id": "official-pduaydcw",
+    "title": "Pandit Dindayal Upadhyay Awas Yojana-Developing Caste Welfare",
+    "url": "https://www.myscheme.gov.in/schemes/pduaydcw",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5471,
+    "sha256": "35812694baf9941682933c08804453c93b2a71e57faf6bea659a0f65fb0c159b"
+   },
+   {
+    "doc_id": "official-psw",
+    "title": "Pension Scheme to Widow",
+    "url": "https://www.myscheme.gov.in/schemes/psw",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 6262,
+    "sha256": "89ad512cb3c2bdbd5eefdecce8a12b1da82ff23fc1523bcb2c893ed3c01dc650"
+   },
+   {
+    "doc_id": "official-pdytcsc",
+    "title": "Personality Development and Yogasan Training Camp for Schedule Caste",
+    "url": "https://www.myscheme.gov.in/schemes/pdytcsc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 4402,
+    "sha256": "660ff490648b420cf60e654be9c9b26bbf11968e3728f1f51bda339a884a2885"
+   },
+   {
+    "doc_id": "official-pmfms",
+    "title": "Police Medal for Meritorious Service",
+    "url": "https://www.myscheme.gov.in/schemes/pmfms",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5281,
+    "sha256": "978669baf67052e520c6066dfdca022dac8c3d68d14a5a188ad85af150ae96ba"
+   },
+   {
+    "doc_id": "official-pg-igssgc",
+    "title": "Post Graduate Indira Gandhi Scholarship For Single Girl Child",
+    "url": "https://www.myscheme.gov.in/schemes/pg-igssgc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 6079,
+    "sha256": "89f9e3977e151cbcd17f0b3b137894a3bde7dfe70265e8dabe64e51f9e40c553"
+   },
+   {
+    "doc_id": "official-pmsscsn",
+    "title": "Post Matric Scholarship To Scheduled Caste Students Of Nagaland",
+    "url": "https://www.myscheme.gov.in/schemes/pmsscsn",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 6621,
+    "sha256": "013fc7077c8564e4b3158da5309abc605ef26561d572ee00834b5cb804c3a776"
+   },
+   {
+    "doc_id": "official-pm-vikas",
+    "title": "Pradhan Mantri Virasat ka Samvardhan",
+    "url": "https://www.myscheme.gov.in/schemes/pm-vikas",
+    "saved_on": "2027-01-01",
+    "times_saved": 4,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 8872,
+    "sha256": "026ee6c9e805200c157b1deb7e9888cdc5b839941845f3c6e1def1d5309045a1"
+   },
+   {
+    "doc_id": "official-pcardbpt",
+    "title": "Primary Cooperative Agriculture and Rural Development Bank: For Power Tiller",
+    "url": "https://www.myscheme.gov.in/schemes/pcardbpt",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 3176,
+    "sha256": "fe170a659543a9fbf8556958408556d8c02b800cc82d05bfb0cceae49732b99a"
+   },
+   {
+    "doc_id": "official-ptvsme",
+    "title": "Prime Tourism Vehicle Scheme-Meghalaya",
+    "url": "https://www.myscheme.gov.in/schemes/ptvsme",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 9631,
+    "sha256": "223e8f0b13b8730e37a482e275727ed6c3e64ff71cbea1fd5a2be09a8631eb65"
+   },
+   {
+    "doc_id": "official-padv",
+    "title": "Protection Against Domestic Violence",
+    "url": "https://www.myscheme.gov.in/schemes/padv",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 4360,
+    "sha256": "ae8e93361d3409ae61e112a1e28463bc5c124fe15a735c9b3dd2985f47cec4ba"
+   },
+   {
+    "doc_id": "official-pmmrc",
+    "title": "Providing Model Maps for Residential Construction",
+    "url": "https://www.myscheme.gov.in/schemes/pmmrc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 1639,
+    "sha256": "68cf305dc18fea07f555b6b26371db5f137498aa0f0f6a15c2e229754bfe7683"
+   },
+   {
+    "doc_id": "official-rvy",
+    "title": "Raah-Veer Yojana",
+    "url": "https://www.myscheme.gov.in/schemes/rvy",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 5027,
+    "sha256": "2cad7ce0e0fe60d2b07926a3a384dfcdca009a2be8c5cc05c2ed236617229fc7"
+   },
+   {
+    "doc_id": "official-rcmrf-mh",
+    "title": "Rajasthan Chief Minister's Relief Fund - Medical Help",
+    "url": "https://www.myscheme.gov.in/schemes/rcmrf-mh",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online",
+     "Offline"
+    ],
+    "characters": 4708,
+    "sha256": "fd520d0ac1a6acd2a09d9903fd9e42ef71f6a7003a7a8428774f025c6298d98b"
+   },
+   {
+    "doc_id": "official-rkvp",
+    "title": "Rashtriya Krishi Vigyan Puraskar",
+    "url": "https://www.myscheme.gov.in/schemes/rkvp",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5638,
+    "sha256": "04b98762793fdfd43c20658c6174d569c2a867b3eb96a66fb896dac90e2dbed9"
+   },
+   {
+    "doc_id": "official-sbbs",
+    "title": "Saral Bijli Bill Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/sbbs",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 2587,
+    "sha256": "b648c592178ad59bcc200a2211703362a1c9c522ad72944b04aa5a0971fa2e1c"
+   },
+   {
+    "doc_id": "official-ssdcws",
+    "title": "Satfera Samuhlagna (DCW) Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/ssdcws",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3736,
+    "sha256": "1ac967804391c1595dc8b321b3c5047c1dd88a5c6206c790c8c4d9e604064b62"
+   },
+   {
+    "doc_id": "official-scsp-ewscf",
+    "title": "Scheduled Caste Sub Plan (SCSP): Electrification of Wells of Scheduled Caste Farmers",
+    "url": "https://www.myscheme.gov.in/schemes/scsp-ewscf",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 5463,
+    "sha256": "4395c55d6999f3692f6d3126902b9c7bff4dedf9192278b04f18c2a4f5b233ed"
+   },
+   {
+    "doc_id": "official-sfsa",
+    "title": "Scheme For Study In Abroad",
+    "url": "https://www.myscheme.gov.in/schemes/sfsa",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 4817,
+    "sha256": "bd411b0109d785e2a6a32895e2190cda73442ecc4f4eb33c6889700059b7515c"
+   },
+   {
+    "doc_id": "official-sfaleopc",
+    "title": "Scheme of Financial Assistance to Literary/Educational Institutions for Organizing Programs/Conferences",
+    "url": "https://www.myscheme.gov.in/schemes/sfaleopc",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 6593,
+    "sha256": "d7a28cd74e73ccbf554db23bff544f946689cbaeaf10a913f28cf67c8bc44b76"
+   },
+   {
+    "doc_id": "official-sdd",
+    "title": "Sindhu Darshan Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/sdd",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 4296,
+    "sha256": "8e742fb3062c31cb6a99cae0bcca60dec168beb070c28e156565895a5719e9a6"
+   },
+   {
+    "doc_id": "official-snas",
+    "title": "Sukhatme National Award in Statistics",
+    "url": "https://www.myscheme.gov.in/schemes/snas",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 6271,
+    "sha256": "a34d4faa4eeb3dcd18d20bf610c206deb45b2efc02416b82e768b6bdb5d5140a"
+   },
+   {
+    "doc_id": "official-dcs-tl",
+    "title": "Term Loan Scheme (GSKVN)",
+    "url": "https://www.myscheme.gov.in/schemes/dcs-tl",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3281,
+    "sha256": "3f7e76375966be0a046516e7c4fafeb5e6d025712a047dcdc77271b3e83764e8"
+   },
+   {
+    "doc_id": "official-tssad",
+    "title": "The Scheme Of State Award For Disabled",
+    "url": "https://www.myscheme.gov.in/schemes/tssad",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 5325,
+    "sha256": "081e411aaeaf09c83e0de47104d6d8ff1f96728e353d95ff2445bc63a86ace30"
+   },
+   {
+    "doc_id": "official-tcbprwrsgisa",
+    "title": "Training/Capacity Building Programmes/Research work on Remote Sensing and GIS Applications",
+    "url": "https://www.myscheme.gov.in/schemes/tcbprwrsgisa",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 6965,
+    "sha256": "3ce46a73c7dcfce67c32fc1f977daae123d5c1564e55a2131e29069fb1a18d82"
+   },
+   {
+    "doc_id": "official-tdp-mdtlhv",
+    "title": "Tribals Development Plan: Motor Driving Training [Light & Heavy Vehicles]",
+    "url": "https://www.myscheme.gov.in/schemes/tdp-mdtlhv",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 6052,
+    "sha256": "8f9262c2d7c20f831e558373dd1dd113265c8e7660cef44672ad9fed47793f7b"
+   },
+   {
+    "doc_id": "official-uasebcote",
+    "title": "Uniform Assistance for Socially and Educationally Backward Class Students Studying Standard 1st to 8th",
+    "url": "https://www.myscheme.gov.in/schemes/uasebcote",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5589,
+    "sha256": "8b72a5679de744bb6fa3d5b7430a444368301235d92371ddd8b3667b4755cb46"
+   },
+   {
+    "doc_id": "official-svayhr",
+    "title": "Varanasi and Amritsar Yatra Scheme",
+    "url": "https://www.myscheme.gov.in/schemes/svayhr",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 3773,
+    "sha256": "84eee9e6a81c5af9c492dac914fe9e71f6943c957fa6eae19a412d82dd9f846c"
+   },
+   {
+    "doc_id": "official-vp-goa",
+    "title": "Veerjyoti Puraskars",
+    "url": "https://www.myscheme.gov.in/schemes/vp-goa",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Offline"
+    ],
+    "characters": 6224,
+    "sha256": "79d9eff36c91ae9637ebc702e69a557c437b23b933a36bb2dfbbfa7564860a79"
+   },
+   {
+    "doc_id": "official-wbedrj",
+    "title": "Widow B.Ed Scheme-Rajasthan",
+    "url": "https://www.myscheme.gov.in/schemes/wbedrj",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 3120,
+    "sha256": "a01e3d59da7a593c101435f0b78321d246eb70f03fa8012d12c39879a70f2dd2"
+   },
+   {
+    "doc_id": "official-yeteyoyess",
+    "title": "Youth Engagement through Empowered Youth Organisations (YESS)",
+    "url": "https://www.myscheme.gov.in/schemes/yeteyoyess",
+    "saved_on": "2027-01-01",
+    "times_saved": 1,
+    "ways_to_apply": [
+     "Online"
+    ],
+    "characters": 5472,
+    "sha256": "f84a25d26cee715d3eb5d18492f476bfca1440f28d7c956fbb9554a6a84f6a2f"
+   }
+  ],
+  "pages": [
+   {
+    "file": "agriculture_1_coffee-north-east.mhtml",
+    "category": "agriculture",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/cdpnerec",
+    "saved_at": "2027-01-01T15:26:47+05:30",
+    "sha256": "fc238548edccf691555bb3ae3173ddf40f5542f33e8b8bf706ec7138719fb2c5"
+   },
+   {
+    "file": "agriculture_2_krishi-vigyan-puraskar.mhtml",
+    "category": "agriculture",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/rkvp",
+    "saved_at": "2027-01-01T15:50:42+05:30",
+    "sha256": "cdfdbcc7dfc7c8dc0ff26f4378977f34f4449eed6c19fed84c988a65e97e8ff1"
+   },
+   {
+    "file": "agriculture_3_vegetable-mandap.mhtml",
+    "category": "agriculture",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/apvcrrm",
+    "saved_at": "2027-01-01T15:51:29+05:30",
+    "sha256": "d87d1fed89b37acb373254fb05187b94e5f548f55bfda3022395a73c15dcdf52"
+   },
+   {
+    "file": "agriculture_4_fruit-crops-90-percent.mhtml",
+    "category": "agriculture",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/ptpapmh",
+    "saved_at": "2027-01-01T15:51:50+05:30",
+    "sha256": "2e6cedc194be8069e64dd0d17b5b30de313373ab304eab9c509148277dbe9a75"
+   },
+   {
+    "file": "agriculture_5_krishi-vidya-nidhi.mhtml",
+    "category": "agriculture",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/kvny",
+    "saved_at": "2027-01-01T15:52:10+05:30",
+    "sha256": "0e403d8b7f4fab92335f27ba0b6dd07cf58facf34c4f07b080c69e6939b3c233"
+   },
+   {
+    "file": "banking_1_power-tiller-loan.mhtml",
+    "category": "banking",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/pcardbpt",
+    "saved_at": "2027-01-01T16:31:22+05:30",
+    "sha256": "f086816802945bc3133e682836a953b77743d6931ce4f6f30e666c8f00b9eb9d"
+   },
+   {
+    "file": "banking_2_national-savings-time-deposit.mhtml",
+    "category": "banking",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/nstdtd",
+    "saved_at": "2027-01-01T16:32:03+05:30",
+    "sha256": "0f0c901055557b4fb977b2026edd79feac9d929fbc2dd31186411bb46ebf8827"
+   },
+   {
+    "file": "banking_3_commercial-pilot-loan.mhtml",
+    "category": "banking",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/flftcp",
+    "saved_at": "2027-01-01T16:32:23+05:30",
+    "sha256": "9f590a9d8104bde3a17ec002a578c7aa2d7625eb4283355b5f3f45f8baffa71f"
+   },
+   {
+    "file": "banking_4_loan-foreign-study.mhtml",
+    "category": "banking",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/lfs-sebc",
+    "saved_at": "2027-01-01T16:32:47+05:30",
+    "sha256": "38a029dd853e81ab0f9bbd3255992c2d604cad98c1328a55c483f53267fb6e7a"
+   },
+   {
+    "file": "banking_5_meghalaya-sericulture-weaving.mhtml",
+    "category": "banking",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/msws",
+    "saved_at": "2027-01-01T16:33:19+05:30",
+    "sha256": "a186ac01340272eb521974e0ac05cf394f5ec845a3ac41c143b49219f22ae6c1"
+   },
+   {
+    "file": "business_1_organic-fertilizer-assistance.mhtml",
+    "category": "business",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/mda-fert",
+    "saved_at": "2027-01-01T16:41:56+05:30",
+    "sha256": "fcde0d5b9fc6d639939233dfc4fbea8b5dd1a8e33fff7b6461d14d7aa3701b02"
+   },
+   {
+    "file": "business_2_virasat-ka-samvardhan.mhtml",
+    "category": "business",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/pm-vikas",
+    "saved_at": "2027-01-01T16:42:17+05:30",
+    "sha256": "3c88afabeb24345fe4784d2f5753e3ecf4feeea9f85c65812a3633f7dd913e2f"
+   },
+   {
+    "file": "business_3_meghalaya-sericulture-weaving.mhtml",
+    "category": "business",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/msws",
+    "saved_at": "2027-01-01T16:46:38+05:30",
+    "sha256": "a3aff28e189429ad50c4afdef6ecbed0c405bd5b6c17abd5a74a9015488d8302"
+   },
+   {
+    "file": "business_4_mahila-samruddhi-yojana.mhtml",
+    "category": "business",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/msydaadc",
+    "saved_at": "2027-01-01T16:48:23+05:30",
+    "sha256": "dcfc3317f0fd3a499779072ea1c7eb5d680ce2afc391f2a3bd34fd807051e82a"
+   },
+   {
+    "file": "business_5_loan-small-businesses.mhtml",
+    "category": "business",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/sbsdaadc",
+    "saved_at": "2027-01-01T16:48:43+05:30",
+    "sha256": "dd093a220f364e4a6866a3a524f49ac7da2cc92236c6961858210206f5f85ff5"
+   },
+   {
+    "file": "education_1_virasat-ka-samvardhan.mhtml",
+    "category": "education",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/pm-vikas",
+    "saved_at": "2027-01-01T15:24:34+05:30",
+    "sha256": "264d65697c3c2eedddcef6bc86efcea7b83e980dff33073038fd8386d00884f5"
+   },
+   {
+    "file": "education_2_post-matric-nagaland.mhtml",
+    "category": "education",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/pmsscsn",
+    "saved_at": "2027-01-01T15:48:59+05:30",
+    "sha256": "b144623b372b8dbeb5c7b278cc48221f8493f89cb3f8800f3ea54693afead5f7"
+   },
+   {
+    "file": "education_3_single-girl-child.mhtml",
+    "category": "education",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/pg-igssgc",
+    "saved_at": "2027-01-01T15:49:28+05:30",
+    "sha256": "8a6c69a80e68eab8a4fcf2e711151297a9f2f1bf955d89c3e818f135399b6330"
+   },
+   {
+    "file": "education_4_award-to-teachers.mhtml",
+    "category": "education",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/nattfeivtaed",
+    "saved_at": "2027-01-01T15:49:47+05:30",
+    "sha256": "303daa2fb5131e46aa8fc3d501a3a7a5f7e7ba23a0e495003d14658607728019"
+   },
+   {
+    "file": "education_5_loan-foreign-study.mhtml",
+    "category": "education",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/lfs-sebc",
+    "saved_at": "2027-01-01T15:50:12+05:30",
+    "sha256": "105967e8e121e26c00cda05ca41738a007deae08eec13073bb2ea0162ba36886"
+   },
+   {
+    "file": "health_1_medical-assistance.mhtml",
+    "category": "health",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/maapbandocwwb",
+    "saved_at": "2027-01-01T15:25:41+05:30",
+    "sha256": "50976225edeb0ab09b8e451f37ede5545646e25dfd74e27e9363d2a16dba2503"
+   },
+   {
+    "file": "health_2_health-insurance-nagaland.mhtml",
+    "category": "health",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/cmhisn",
+    "saved_at": "2027-01-01T15:45:34+05:30",
+    "sha256": "97416d5f2c935d186781e5d140f241d7eebe4461af71d731c6816fbc17426c61"
+   },
+   {
+    "file": "health_3_chikitsa-pratipoorti.mhtml",
+    "category": "health",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/cpy",
+    "saved_at": "2027-01-01T15:46:59+05:30",
+    "sha256": "8f0cf261b13dbe66f200effa09b8455b57b7bd2fffb1b80145882e1d293843ce"
+   },
+   {
+    "file": "health_4_rajasthan-relief-fund.mhtml",
+    "category": "health",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/rcmrf-mh",
+    "saved_at": "2027-01-01T15:47:35+05:30",
+    "sha256": "ae8d3de71b06a615b0e56da089fa5f257753df59f0e4bb2f498f556b79ab62b7"
+   },
+   {
+    "file": "health_5_immunization-uttarakhand.mhtml",
+    "category": "health",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/ipuk",
+    "saved_at": "2027-01-01T15:48:10+05:30",
+    "sha256": "701f13bea7e0bc059669e4e8c5117a383edf282436c8672b1ec986842dd4ee72"
+   },
+   {
+    "file": "housing_1_halpati-housing-assistance.mhtml",
+    "category": "housing",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/hhs",
+    "saved_at": "2027-01-01T16:51:09+05:30",
+    "sha256": "19a8a5971ffad5209b25beaff3bad4d06fce48cf5a919abea97cab0b03cd1fce"
+   },
+   {
+    "file": "housing_2_mamasaheb-phadke-residential-schools.mhtml",
+    "category": "housing",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/mpmgarssc",
+    "saved_at": "2027-01-01T16:52:11+05:30",
+    "sha256": "4303abe59887fbbf91a7af476098282bf51db9f6f8a891f953b327cb3de83b00"
+   },
+   {
+    "file": "housing_3_pandit-dindayal-awas-yojana.mhtml",
+    "category": "housing",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/pduaydcw",
+    "saved_at": "2027-01-01T16:52:26+05:30",
+    "sha256": "6e4aa3a0996e29ca7560ba4defb44dc5ab87ed1961ae791a6ef8532b108c04f9"
+   },
+   {
+    "file": "housing_4_map-simplification-process.mhtml",
+    "category": "housing",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/msp",
+    "saved_at": "2027-01-01T16:52:43+05:30",
+    "sha256": "b5871417c97c21dd7cef87a985bd1f3cf5e5f15b2666096b00d95f1ce6d92b30"
+   },
+   {
+    "file": "housing_5_model-maps-residential-construction.mhtml",
+    "category": "housing",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/pmmrc",
+    "saved_at": "2027-01-01T16:53:02+05:30",
+    "sha256": "0a4a5fa3b6dd7bd81356a29bad37129c5641fad6205c23dcecd49f5cb76af8cd"
+   },
+   {
+    "file": "public_1_women-bravery-award-goa.mhtml",
+    "category": "public",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/vp-goa",
+    "saved_at": "2027-01-01T16:54:33+05:30",
+    "sha256": "60bea729eb5cd8bb3a8cee2e324c6d00bf42b3cad3947d7ddab21159de2a8644"
+   },
+   {
+    "file": "public_2_raah-veer-yojana.mhtml",
+    "category": "public",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/rvy",
+    "saved_at": "2027-01-01T16:54:45+05:30",
+    "sha256": "c4a8cdeb17192035a4cceb73cbafa35cc828e1c14226251118737f7bb7c212fc"
+   },
+   {
+    "file": "public_3_protection-domestic-violence.mhtml",
+    "category": "public",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/padv",
+    "saved_at": "2027-01-01T16:55:00+05:30",
+    "sha256": "aea2c76b9a0f6f1e843781b4a47ab414c7c6af9081a838fbd722d0cc058bd372"
+   },
+   {
+    "file": "public_4_foster-care-vatsalaya.mhtml",
+    "category": "public",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/fcsv",
+    "saved_at": "2027-01-01T16:55:16+05:30",
+    "sha256": "fb5d536f16aa7395c02d06d72c5bc0bc2bc5edb2fd05f014bb03eaab4203bd2b"
+   },
+   {
+    "file": "public_5_police-medal-meritorious-service.mhtml",
+    "category": "public",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/pmfms",
+    "saved_at": "2027-01-01T16:55:36+05:30",
+    "sha256": "47ec24663a37f79d32108f7a0287b0e2306f352640f34381da791b1febb19e16"
+   },
+   {
+    "file": "science_1_market-development-assistance.mhtml",
+    "category": "science",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/mda-fert",
+    "saved_at": "2027-01-01T17:35:57+05:30",
+    "sha256": "1c09d0e67d2425039e1c420137bbb165d26e8a985fd3d1d15889b349a69430fb"
+   },
+   {
+    "file": "science_2_sukhatme-award-statistics.mhtml",
+    "category": "science",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/snas",
+    "saved_at": "2027-01-01T17:36:27+05:30",
+    "sha256": "a7693dd8a35c137d0e76bd445cef2af16c4247c88c68846ed732eb6337618f2f"
+   },
+   {
+    "file": "science_3_remote-sensing-gis-training.mhtml",
+    "category": "science",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/tcbprwrsgisa",
+    "saved_at": "2027-01-01T17:36:41+05:30",
+    "sha256": "1c99d6c7481c1aa4e48f16e175c9769469685b4e656d550c98dea8eb3045d475"
+   },
+   {
+    "file": "science_4_stem-laboratories.mhtml",
+    "category": "science",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/eosteml",
+    "saved_at": "2027-01-01T17:36:55+05:30",
+    "sha256": "543b7403ca01e638ecaaf5ac76f635e65b5e9f51c190c074bf102115b33edf1c"
+   },
+   {
+    "file": "science_5_hands-on-training-exposure-visits.mhtml",
+    "category": "science",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/htevel",
+    "saved_at": "2027-01-01T17:37:22+05:30",
+    "sha256": "f11dc358a8bb5d6f646c9c00f942f945ec1c3dc5768df1fc8f5730b42533e8fe"
+   },
+   {
+    "file": "skills_1_pm-virasat-ka-samvardhan.mhtml",
+    "category": "skills",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/pm-vikas",
+    "saved_at": "2027-01-01T17:42:13+05:30",
+    "sha256": "d78982ab0526b704a8da7d46fefb6fea4d37a4bcb61fe8b5e1744e4bb365f194"
+   },
+   {
+    "file": "skills_2_commercial-pilot-training-loan.mhtml",
+    "category": "skills",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/flftcp",
+    "saved_at": "2027-01-01T17:42:29+05:30",
+    "sha256": "1dd755f6163ad3ef5ed28b880ae0566298f03331a39b1d24a509327af08ee694"
+   },
+   {
+    "file": "skills_3_meghalaya-sericulture-weaving.mhtml",
+    "category": "skills",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/msws",
+    "saved_at": "2027-01-01T17:46:00+05:30",
+    "sha256": "f6a1f196b346ef88601e536abd05e190f6981dbe915c0f1fd09881968acc63d6"
+   },
+   {
+    "file": "skills_4_term-loan-gskvn.mhtml",
+    "category": "skills",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/dcs-tl",
+    "saved_at": "2027-01-01T17:46:13+05:30",
+    "sha256": "ec0b899db5972a491985b5987cdadc907203f8dc3a97d1c335069fe246559091"
+   },
+   {
+    "file": "skills_5_state-award-for-disabled.mhtml",
+    "category": "skills",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/tssad",
+    "saved_at": "2027-01-01T17:46:28+05:30",
+    "sha256": "d349df81cdbf3b67e5d640826d20121e850026cae9111ae33e10fc46c78a9949"
+   },
+   {
+    "file": "social_1_disability-pension-indira-gandhi.mhtml",
+    "category": "social",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/igndps",
+    "saved_at": "2027-01-01T17:47:39+05:30",
+    "sha256": "7ed1bed22857418b515c3b32a436a58e36cf52d2c241d434d9bfdc59610fcac7"
+   },
+   {
+    "file": "social_2_widow-pension-dnh-dd.mhtml",
+    "category": "social",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/psw",
+    "saved_at": "2027-01-01T17:47:49+05:30",
+    "sha256": "0fdf8ed6abb8a8209c72afa834a44ce4fa9a6173dcfb97429467aff6f5b573e4"
+   },
+   {
+    "file": "social_3_virasat-ka-samvardhan.mhtml",
+    "category": "social",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/pm-vikas",
+    "saved_at": "2027-01-01T17:48:01+05:30",
+    "sha256": "9b64ea2f9b5fbcc1a2f013085429c001bf3c596564bc0d049536170ecd7791b1"
+   },
+   {
+    "file": "social_4_satfera-samuhlagna.mhtml",
+    "category": "social",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/ssdcws",
+    "saved_at": "2027-01-01T17:48:13+05:30",
+    "sha256": "5996b55a4d88d75f2f1c768cb642a750e82f51e0206b216d583ca7e2ac311062"
+   },
+   {
+    "file": "social_5_uniform-assistance-sebc.mhtml",
+    "category": "social",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/uasebcote",
+    "saved_at": "2027-01-01T17:48:24+05:30",
+    "sha256": "624d6f1c064a98413f61db29c0ac8fdf614f110ae83b6ba03465ebed31f69892"
+   },
+   {
+    "file": "sports_1_tagore-cultural-complexes.mhtml",
+    "category": "sports",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/faftcc",
+    "saved_at": "2027-01-01T17:49:14+05:30",
+    "sha256": "7cc4e6aa457d6eae6078319d0a264ef1aa16cd7a2ebc493c428929e54259a3d4"
+   },
+   {
+    "file": "sports_2_yogasan-training-camp-sc.mhtml",
+    "category": "sports",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/pdytcsc",
+    "saved_at": "2027-01-01T17:49:28+05:30",
+    "sha256": "89219f014ba74748446acb5c774ff1b1d43f4e48ed0fc4cfc5a65bb1a907a4f1"
+   },
+   {
+    "file": "sports_3_literary-educational-conferences.mhtml",
+    "category": "sports",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/sfaleopc",
+    "saved_at": "2027-01-01T17:49:40+05:30",
+    "sha256": "d33a5e1bc3836edf156b229a775711ef432087c488970a27e14577e6335a9fd6"
+   },
+   {
+    "file": "sports_4_women-trainer-coaches-course.mhtml",
+    "category": "sports",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/atwtctc",
+    "saved_at": "2027-01-01T17:49:53+05:30",
+    "sha256": "800ad4f4cc9cef37e92dc51cfcf38384caff7ce4c405c4fa98471316f63ef241"
+   },
+   {
+    "file": "sports_5_youth-engagement-yess.mhtml",
+    "category": "sports",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/yeteyoyess",
+    "saved_at": "2027-01-01T17:50:03+05:30",
+    "sha256": "3c32689d0971859ea5c0dfcf5df62a6ae94c06b522ef9a93778ee0a32ba30bd9"
+   },
+   {
+    "file": "transport_1_meghalaya-motorcaravan.mhtml",
+    "category": "transport",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/mms",
+    "saved_at": "2027-01-01T17:51:27+05:30",
+    "sha256": "0c7c6e25114ceffb5128857a438ff9d5465953d8cd26f9b47b2845b6703887f8"
+   },
+   {
+    "file": "transport_2_prime-tourism-vehicle-meghalaya.mhtml",
+    "category": "transport",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/ptvsme",
+    "saved_at": "2027-01-01T17:51:36+05:30",
+    "sha256": "548c36d1a92400846d768b1aeccd3d41d37a38f809626520227399fc6bc7e964"
+   },
+   {
+    "file": "transport_3_ambedkar-yatra-puducherry.mhtml",
+    "category": "transport",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/dbrasvpcdbrali",
+    "saved_at": "2027-01-01T17:51:47+05:30",
+    "sha256": "0a12d41ebaadc1ea9d710f728af25546ca3ef5791a393724c344f35ecd2d0f57"
+   },
+   {
+    "file": "transport_4_hindu-religious-institutions-repair.mhtml",
+    "category": "transport",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/farsrwhrisewsaadc",
+    "saved_at": "2027-01-01T17:51:59+05:30",
+    "sha256": "dd7b00fc15762d6ba53e1f3d8ce3dd400cb26806dde14cd25e8dc629a7084b17"
+   },
+   {
+    "file": "transport_5_motor-driving-training-goa.mhtml",
+    "category": "transport",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/tdp-mdtlhv",
+    "saved_at": "2027-01-01T17:52:11+05:30",
+    "sha256": "49972e455acb20f20d4a62a30296ed51d8da292c71be2c774a9aaab75a4a2ba7"
+   },
+   {
+    "file": "travel_1_kailash-darshan-yatra.mhtml",
+    "category": "travel",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/kdy",
+    "saved_at": "2027-01-01T17:53:12+05:30",
+    "sha256": "7a430317f1c52ae451101fddcbc1b2662ee51d090fbf6534932481313f954228"
+   },
+   {
+    "file": "travel_2_mumkin-livelihood-generation.mhtml",
+    "category": "travel",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/mlgs",
+    "saved_at": "2027-01-01T17:54:08+05:30",
+    "sha256": "b433707ffbd819452e5c1885c858727c072328a35fdf763d400150c66cffbf47"
+   },
+   {
+    "file": "travel_3_low-altitude-guide-course.mhtml",
+    "category": "travel",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/lowaltitudeuk",
+    "saved_at": "2027-01-01T17:54:23+05:30",
+    "sha256": "db409131f03eebce90f4072275c8f61c43abed4096cc27800f5304fb482d6933"
+   },
+   {
+    "file": "travel_4_varanasi-amritsar-yatra.mhtml",
+    "category": "travel",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/svayhr",
+    "saved_at": "2027-01-01T17:54:36+05:30",
+    "sha256": "0b23aeb144d27505f5ac0b1e985253e35b6d6575396ef124ec854900b9b0e6c7"
+   },
+   {
+    "file": "travel_5_sindhu-darshan.mhtml",
+    "category": "travel",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/sdd",
+    "saved_at": "2027-01-01T17:54:45+05:30",
+    "sha256": "a700bc94b669ddedd2916269a2482140170d729abae6f5f2289240566b243c7c"
+   },
+   {
+    "file": "utility_1_saral-bijli-bill.mhtml",
+    "category": "utility",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/sbbs",
+    "saved_at": "2027-01-01T17:55:42+05:30",
+    "sha256": "4152d5842d00a29de0b42925201c5c007e09997b46c3c6a8887540062602596d"
+   },
+   {
+    "file": "utility_2_gramin-peyjal-nishchay.mhtml",
+    "category": "utility",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/mgpny",
+    "saved_at": "2027-01-01T17:57:27+05:30",
+    "sha256": "b352599adaac3cf9665d2ed5ca97b44c44e372382cf00dce41f16b06a14070b7"
+   },
+   {
+    "file": "utility_3_atal-graha-jyoti.mhtml",
+    "category": "utility",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/agjy",
+    "saved_at": "2027-01-01T17:57:37+05:30",
+    "sha256": "b4103c87cda57c11e70cbcc7e599dcc438b71798c2b1cb330ab040f51589e344"
+   },
+   {
+    "file": "utility_4_penalty-mafi-gujarat.mhtml",
+    "category": "utility",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/1pmy",
+    "saved_at": "2027-01-01T17:57:48+05:30",
+    "sha256": "95dd328e94a6b5781e82a9c679592050b7838d1372a33202b524fc0ebe07f189"
+   },
+   {
+    "file": "utility_5_sc-wells-electrification.mhtml",
+    "category": "utility",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/scsp-ewscf",
+    "saved_at": "2027-01-01T17:57:59+05:30",
+    "sha256": "7b76ac8eb75ca06763493e53ebde39d2a16b9b9f53f837e3369e615f8c05f965"
+   },
+   {
+    "file": "women_1_widow-bed-rajasthan.mhtml",
+    "category": "women",
+    "number": 1,
+    "url": "https://www.myscheme.gov.in/schemes/wbedrj",
+    "saved_at": "2027-01-01T18:00:01+05:30",
+    "sha256": "62b19bc07f84b3bc906f270b9535f5431e252caba85c46220ec2d00f95440643"
+   },
+   {
+    "file": "women_2_incentive-to-girls.mhtml",
+    "category": "women",
+    "number": 2,
+    "url": "https://www.myscheme.gov.in/schemes/itg",
+    "saved_at": "2027-01-01T18:00:17+05:30",
+    "sha256": "2f0b562fad6727b9a964509b90c88f1bcf4d4f8642d0f3d07d41c614aa625f79"
+   },
+   {
+    "file": "women_3_study-abroad-rajasthan.mhtml",
+    "category": "women",
+    "number": 3,
+    "url": "https://www.myscheme.gov.in/schemes/sfsa",
+    "saved_at": "2027-01-01T18:00:27+05:30",
+    "sha256": "5351d51d55ba56d072043c05d8e79350644fd3fc9ef346b50a2e29fdbbaad8f6"
+   },
+   {
+    "file": "women_4_ekal-nari-samman-pension.mhtml",
+    "category": "women",
+    "number": 4,
+    "url": "https://www.myscheme.gov.in/schemes/cmenspy",
+    "saved_at": "2027-01-01T18:00:38+05:30",
+    "sha256": "96ddcc44949a9ae5293157157944c43e4521c60a42e967b04787564f17079573"
+   },
+   {
+    "file": "women_5_kanyashree-prakalpa.mhtml",
+    "category": "women",
+    "number": 5,
+    "url": "https://www.myscheme.gov.in/schemes/wbkanyashree",
+    "saved_at": "2027-01-01T18:00:51+05:30",
+    "sha256": "3c99c3a61c3e8fa70ff20b76ed4fea21c60a33670f8f63e627ad593cb28b414f"
+   }
+  ]
  }
 }

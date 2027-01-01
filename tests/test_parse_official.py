@@ -62,6 +62,16 @@ def test_it_reads_every_part_and_nothing_else():
     assert po.problems(document) == [] and document["unknown"] == []
 
 
+def test_small_windows_inside_a_part_are_left_out():
+    # On one page of the site they stand there, hidden (log entry 25).
+    window = """<div class="fixed hidden"><h3>You need to sign in</h3><button>Ok</button></div>
+<div class="fixed hidden"><h3><div><span>Already started.</span><span>Visit <a>this</a></span></div>
+</h3></div><h3>Apply Now</h3><div><button>Go</button></div>"""
+    html = HTML.replace("<p>Who pays?</p>", f"<p>Who pays?</p>{window}")
+    assert html != HTML
+    assert po.parse(saved_page(html)) == po.parse(saved_page())
+
+
 def test_it_keeps_the_address_and_the_indian_date_of_saving():
     document = po.parse(saved_page())
     assert document["url"] == URL

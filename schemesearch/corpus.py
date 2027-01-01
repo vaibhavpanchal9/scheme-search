@@ -3,7 +3,8 @@
     python -m schemesearch.corpus
 
 It reads cache/wikipedia/ and writes data/wiki.jsonl, data/manifest.json and data/ATTRIBUTION.md.
-It never uses the network. The same cache always gives the same three files.
+It never uses the network. The same cache always gives the same three files. The official pages come
+after it: run schemesearch.official, which adds them to the manifest and to the attribution.
 """
 
 import json

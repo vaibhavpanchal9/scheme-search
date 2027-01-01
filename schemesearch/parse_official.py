@@ -57,6 +57,7 @@ class SchemePage(HTMLParser):
         super().__init__()
         self.open_tags = []  # for each open tag: its name, the part it is in, its nearest id
         self.texts = {}  # the pieces of text of each part
+        self.with_heading = set()  # the parts whose own heading has come
         self.unknown = set()  # ids of parts that have a heading and that we do not know
 
     def handle_starttag(self, tag, attrs):
@@ -72,6 +73,13 @@ class SchemePage(HTMLParser):
             part = "title"
         if tag == "h3" and nearest_id not in (*SECTIONS, *NOT_KEPT, None):
             self.unknown.add(nearest_id)
+        # A part has one heading. On some pages the site puts its small windows into a part, such as
+        # "You need to sign in": their headings come later, and they hold all the text of a window.
+        if tag == "h3" and part in SECTIONS:
+            if part in self.with_heading:
+                part = None
+            else:
+                self.with_heading.add(part)
         if part and tag not in INLINE_TAGS:
             self.texts.setdefault(part, []).append(" " if tag in ("td", "th") else "\n")
         if tag not in TAGS_WITHOUT_END:
