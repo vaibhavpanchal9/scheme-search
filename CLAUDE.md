@@ -74,7 +74,10 @@ A second job does the same for `web/`, and checks the browser's search against P
 ```
 npm --prefix web ci                                         # ask first: the packages of web/
 .venv/bin/python -m schemesearch.web_index check            # the index, and what Python finds
-npm --prefix web run check                                  # lint, types, tests, the same as Python
+npm --prefix web run check                                  # lint, types, tests, as Python, build
+npm --prefix web run dev                                    # the page here, with made-up data
+npm --prefix web run look                                   # pictures and checks in Chrome
+.venv/bin/python tests/made_up_page.py                      # make web/made-up/ again
 .venv/bin/python -m schemesearch.web_index build <setting>  # the page's index, after dev has chosen
 ```
 
@@ -97,7 +100,8 @@ need the model.
 - `cache/`: the raw answers of Wikipedia's API, and the model for meaning search. **Not in git.**
 - `artifacts/`: the saved vectors, with their sha256 (from stage 3).
 - `questions/`: the guide, and from stage 1b the order, the skips and the questions.
-- `web/`: the page. So far the keyword search in the browser and its check. `web/check/` is **not in
+- `web/`: the page. `web/made-up/` holds invented files in the real format, for the first version and
+  the tests. `web/browser/pictures/` holds the pictures, **not in git**. `web/check/` is **not in
   git**, and nobody opens it: it holds what a search finds in the real documents.
 - `results/`: written by `evaluate.py` only, never by hand.
 - `private/`: the author's own notes. **Not in git.**
@@ -117,5 +121,8 @@ need the model.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
-  1 January 2027, log entry (19). The page has no design and no text yet.
+  1 January 2027, log entry (19).
+- Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20) and
+  (21). It is not online. It still needs the real files, a check that no made-up file goes online, and
+  the deploy.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
