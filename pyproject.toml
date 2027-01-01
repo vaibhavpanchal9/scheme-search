@@ -11,3 +11,6 @@ target-version = "py312"
 [tool.ruff.lint]
 # E, W: style.  F: mistakes such as unused or undefined names.  I: order of imports.  B: likely bugs.
 select = ["E", "W", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/made_up_page.py" = ["E501"]  # the made-up texts of the page

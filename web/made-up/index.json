@@ -1,0 +1,2844 @@
+{
+ "made_up": true,
+ "setting": "passages_150",
+ "k1": 1.2,
+ "b": 0.75,
+ "average_length": 74.17647058823529,
+ "documents": [
+  {
+   "doc_id": "wiki-1",
+   "title": "Blue Kite Sewing Board",
+   "url": "https://example.org/wiki/Blue_Kite_Sewing_Board",
+   "source": "wikipedia",
+   "revision_id": 1001
+  },
+  {
+   "doc_id": "wiki-2",
+   "title": "Hill Pupils Travel Mission",
+   "url": "https://example.org/wiki/Hill_Pupils_Travel_Mission",
+   "source": "wikipedia",
+   "revision_id": 1002
+  },
+  {
+   "doc_id": "wiki-3",
+   "title": "Harbour Net Renewal Yojana",
+   "url": "https://example.org/wiki/Harbour_Net_Renewal_Yojana",
+   "source": "wikipedia",
+   "revision_id": 1003
+  },
+  {
+   "doc_id": "wiki-4",
+   "title": "Lantern Night School Programme",
+   "url": "https://example.org/wiki/Lantern_Night_School_Programme",
+   "source": "wikipedia",
+   "revision_id": 1004
+  },
+  {
+   "doc_id": "wiki-6",
+   "title": "Clear Well Water Scheme",
+   "url": "https://example.org/wiki/Clear_Well_Water_Scheme",
+   "source": "wikipedia",
+   "revision_id": 1006
+  },
+  {
+   "doc_id": "wiki-7",
+   "title": "Grey Shawl Pension",
+   "url": "https://example.org/wiki/Grey_Shawl_Pension",
+   "source": "wikipedia",
+   "revision_id": 1007
+  },
+  {
+   "doc_id": "wiki-8",
+   "title": "Seedling Exchange Yojana",
+   "url": "https://example.org/wiki/Seedling_Exchange_Yojana",
+   "source": "wikipedia",
+   "revision_id": 1008
+  },
+  {
+   "doc_id": "wiki-10",
+   "title": "First Steps Nursery Meals",
+   "url": "https://example.org/wiki/First_Steps_Nursery_Meals",
+   "source": "wikipedia",
+   "revision_id": 1010
+  },
+  {
+   "doc_id": "wiki-12",
+   "title": "Village Book Bus",
+   "url": "https://example.org/wiki/Village_Book_Bus",
+   "source": "wikipedia",
+   "revision_id": 1012
+  },
+  {
+   "doc_id": "official-blue-kite",
+   "title": "Blue Kite Sewing Board",
+   "url": "https://example.org/schemes/blue-kite",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-harbour-net",
+   "title": "Harbour Net Renewal Yojana",
+   "url": "https://example.org/schemes/harbour-net",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-lantern",
+   "title": "Lantern Night School Programme",
+   "url": "https://example.org/schemes/lantern",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-second-roof",
+   "title": "Second Roof Repair Grant",
+   "url": "https://example.org/schemes/second-roof",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-grey-shawl",
+   "title": "Grey Shawl Pension",
+   "url": "https://example.org/schemes/grey-shawl",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-street-cart",
+   "title": "Street Cart Credit Plan",
+   "url": "https://example.org/schemes/street-cart",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-first-steps",
+   "title": "First Steps Nursery Meals",
+   "url": "https://example.org/schemes/first-steps",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  },
+  {
+   "doc_id": "official-solar-pump",
+   "title": "Solar Pump Lending Circle",
+   "url": "https://example.org/schemes/solar-pump",
+   "source": "official",
+   "saved_on": "2027-01-01"
+  }
+ ],
+ "passages": {
+  "document": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "length": [
+   91,
+   72,
+   66,
+   88,
+   80,
+   71,
+   71,
+   69,
+   63,
+   84,
+   63,
+   52,
+   107,
+   61,
+   94,
+   43,
+   86
+  ],
+  "text": [
+   "The Blue Kite Sewing Board lends sewing machines to widows who want to earn money at home. It was set up by the invented state of Marlow in 1998. A machine is lent for two years, and no fee is charged. After two years the borrower may buy it for a tenth of its price.\nThe Board also runs short courses in cutting and stitching. In its first year 412 machines were lent. A report of 2006 praised the repair service and criticised the long waiting list in the coastal districts.",
+   "The Hill Pupils Travel Mission pays for the way to school in high villages. Pupils in villages above 2,000 metres get a free bus pass and two sets of school clothes each year. Where no bus can go, the mission pays a family of the village to walk with the children.\nThe mission was started after a winter in which a third of the pupils missed more than a month of school.",
+   "Harbour Net Renewal Yojana is a scheme of the invented state of Marlow for people who fish from small boats. Owners of a registered boat get a new fishing net every second year. The boat must be shorter than ten metres.\nOld nets are collected at the harbour and made into ropes. The scheme began in 2011 in three harbours and now covers the whole coast.",
+   "The Lantern Night School Programme teaches adults to read, to write and to count. Classes are held after work, from seven to nine in the evening, in the rooms of the village school. The name comes from the lanterns that the first pupils brought with them.\nA course takes eight months. Whoever passes the final test gets a certificate that counts as the fifth class. Teachers are paid for each evening. In 2019 the programme had 1,340 classes and about 26,000 pupils, and two of three were women.",
+   "The Clear Well Water Scheme tests the water of village wells twice a year, before and after the rains. A well with too much salt, iron or arsenic is closed and marked with red paint. The village then gets a deeper well or a filter within ninety days.\nVolunteers are trained to take the samples. The results are written on a board beside each well. A study found that stomach illness fell by a fifth in villages that took part.",
+   "The Grey Shawl Pension is a monthly payment for old people who have no income and no children to support them. It is Rs. 1,500 a month from the age of 65, and Rs. 2,000 from the age of 80. The money goes to a bank account or is brought to the house by the postman.\nThe name comes from the shawl that every new member gets in the first winter.",
+   "Under the Seedling Exchange Yojana a farmer brings seeds of an old local variety and gets young fruit trees for them. One kilogram of seeds is worth twenty trees. The seeds are kept in a seed bank, so that the old varieties are not lost.\nThe yojana is run by the farm college of the invented district of Orrin. Mango, guava and lemon are the trees that are asked for most.",
+   "First Steps Nursery Meals gives a warm meal at noon to children between three and six years who go to a village nursery. The meal has rice or bread, lentils, and an egg or a banana. It was started because many small children came to the nursery without breakfast.\nEach nursery has a cook from the village. The menu hangs on the door, and parents may taste the food.",
+   "The Village Book Bus is a library on wheels. Four buses visit 260 villages of the invented district of Orrin, each village on every second Thursday. Readers may borrow three books, and nothing has to be paid. The buses also carry newspapers, school books and a small printer.\nThe idea came from a teacher who first brought books to her pupils by bicycle.",
+   "Details\nThe Blue Kite Sewing Board lends a sewing machine for two years to widows who want to earn at home.\nBenefits\nA sewing machine, free of charge, for two years. A course of ten days in cutting and stitching. Repairs at no cost.\nEligibility\nThe applicant is a widow. She is between 18 and 60 years old. The income of the family is below Rs. 1,20,000 a year.\nDocuments Required\nProof of age, proof of income, and the death certificate of the husband.",
+   "Details\nOwners of a registered boat shorter than ten metres get a new fishing net every second year.\nBenefits\nOne net, or Rs. 6,000 for a net of the owner's choice. The old net is taken back and recycled.\nEligibility\nThe boat is registered at a harbour of the state. The owner goes to sea on at least 90 days a year.",
+   "Details\nFree evening classes for adults who have never been to school or who left it early.\nBenefits\nClasses on five evenings a week for eight months. Books and a lamp are free. A certificate after the test.\nEligibility\nEveryone above the age of 18 who has not passed the fifth class.",
+   "Details\nThe grant helps families to repair a roof that was damaged by a storm or by heavy rain.\nBenefits\nUp to Rs. 35,000 for sheets, tiles and wood. Half of the money is paid before the work starts. The other half is paid after a visit by the engineer of the block.\nEligibility\nThe family owns the house and lives in it. The damage is not older than six months. No member of the family has received a grant for a house in the last five years.\nApplication Process\nOffline\nThe form is given to the office of the block, with two photos of the damage.",
+   "Details\nA monthly pension for old people without income and without support from a family.\nBenefits\nRs. 1,500 a month from 65 years. Rs. 2,000 a month from 80 years. A warm shawl in the first winter.\nEligibility\nThe applicant is 65 years old or older and has lived in the state for ten years. The applicant gets no other pension.",
+   "Details\nSmall loans for people who sell food, vegetables or clothes from a cart in the street.\nBenefits\nA first loan of up to Rs. 10,000 without security. After it is paid back in time, a second loan of up to Rs. 25,000. The interest is four per cent a year.\nEligibility\nThe seller has a card or a letter from the town. The cart is the main income of the family.\nApplication Process\nOnline\nThe form is filled in at the town's website. Help is given at the market office on Mondays.",
+   "Details\nA warm meal at noon for children in village nurseries.\nBenefits\nOne meal on each day that the nursery is open. Milk on three days a week.\nEligibility\nChildren between three and six years who are on the list of a nursery.",
+   "Details\nGroups of five to ten farmers share a water pump that runs on sunlight.\nBenefits\nThe pump is lent for three seasons. The group pays Rs. 900 a season for the care of the pump. After three seasons the group may keep it for half of its price.\nEligibility\nEach member farms less than two hectares. The fields lie close to one well or one canal.\nDocuments Required\nA list of the members, a map of the fields, and a letter of the village council."
+  ]
+ },
+ "idf": {
+  "17": 0.028170876966696224,
+  "2": 1.9740810260220096,
+  "3": 1.6376087894007967,
+  "1": 2.4849066497880004,
+  "13": 0.28768207245178085,
+  "9": 0.6390799592896697,
+  "7": 0.8754687373538999,
+  "4": 1.3862943611198906,
+  "6": 1.0185695809945732,
+  "15": 0.14953173397096384,
+  "12": 0.36464311358790924,
+  "14": 0.216223108469636,
+  "16": 0.0870113769896297,
+  "8": 0.750305594399894,
+  "5": 1.1856236656577395
+ },
+ "words": {
+  "10000": [
+   14,
+   1
+  ],
+  "120000": [
+   9,
+   1
+  ],
+  "1340": [
+   3,
+   1
+  ],
+  "1500": [
+   5,
+   1,
+   13,
+   1
+  ],
+  "18": [
+   9,
+   1,
+   11,
+   1
+  ],
+  "1998": [
+   0,
+   1
+  ],
+  "2000": [
+   1,
+   1,
+   5,
+   1,
+   13,
+   1
+  ],
+  "2006": [
+   0,
+   1
+  ],
+  "2011": [
+   2,
+   1
+  ],
+  "2019": [
+   3,
+   1
+  ],
+  "25000": [
+   14,
+   1
+  ],
+  "260": [
+   8,
+   1
+  ],
+  "26000": [
+   3,
+   1
+  ],
+  "35000": [
+   12,
+   1
+  ],
+  "412": [
+   0,
+   1
+  ],
+  "60": [
+   9,
+   1
+  ],
+  "6000": [
+   10,
+   1
+  ],
+  "65": [
+   5,
+   1,
+   13,
+   2
+  ],
+  "80": [
+   5,
+   1,
+   13,
+   1
+  ],
+  "90": [
+   10,
+   1
+  ],
+  "900": [
+   16,
+   1
+  ],
+  "a": [
+   0,
+   3,
+   1,
+   5,
+   2,
+   3,
+   3,
+   2,
+   4,
+   7,
+   5,
+   3,
+   6,
+   2,
+   7,
+   4,
+   8,
+   3,
+   9,
+   5,
+   10,
+   5,
+   11,
+   3,
+   12,
+   5,
+   13,
+   5,
+   14,
+   6,
+   15,
+   3,
+   16,
+   5
+  ],
+  "about": [
+   3,
+   1
+  ],
+  "above": [
+   1,
+   1,
+   11,
+   1
+  ],
+  "account": [
+   5,
+   1
+  ],
+  "adults": [
+   3,
+   1,
+   11,
+   1
+  ],
+  "after": [
+   0,
+   1,
+   1,
+   1,
+   3,
+   1,
+   4,
+   1,
+   11,
+   1,
+   12,
+   1,
+   14,
+   1,
+   16,
+   1
+  ],
+  "age": [
+   5,
+   2,
+   9,
+   1,
+   11,
+   1
+  ],
+  "also": [
+   0,
+   1,
+   8,
+   1
+  ],
+  "an": [
+   6,
+   1,
+   7,
+   1
+  ],
+  "and": [
+   0,
+   3,
+   1,
+   1,
+   2,
+   2,
+   3,
+   3,
+   4,
+   2,
+   5,
+   2,
+   6,
+   2,
+   7,
+   3,
+   8,
+   2,
+   9,
+   3,
+   10,
+   1,
+   11,
+   1,
+   12,
+   2,
+   13,
+   2,
+   15,
+   1,
+   16,
+   1
+  ],
+  "applicant": [
+   9,
+   1,
+   13,
+   2
+  ],
+  "application": [
+   12,
+   1,
+   14,
+   1
+  ],
+  "are": [
+   2,
+   1,
+   3,
+   2,
+   4,
+   2,
+   6,
+   4,
+   11,
+   1,
+   15,
+   1
+  ],
+  "arsenic": [
+   4,
+   1
+  ],
+  "as": [
+   3,
+   1
+  ],
+  "asked": [
+   6,
+   1
+  ],
+  "at": [
+   0,
+   1,
+   2,
+   1,
+   7,
+   1,
+   9,
+   2,
+   10,
+   2,
+   14,
+   2,
+   15,
+   1
+  ],
+  "back": [
+   10,
+   1,
+   14,
+   1
+  ],
+  "banana": [
+   7,
+   1
+  ],
+  "bank": [
+   5,
+   1,
+   6,
+   1
+  ],
+  "be": [
+   2,
+   1,
+   8,
+   1
+  ],
+  "because": [
+   7,
+   1
+  ],
+  "been": [
+   11,
+   1
+  ],
+  "before": [
+   4,
+   1,
+   12,
+   1
+  ],
+  "began": [
+   2,
+   1
+  ],
+  "below": [
+   9,
+   1
+  ],
+  "benefits": [
+   9,
+   1,
+   10,
+   1,
+   11,
+   1,
+   12,
+   1,
+   13,
+   1,
+   14,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "beside": [
+   4,
+   1
+  ],
+  "between": [
+   7,
+   1,
+   9,
+   1,
+   15,
+   1
+  ],
+  "bicycle": [
+   8,
+   1
+  ],
+  "block": [
+   12,
+   2
+  ],
+  "blue": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "board": [
+   0,
+   2,
+   4,
+   1,
+   9,
+   1
+  ],
+  "boat": [
+   2,
+   2,
+   10,
+   2
+  ],
+  "boats": [
+   2,
+   1
+  ],
+  "book": [
+   8,
+   1
+  ],
+  "books": [
+   8,
+   3,
+   11,
+   1
+  ],
+  "borrow": [
+   8,
+   1
+  ],
+  "borrower": [
+   0,
+   1
+  ],
+  "bread": [
+   7,
+   1
+  ],
+  "breakfast": [
+   7,
+   1
+  ],
+  "brings": [
+   6,
+   1
+  ],
+  "brought": [
+   3,
+   1,
+   5,
+   1,
+   8,
+   1
+  ],
+  "bus": [
+   1,
+   2,
+   8,
+   1
+  ],
+  "buses": [
+   8,
+   2
+  ],
+  "buy": [
+   0,
+   1
+  ],
+  "by": [
+   0,
+   1,
+   4,
+   1,
+   5,
+   1,
+   6,
+   1,
+   8,
+   1,
+   12,
+   3
+  ],
+  "came": [
+   7,
+   1,
+   8,
+   1
+  ],
+  "can": [
+   1,
+   1
+  ],
+  "canal": [
+   16,
+   1
+  ],
+  "card": [
+   14,
+   1
+  ],
+  "care": [
+   16,
+   1
+  ],
+  "carry": [
+   8,
+   1
+  ],
+  "cart": [
+   14,
+   2
+  ],
+  "cent": [
+   14,
+   1
+  ],
+  "certificate": [
+   3,
+   1,
+   9,
+   1,
+   11,
+   1
+  ],
+  "charge": [
+   9,
+   1
+  ],
+  "charged": [
+   0,
+   1
+  ],
+  "children": [
+   1,
+   1,
+   5,
+   1,
+   7,
+   2,
+   15,
+   2
+  ],
+  "choice": [
+   10,
+   1
+  ],
+  "class": [
+   3,
+   1,
+   11,
+   1
+  ],
+  "classes": [
+   3,
+   2,
+   11,
+   2
+  ],
+  "clear": [
+   4,
+   1
+  ],
+  "close": [
+   16,
+   1
+  ],
+  "closed": [
+   4,
+   1
+  ],
+  "clothes": [
+   1,
+   1,
+   14,
+   1
+  ],
+  "coast": [
+   2,
+   1
+  ],
+  "coastal": [
+   0,
+   1
+  ],
+  "collected": [
+   2,
+   1
+  ],
+  "college": [
+   6,
+   1
+  ],
+  "comes": [
+   3,
+   1,
+   5,
+   1
+  ],
+  "cook": [
+   7,
+   1
+  ],
+  "cost": [
+   9,
+   1
+  ],
+  "council": [
+   16,
+   1
+  ],
+  "count": [
+   3,
+   1
+  ],
+  "counts": [
+   3,
+   1
+  ],
+  "course": [
+   3,
+   1,
+   9,
+   1
+  ],
+  "courses": [
+   0,
+   1
+  ],
+  "covers": [
+   2,
+   1
+  ],
+  "criticised": [
+   0,
+   1
+  ],
+  "cutting": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "damage": [
+   12,
+   2
+  ],
+  "damaged": [
+   12,
+   1
+  ],
+  "day": [
+   15,
+   1
+  ],
+  "days": [
+   4,
+   1,
+   9,
+   1,
+   10,
+   1,
+   15,
+   1
+  ],
+  "death": [
+   9,
+   1
+  ],
+  "deeper": [
+   4,
+   1
+  ],
+  "details": [
+   9,
+   1,
+   10,
+   1,
+   11,
+   1,
+   12,
+   1,
+   13,
+   1,
+   14,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "district": [
+   6,
+   1,
+   8,
+   1
+  ],
+  "districts": [
+   0,
+   1
+  ],
+  "documents": [
+   9,
+   1,
+   16,
+   1
+  ],
+  "door": [
+   7,
+   1
+  ],
+  "each": [
+   1,
+   1,
+   3,
+   1,
+   4,
+   1,
+   7,
+   1,
+   8,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "early": [
+   11,
+   1
+  ],
+  "earn": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "egg": [
+   7,
+   1
+  ],
+  "eight": [
+   3,
+   1,
+   11,
+   1
+  ],
+  "eligibility": [
+   9,
+   1,
+   10,
+   1,
+   11,
+   1,
+   12,
+   1,
+   13,
+   1,
+   14,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "engineer": [
+   12,
+   1
+  ],
+  "evening": [
+   3,
+   2,
+   11,
+   1
+  ],
+  "evenings": [
+   11,
+   1
+  ],
+  "every": [
+   2,
+   1,
+   5,
+   1,
+   8,
+   1,
+   10,
+   1
+  ],
+  "everyone": [
+   11,
+   1
+  ],
+  "exchange": [
+   6,
+   1
+  ],
+  "families": [
+   12,
+   1
+  ],
+  "family": [
+   1,
+   1,
+   9,
+   1,
+   12,
+   2,
+   13,
+   1,
+   14,
+   1
+  ],
+  "farm": [
+   6,
+   1
+  ],
+  "farmer": [
+   6,
+   1
+  ],
+  "farmers": [
+   16,
+   1
+  ],
+  "farms": [
+   16,
+   1
+  ],
+  "fee": [
+   0,
+   1
+  ],
+  "fell": [
+   4,
+   1
+  ],
+  "fields": [
+   16,
+   2
+  ],
+  "fifth": [
+   3,
+   1,
+   4,
+   1,
+   11,
+   1
+  ],
+  "filled": [
+   14,
+   1
+  ],
+  "filter": [
+   4,
+   1
+  ],
+  "final": [
+   3,
+   1
+  ],
+  "first": [
+   0,
+   1,
+   3,
+   1,
+   5,
+   1,
+   7,
+   1,
+   8,
+   1,
+   13,
+   1,
+   14,
+   1
+  ],
+  "fish": [
+   2,
+   1
+  ],
+  "fishing": [
+   2,
+   1,
+   10,
+   1
+  ],
+  "five": [
+   11,
+   1,
+   12,
+   1,
+   16,
+   1
+  ],
+  "food": [
+   7,
+   1,
+   14,
+   1
+  ],
+  "for": [
+   0,
+   2,
+   1,
+   1,
+   2,
+   1,
+   3,
+   1,
+   5,
+   1,
+   6,
+   2,
+   9,
+   2,
+   10,
+   1,
+   11,
+   2,
+   12,
+   2,
+   13,
+   2,
+   14,
+   1,
+   15,
+   1,
+   16,
+   3
+  ],
+  "form": [
+   12,
+   1,
+   14,
+   1
+  ],
+  "found": [
+   4,
+   1
+  ],
+  "four": [
+   8,
+   1,
+   14,
+   1
+  ],
+  "free": [
+   1,
+   1,
+   9,
+   1,
+   11,
+   2
+  ],
+  "from": [
+   2,
+   1,
+   3,
+   2,
+   5,
+   3,
+   7,
+   1,
+   8,
+   1,
+   13,
+   3,
+   14,
+   2
+  ],
+  "fruit": [
+   6,
+   1
+  ],
+  "get": [
+   1,
+   1,
+   2,
+   1,
+   10,
+   1
+  ],
+  "gets": [
+   3,
+   1,
+   4,
+   1,
+   5,
+   1,
+   6,
+   1,
+   13,
+   1
+  ],
+  "given": [
+   12,
+   1,
+   14,
+   1
+  ],
+  "gives": [
+   7,
+   1
+  ],
+  "go": [
+   1,
+   1,
+   7,
+   1
+  ],
+  "goes": [
+   5,
+   1,
+   10,
+   1
+  ],
+  "grant": [
+   12,
+   2
+  ],
+  "grey": [
+   5,
+   1
+  ],
+  "group": [
+   16,
+   2
+  ],
+  "groups": [
+   16,
+   1
+  ],
+  "guava": [
+   6,
+   1
+  ],
+  "had": [
+   3,
+   1
+  ],
+  "half": [
+   12,
+   2,
+   16,
+   1
+  ],
+  "hangs": [
+   7,
+   1
+  ],
+  "harbour": [
+   2,
+   2,
+   10,
+   1
+  ],
+  "harbours": [
+   2,
+   1
+  ],
+  "has": [
+   7,
+   2,
+   8,
+   1,
+   11,
+   1,
+   12,
+   1,
+   13,
+   1,
+   14,
+   1
+  ],
+  "have": [
+   5,
+   1,
+   11,
+   1
+  ],
+  "heavy": [
+   12,
+   1
+  ],
+  "hectares": [
+   16,
+   1
+  ],
+  "held": [
+   3,
+   1
+  ],
+  "help": [
+   14,
+   1
+  ],
+  "helps": [
+   12,
+   1
+  ],
+  "her": [
+   8,
+   1
+  ],
+  "high": [
+   1,
+   1
+  ],
+  "hill": [
+   1,
+   1
+  ],
+  "home": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "house": [
+   5,
+   1,
+   12,
+   2
+  ],
+  "husband": [
+   9,
+   1
+  ],
+  "idea": [
+   8,
+   1
+  ],
+  "illness": [
+   4,
+   1
+  ],
+  "in": [
+   0,
+   4,
+   1,
+   3,
+   2,
+   2,
+   3,
+   3,
+   4,
+   1,
+   5,
+   1,
+   6,
+   1,
+   9,
+   1,
+   12,
+   2,
+   13,
+   2,
+   14,
+   3,
+   15,
+   1
+  ],
+  "income": [
+   5,
+   1,
+   9,
+   2,
+   13,
+   1,
+   14,
+   1
+  ],
+  "interest": [
+   14,
+   1
+  ],
+  "into": [
+   2,
+   1
+  ],
+  "invented": [
+   0,
+   1,
+   2,
+   1,
+   6,
+   1,
+   8,
+   1
+  ],
+  "iron": [
+   4,
+   1
+  ],
+  "is": [
+   0,
+   2,
+   2,
+   1,
+   4,
+   1,
+   5,
+   3,
+   6,
+   2,
+   8,
+   1,
+   9,
+   3,
+   10,
+   2,
+   12,
+   4,
+   13,
+   1,
+   14,
+   5,
+   15,
+   1,
+   16,
+   1
+  ],
+  "it": [
+   0,
+   2,
+   5,
+   1,
+   7,
+   1,
+   11,
+   1,
+   12,
+   1,
+   14,
+   1,
+   16,
+   1
+  ],
+  "its": [
+   0,
+   2,
+   16,
+   1
+  ],
+  "keep": [
+   16,
+   1
+  ],
+  "kept": [
+   6,
+   1
+  ],
+  "kilogram": [
+   6,
+   1
+  ],
+  "kite": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "lamp": [
+   11,
+   1
+  ],
+  "lantern": [
+   3,
+   1
+  ],
+  "lanterns": [
+   3,
+   1
+  ],
+  "last": [
+   12,
+   1
+  ],
+  "least": [
+   10,
+   1
+  ],
+  "left": [
+   11,
+   1
+  ],
+  "lemon": [
+   6,
+   1
+  ],
+  "lends": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "lent": [
+   0,
+   2,
+   16,
+   1
+  ],
+  "lentils": [
+   7,
+   1
+  ],
+  "less": [
+   16,
+   1
+  ],
+  "letter": [
+   14,
+   1,
+   16,
+   1
+  ],
+  "library": [
+   8,
+   1
+  ],
+  "lie": [
+   16,
+   1
+  ],
+  "list": [
+   0,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "lived": [
+   13,
+   1
+  ],
+  "lives": [
+   12,
+   1
+  ],
+  "loan": [
+   14,
+   2
+  ],
+  "loans": [
+   14,
+   1
+  ],
+  "local": [
+   6,
+   1
+  ],
+  "long": [
+   0,
+   1
+  ],
+  "lost": [
+   6,
+   1
+  ],
+  "machine": [
+   0,
+   1,
+   9,
+   2
+  ],
+  "machines": [
+   0,
+   2
+  ],
+  "made": [
+   2,
+   1
+  ],
+  "main": [
+   14,
+   1
+  ],
+  "mango": [
+   6,
+   1
+  ],
+  "many": [
+   7,
+   1
+  ],
+  "map": [
+   16,
+   1
+  ],
+  "marked": [
+   4,
+   1
+  ],
+  "market": [
+   14,
+   1
+  ],
+  "marlow": [
+   0,
+   1,
+   2,
+   1
+  ],
+  "may": [
+   0,
+   1,
+   7,
+   1,
+   8,
+   1,
+   16,
+   1
+  ],
+  "meal": [
+   7,
+   2,
+   15,
+   2
+  ],
+  "meals": [
+   7,
+   1
+  ],
+  "member": [
+   5,
+   1,
+   12,
+   1,
+   16,
+   1
+  ],
+  "members": [
+   16,
+   1
+  ],
+  "menu": [
+   7,
+   1
+  ],
+  "metres": [
+   1,
+   1,
+   2,
+   1,
+   10,
+   1
+  ],
+  "milk": [
+   15,
+   1
+  ],
+  "missed": [
+   1,
+   1
+  ],
+  "mission": [
+   1,
+   3
+  ],
+  "mondays": [
+   14,
+   1
+  ],
+  "money": [
+   0,
+   1,
+   5,
+   1,
+   12,
+   1
+  ],
+  "month": [
+   1,
+   1,
+   5,
+   1,
+   13,
+   2
+  ],
+  "monthly": [
+   5,
+   1,
+   13,
+   1
+  ],
+  "months": [
+   3,
+   1,
+   11,
+   1,
+   12,
+   1
+  ],
+  "more": [
+   1,
+   1
+  ],
+  "most": [
+   6,
+   1
+  ],
+  "much": [
+   4,
+   1
+  ],
+  "must": [
+   2,
+   1
+  ],
+  "name": [
+   3,
+   1,
+   5,
+   1
+  ],
+  "net": [
+   2,
+   2,
+   10,
+   4
+  ],
+  "nets": [
+   2,
+   1
+  ],
+  "never": [
+   11,
+   1
+  ],
+  "new": [
+   2,
+   1,
+   5,
+   1,
+   10,
+   1
+  ],
+  "newspapers": [
+   8,
+   1
+  ],
+  "night": [
+   3,
+   1
+  ],
+  "nine": [
+   3,
+   1
+  ],
+  "ninety": [
+   4,
+   1
+  ],
+  "no": [
+   0,
+   1,
+   1,
+   1,
+   5,
+   2,
+   9,
+   1,
+   12,
+   1,
+   13,
+   1
+  ],
+  "noon": [
+   7,
+   1,
+   15,
+   1
+  ],
+  "not": [
+   6,
+   1,
+   11,
+   1,
+   12,
+   1
+  ],
+  "nothing": [
+   8,
+   1
+  ],
+  "now": [
+   2,
+   1
+  ],
+  "nurseries": [
+   15,
+   1
+  ],
+  "nursery": [
+   7,
+   4,
+   15,
+   2
+  ],
+  "of": [
+   0,
+   3,
+   1,
+   4,
+   2,
+   3,
+   3,
+   2,
+   4,
+   1,
+   5,
+   2,
+   6,
+   4,
+   8,
+   2,
+   9,
+   6,
+   10,
+   3,
+   11,
+   1,
+   12,
+   5,
+   14,
+   3,
+   15,
+   1,
+   16,
+   6
+  ],
+  "office": [
+   12,
+   1,
+   14,
+   1
+  ],
+  "offline": [
+   12,
+   1
+  ],
+  "old": [
+   2,
+   1,
+   5,
+   1,
+   6,
+   2,
+   9,
+   1,
+   10,
+   1,
+   13,
+   2
+  ],
+  "older": [
+   12,
+   1,
+   13,
+   1
+  ],
+  "on": [
+   4,
+   1,
+   7,
+   1,
+   8,
+   2,
+   10,
+   1,
+   11,
+   1,
+   14,
+   1,
+   15,
+   3,
+   16,
+   1
+  ],
+  "one": [
+   6,
+   1,
+   10,
+   1,
+   15,
+   1,
+   16,
+   2
+  ],
+  "online": [
+   14,
+   1
+  ],
+  "open": [
+   15,
+   1
+  ],
+  "or": [
+   4,
+   2,
+   5,
+   1,
+   7,
+   2,
+   10,
+   1,
+   11,
+   1,
+   12,
+   1,
+   13,
+   1,
+   14,
+   2,
+   16,
+   1
+  ],
+  "orrin": [
+   6,
+   1,
+   8,
+   1
+  ],
+  "other": [
+   12,
+   1,
+   13,
+   1
+  ],
+  "owner": [
+   10,
+   2
+  ],
+  "owners": [
+   2,
+   1,
+   10,
+   1
+  ],
+  "owns": [
+   12,
+   1
+  ],
+  "paid": [
+   3,
+   1,
+   8,
+   1,
+   12,
+   2,
+   14,
+   1
+  ],
+  "paint": [
+   4,
+   1
+  ],
+  "parents": [
+   7,
+   1
+  ],
+  "part": [
+   4,
+   1
+  ],
+  "pass": [
+   1,
+   1
+  ],
+  "passed": [
+   11,
+   1
+  ],
+  "passes": [
+   3,
+   1
+  ],
+  "payment": [
+   5,
+   1
+  ],
+  "pays": [
+   1,
+   2,
+   16,
+   1
+  ],
+  "pension": [
+   5,
+   1,
+   13,
+   2
+  ],
+  "people": [
+   2,
+   1,
+   5,
+   1,
+   13,
+   1,
+   14,
+   1
+  ],
+  "per": [
+   14,
+   1
+  ],
+  "photos": [
+   12,
+   1
+  ],
+  "postman": [
+   5,
+   1
+  ],
+  "praised": [
+   0,
+   1
+  ],
+  "price": [
+   0,
+   1,
+   16,
+   1
+  ],
+  "printer": [
+   8,
+   1
+  ],
+  "process": [
+   12,
+   1,
+   14,
+   1
+  ],
+  "programme": [
+   3,
+   2
+  ],
+  "proof": [
+   9,
+   2
+  ],
+  "pump": [
+   16,
+   3
+  ],
+  "pupils": [
+   1,
+   3,
+   3,
+   2,
+   8,
+   1
+  ],
+  "rain": [
+   12,
+   1
+  ],
+  "rains": [
+   4,
+   1
+  ],
+  "read": [
+   3,
+   1
+  ],
+  "readers": [
+   8,
+   1
+  ],
+  "received": [
+   12,
+   1
+  ],
+  "recycled": [
+   10,
+   1
+  ],
+  "red": [
+   4,
+   1
+  ],
+  "registered": [
+   2,
+   1,
+   10,
+   2
+  ],
+  "renewal": [
+   2,
+   1
+  ],
+  "repair": [
+   0,
+   1,
+   12,
+   1
+  ],
+  "repairs": [
+   9,
+   1
+  ],
+  "report": [
+   0,
+   1
+  ],
+  "required": [
+   9,
+   1,
+   16,
+   1
+  ],
+  "results": [
+   4,
+   1
+  ],
+  "rice": [
+   7,
+   1
+  ],
+  "roof": [
+   12,
+   1
+  ],
+  "rooms": [
+   3,
+   1
+  ],
+  "ropes": [
+   2,
+   1
+  ],
+  "rs": [
+   5,
+   2,
+   9,
+   1,
+   10,
+   1,
+   12,
+   1,
+   13,
+   2,
+   14,
+   2,
+   16,
+   1
+  ],
+  "run": [
+   6,
+   1
+  ],
+  "runs": [
+   0,
+   1,
+   16,
+   1
+  ],
+  "s": [
+   10,
+   1,
+   14,
+   1
+  ],
+  "salt": [
+   4,
+   1
+  ],
+  "samples": [
+   4,
+   1
+  ],
+  "scheme": [
+   2,
+   2,
+   4,
+   1
+  ],
+  "school": [
+   1,
+   3,
+   3,
+   2,
+   8,
+   1,
+   11,
+   1
+  ],
+  "sea": [
+   10,
+   1
+  ],
+  "season": [
+   16,
+   1
+  ],
+  "seasons": [
+   16,
+   2
+  ],
+  "second": [
+   2,
+   1,
+   8,
+   1,
+   10,
+   1,
+   14,
+   1
+  ],
+  "security": [
+   14,
+   1
+  ],
+  "seed": [
+   6,
+   1
+  ],
+  "seedling": [
+   6,
+   1
+  ],
+  "seeds": [
+   6,
+   3
+  ],
+  "sell": [
+   14,
+   1
+  ],
+  "seller": [
+   14,
+   1
+  ],
+  "service": [
+   0,
+   1
+  ],
+  "set": [
+   0,
+   1
+  ],
+  "sets": [
+   1,
+   1
+  ],
+  "seven": [
+   3,
+   1
+  ],
+  "sewing": [
+   0,
+   2,
+   9,
+   3
+  ],
+  "share": [
+   16,
+   1
+  ],
+  "shawl": [
+   5,
+   2,
+   13,
+   1
+  ],
+  "she": [
+   9,
+   1
+  ],
+  "sheets": [
+   12,
+   1
+  ],
+  "short": [
+   0,
+   1
+  ],
+  "shorter": [
+   2,
+   1,
+   10,
+   1
+  ],
+  "six": [
+   7,
+   1,
+   12,
+   1,
+   15,
+   1
+  ],
+  "small": [
+   2,
+   1,
+   7,
+   1,
+   8,
+   1,
+   14,
+   1
+  ],
+  "so": [
+   6,
+   1
+  ],
+  "started": [
+   1,
+   1,
+   7,
+   1
+  ],
+  "starts": [
+   12,
+   1
+  ],
+  "state": [
+   0,
+   1,
+   2,
+   1,
+   10,
+   1,
+   13,
+   1
+  ],
+  "steps": [
+   7,
+   1
+  ],
+  "stitching": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "stomach": [
+   4,
+   1
+  ],
+  "storm": [
+   12,
+   1
+  ],
+  "street": [
+   14,
+   1
+  ],
+  "study": [
+   4,
+   1
+  ],
+  "sunlight": [
+   16,
+   1
+  ],
+  "support": [
+   5,
+   1,
+   13,
+   1
+  ],
+  "take": [
+   4,
+   1
+  ],
+  "taken": [
+   10,
+   1
+  ],
+  "takes": [
+   3,
+   1
+  ],
+  "taste": [
+   7,
+   1
+  ],
+  "teacher": [
+   8,
+   1
+  ],
+  "teachers": [
+   3,
+   1
+  ],
+  "teaches": [
+   3,
+   1
+  ],
+  "ten": [
+   2,
+   1,
+   9,
+   1,
+   10,
+   1,
+   13,
+   1,
+   16,
+   1
+  ],
+  "tenth": [
+   0,
+   1
+  ],
+  "test": [
+   3,
+   1,
+   11,
+   1
+  ],
+  "tests": [
+   4,
+   1
+  ],
+  "than": [
+   1,
+   1,
+   2,
+   1,
+   10,
+   1,
+   12,
+   1,
+   16,
+   1
+  ],
+  "that": [
+   3,
+   2,
+   4,
+   2,
+   5,
+   1,
+   6,
+   2,
+   12,
+   1,
+   15,
+   1,
+   16,
+   1
+  ],
+  "the": [
+   0,
+   7,
+   1,
+   7,
+   2,
+   5,
+   3,
+   10,
+   4,
+   6,
+   5,
+   9,
+   6,
+   7,
+   7,
+   6,
+   8,
+   4,
+   9,
+   6,
+   10,
+   5,
+   11,
+   3,
+   12,
+   15,
+   13,
+   4,
+   14,
+   10,
+   15,
+   2,
+   16,
+   9
+  ],
+  "them": [
+   3,
+   1,
+   5,
+   1,
+   6,
+   1
+  ],
+  "then": [
+   4,
+   1
+  ],
+  "third": [
+   1,
+   1
+  ],
+  "three": [
+   2,
+   1,
+   3,
+   1,
+   7,
+   1,
+   8,
+   1,
+   15,
+   2,
+   16,
+   2
+  ],
+  "thursday": [
+   8,
+   1
+  ],
+  "tiles": [
+   12,
+   1
+  ],
+  "time": [
+   14,
+   1
+  ],
+  "to": [
+   0,
+   2,
+   1,
+   2,
+   3,
+   4,
+   4,
+   1,
+   5,
+   3,
+   7,
+   3,
+   8,
+   2,
+   9,
+   2,
+   10,
+   1,
+   11,
+   1,
+   12,
+   3,
+   14,
+   2,
+   16,
+   2
+  ],
+  "too": [
+   4,
+   1
+  ],
+  "took": [
+   4,
+   1
+  ],
+  "town": [
+   14,
+   2
+  ],
+  "trained": [
+   4,
+   1
+  ],
+  "travel": [
+   1,
+   1
+  ],
+  "trees": [
+   6,
+   3
+  ],
+  "twenty": [
+   6,
+   1
+  ],
+  "twice": [
+   4,
+   1
+  ],
+  "two": [
+   0,
+   2,
+   1,
+   1,
+   3,
+   1,
+   9,
+   2,
+   12,
+   1,
+   16,
+   1
+  ],
+  "under": [
+   6,
+   1
+  ],
+  "up": [
+   0,
+   1,
+   12,
+   1,
+   14,
+   2
+  ],
+  "varieties": [
+   6,
+   1
+  ],
+  "variety": [
+   6,
+   1
+  ],
+  "vegetables": [
+   14,
+   1
+  ],
+  "village": [
+   1,
+   1,
+   3,
+   1,
+   4,
+   2,
+   7,
+   2,
+   8,
+   2,
+   15,
+   1,
+   16,
+   1
+  ],
+  "villages": [
+   1,
+   2,
+   4,
+   1,
+   8,
+   1
+  ],
+  "visit": [
+   8,
+   1,
+   12,
+   1
+  ],
+  "volunteers": [
+   4,
+   1
+  ],
+  "waiting": [
+   0,
+   1
+  ],
+  "walk": [
+   1,
+   1
+  ],
+  "want": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "warm": [
+   7,
+   1,
+   13,
+   1,
+   15,
+   1
+  ],
+  "was": [
+   0,
+   1,
+   1,
+   1,
+   7,
+   1,
+   12,
+   1
+  ],
+  "water": [
+   4,
+   2,
+   16,
+   1
+  ],
+  "way": [
+   1,
+   1
+  ],
+  "website": [
+   14,
+   1
+  ],
+  "week": [
+   11,
+   1,
+   15,
+   1
+  ],
+  "well": [
+   4,
+   4,
+   16,
+   1
+  ],
+  "wells": [
+   4,
+   1
+  ],
+  "were": [
+   0,
+   1,
+   3,
+   1
+  ],
+  "wheels": [
+   8,
+   1
+  ],
+  "where": [
+   1,
+   1
+  ],
+  "which": [
+   1,
+   1
+  ],
+  "who": [
+   0,
+   1,
+   2,
+   1,
+   5,
+   1,
+   7,
+   1,
+   8,
+   1,
+   9,
+   1,
+   11,
+   3,
+   14,
+   1,
+   15,
+   1
+  ],
+  "whoever": [
+   3,
+   1
+  ],
+  "whole": [
+   2,
+   1
+  ],
+  "widow": [
+   9,
+   1
+  ],
+  "widows": [
+   0,
+   1,
+   9,
+   1
+  ],
+  "winter": [
+   1,
+   1,
+   5,
+   1,
+   13,
+   1
+  ],
+  "with": [
+   1,
+   1,
+   3,
+   1,
+   4,
+   2,
+   12,
+   1
+  ],
+  "within": [
+   4,
+   1
+  ],
+  "without": [
+   7,
+   1,
+   13,
+   2,
+   14,
+   1
+  ],
+  "women": [
+   3,
+   1
+  ],
+  "wood": [
+   12,
+   1
+  ],
+  "work": [
+   3,
+   1,
+   12,
+   1
+  ],
+  "worth": [
+   6,
+   1
+  ],
+  "write": [
+   3,
+   1
+  ],
+  "written": [
+   4,
+   1
+  ],
+  "year": [
+   0,
+   1,
+   1,
+   1,
+   2,
+   1,
+   4,
+   1,
+   9,
+   1,
+   10,
+   2,
+   14,
+   1
+  ],
+  "years": [
+   0,
+   2,
+   7,
+   1,
+   9,
+   3,
+   12,
+   1,
+   13,
+   4,
+   15,
+   1
+  ],
+  "yojana": [
+   2,
+   1,
+   6,
+   2
+  ],
+  "young": [
+   6,
+   1
+  ]
+ }
+}

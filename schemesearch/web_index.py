@@ -23,7 +23,8 @@ SEED = 20270101
 LISTS = 300
 MOST_WORDS = 12
 TOP = 10
-SHOWN = ("doc_id", "title", "url", "source")  # what the page needs to show a document
+# What the page needs to show a document. An article has a revision_id, an official page a date.
+SHOWN = ("doc_id", "title", "url", "source", "revision_id", "saved_on")
 
 
 def build(documents, limit, with_title):
@@ -40,7 +41,7 @@ def build(documents, limit, with_title):
         "k1": K1,
         "b": B,
         "average_length": search.average,
-        "documents": [{key: d[key] for key in SHOWN} for d in documents],
+        "documents": [{key: d[key] for key in SHOWN if key in d} for d in documents],
         "passages": {
             "document": [number[p.doc_id] for p in passages],
             "length": search.lengths,

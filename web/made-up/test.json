@@ -1,0 +1,2314 @@
+{
+ "made_up": true,
+ "part": "test",
+ "setting": {
+  "name": "passages_150",
+  "words": 150,
+  "with_title": false
+ },
+ "made_from": {
+  "data/wiki.jsonl": "312ba1b1b86587bf7f093ab5ceec3026733f00754eccfe43063b70348dab11ba",
+  "data/official.jsonl": "284fc596b23eaeddf255c3de0d743350e3548c09b3381cda449f705399aaaaa4",
+  "data/schemes.tsv": "fd204df6cf841068119c911d94620dfebae3dfbba6c3a61477bbdffe75e08701",
+  "questions/test.tsv": "0232e2fa7255185e5c2572547435c6f1eb7da7c30a05d1b9c130405d01d0eafb",
+  "artifacts/passages_150.npy": "53c5740865818220a99bc81e0965ac0dc622865ed26f25d3a2031e905ecce9ee",
+  "artifacts/questions_test.npy": "706299bc70b164eee960b74875775df6951df1c6a8faf94f7c278ff189bcac95"
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 20270101
+ },
+ "each_number_is": [
+  "value",
+  "low end of the 95% range",
+  "high end"
+ ],
+ "questions": 12,
+ "documents": 17,
+ "passages": 17,
+ "methods": {
+  "title": {
+   "recall@1": [
+    0.083333,
+    0.0,
+    0.25
+   ],
+   "recall@5": [
+    0.083333,
+    0.0,
+    0.25
+   ],
+   "recall@10": [
+    0.083333,
+    0.0,
+    0.25
+   ],
+   "mrr@10": [
+    0.083333,
+    0.0,
+    0.25
+   ]
+  },
+  "bm25": {
+   "recall@1": [
+    0.666667,
+    0.416667,
+    0.916667
+   ],
+   "recall@5": [
+    0.75,
+    0.5,
+    1.0
+   ],
+   "recall@10": [
+    0.75,
+    0.5,
+    1.0
+   ],
+   "mrr@10": [
+    0.694444,
+    0.416667,
+    0.916667
+   ]
+  },
+  "meaning": {
+   "recall@1": [
+    0.666667,
+    0.416667,
+    0.916667
+   ],
+   "recall@5": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "recall@10": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mrr@10": [
+    0.794444,
+    0.616667,
+    0.958333
+   ]
+  },
+  "hybrid": {
+   "recall@1": [
+    0.833333,
+    0.583333,
+    1.0
+   ],
+   "recall@5": [
+    0.916667,
+    0.75,
+    1.0
+   ],
+   "recall@10": [
+    0.916667,
+    0.75,
+    1.0
+   ],
+   "mrr@10": [
+    0.875,
+    0.666667,
+    1.0
+   ]
+  }
+ },
+ "differences": [
+  {
+   "first": "meaning",
+   "second": "bm25",
+   "difference": {
+    "recall@1": [
+     0.0,
+     -0.333333,
+     0.333333
+    ],
+    "recall@5": [
+     0.25,
+     0.0,
+     0.5
+    ],
+    "recall@10": [
+     0.25,
+     0.0,
+     0.5
+    ],
+    "mrr@10": [
+     0.1,
+     -0.138889,
+     0.352778
+    ]
+   },
+   "claim": "Meaning search and BM25: this test cannot tell them apart."
+  },
+  {
+   "first": "hybrid",
+   "second": "bm25",
+   "difference": {
+    "recall@1": [
+     0.166667,
+     0.0,
+     0.416667
+    ],
+    "recall@5": [
+     0.166667,
+     0.0,
+     0.416667
+    ],
+    "recall@10": [
+     0.166667,
+     0.0,
+     0.416667
+    ],
+    "mrr@10": [
+     0.180556,
+     0.0,
+     0.388889
+    ]
+   },
+   "claim": "Hybrid search and BM25: this test cannot tell them apart."
+  },
+  {
+   "first": "hybrid",
+   "second": "meaning",
+   "difference": {
+    "recall@1": [
+     0.166667,
+     0.0,
+     0.416667
+    ],
+    "recall@5": [
+     -0.083333,
+     -0.25,
+     0.0
+    ],
+    "recall@10": [
+     -0.083333,
+     -0.25,
+     0.0
+    ],
+    "mrr@10": [
+     0.080556,
+     -0.033333,
+     0.230556
+    ]
+   },
+   "claim": "Hybrid search and Meaning search: this test cannot tell them apart."
+  }
+ ],
+ "by_source_alone": {
+  "wikipedia": {
+   "questions": 9,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.111111,
+      0.0,
+      0.333333
+     ],
+     "recall@5": [
+      0.111111,
+      0.0,
+      0.333333
+     ],
+     "recall@10": [
+      0.111111,
+      0.0,
+      0.333333
+     ],
+     "mrr@10": [
+      0.111111,
+      0.0,
+      0.333333
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.666667,
+      0.333333,
+      0.888889
+     ],
+     "recall@5": [
+      0.777778,
+      0.444444,
+      1.0
+     ],
+     "recall@10": [
+      0.888889,
+      0.666667,
+      1.0
+     ],
+     "mrr@10": [
+      0.701235,
+      0.402469,
+      0.911111
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.666667,
+      0.333333,
+      1.0
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.772222,
+      0.544444,
+      1.0
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.666667,
+      0.333333,
+      1.0
+     ],
+     "recall@5": [
+      0.888889,
+      0.666667,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.791667,
+      0.583333,
+      1.0
+     ]
+    }
+   }
+  },
+  "official": {
+   "questions": 8,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "recall@5": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "recall@10": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "mrr@10": [
+      0.125,
+      0.0,
+      0.375
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.625,
+      0.25,
+      0.875
+     ],
+     "recall@5": [
+      0.75,
+      0.375,
+      1.0
+     ],
+     "recall@10": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "mrr@10": [
+      0.708333,
+      0.416667,
+      0.9375
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.625,
+      0.25,
+      0.875
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.8125,
+      0.625,
+      0.9375
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.916667,
+      0.75,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "by_language": {
+  "en": {
+   "questions": 8,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "recall@5": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "recall@10": [
+      0.125,
+      0.0,
+      0.375
+     ],
+     "mrr@10": [
+      0.125,
+      0.0,
+      0.375
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.75,
+      0.375,
+      1.0
+     ],
+     "recall@5": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "recall@10": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "mrr@10": [
+      0.791667,
+      0.5,
+      1.0
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.625,
+      0.25,
+      0.875
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.754167,
+      0.516667,
+      0.9375
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "recall@5": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "recall@10": [
+      0.875,
+      0.625,
+      1.0
+     ],
+     "mrr@10": [
+      0.875,
+      0.625,
+      1.0
+     ]
+    }
+   }
+  },
+  "hinglish": {
+   "questions": 4,
+   "methods": {
+    "title": {
+     "recall@1": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@5": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "recall@10": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "mrr@10": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "bm25": {
+     "recall@1": [
+      0.5,
+      0.0,
+      1.0
+     ],
+     "recall@5": [
+      0.5,
+      0.0,
+      1.0
+     ],
+     "recall@10": [
+      0.5,
+      0.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.5,
+      0.0,
+      1.0
+     ]
+    },
+    "meaning": {
+     "recall@1": [
+      0.75,
+      0.25,
+      1.0
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.875,
+      0.625,
+      1.0
+     ]
+    },
+    "hybrid": {
+     "recall@1": [
+      0.75,
+      0.25,
+      1.0
+     ],
+     "recall@5": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "recall@10": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mrr@10": [
+      0.875,
+      0.625,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "first_right_document_is": {
+  "title": {
+   "wikipedia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "official": [
+    0.083333,
+    0.0,
+    0.25
+   ],
+   "not in the top 10": [
+    0.916667,
+    0.75,
+    1.0
+   ]
+  },
+  "bm25": {
+   "wikipedia": [
+    0.416667,
+    0.166667,
+    0.666667
+   ],
+   "official": [
+    0.333333,
+    0.083333,
+    0.583333
+   ],
+   "not in the top 10": [
+    0.25,
+    0.0,
+    0.5
+   ]
+  },
+  "meaning": {
+   "wikipedia": [
+    0.583333,
+    0.333333,
+    0.833333
+   ],
+   "official": [
+    0.416667,
+    0.166667,
+    0.666667
+   ],
+   "not in the top 10": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "hybrid": {
+   "wikipedia": [
+    0.416667,
+    0.166667,
+    0.666667
+   ],
+   "official": [
+    0.5,
+    0.25,
+    0.75
+   ],
+   "not in the top 10": [
+    0.083333,
+    0.0,
+    0.25
+   ]
+  }
+ },
+ "by_question": [
+  {
+   "id": "q031",
+   "question": "My husband has died and I want to stitch clothes from my house, can I borrow the equipment?",
+   "lang": "en",
+   "scheme_id": "blue-kite",
+   "right": [
+    "official-blue-kite",
+    "wiki-1"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 3,
+     "top": [
+      [
+       "wiki-12",
+       5.253544
+      ],
+      [
+       "wiki-2",
+       5.053161
+      ],
+      [
+       "official-blue-kite",
+       4.794948
+      ],
+      [
+       "official-street-cart",
+       4.23941
+      ],
+      [
+       "wiki-7",
+       4.030008
+      ],
+      [
+       "official-second-roof",
+       3.851706
+      ],
+      [
+       "wiki-10",
+       2.979613
+      ],
+      [
+       "official-grey-shawl",
+       2.703684
+      ],
+      [
+       "wiki-1",
+       2.36033
+      ],
+      [
+       "wiki-4",
+       1.801453
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "official-blue-kite",
+       0.912969
+      ],
+      [
+       "wiki-1",
+       0.71492
+      ],
+      [
+       "official-street-cart",
+       0.710392
+      ],
+      [
+       "wiki-6",
+       0.574754
+      ],
+      [
+       "wiki-7",
+       0.571422
+      ],
+      [
+       "official-solar-pump",
+       0.36123
+      ],
+      [
+       "wiki-8",
+       0.30573
+      ],
+      [
+       "wiki-3",
+       0.242109
+      ],
+      [
+       "official-grey-shawl",
+       0.197205
+      ],
+      [
+       "official-lantern",
+       0.146261
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-blue-kite",
+       0.032266
+      ],
+      [
+       "official-street-cart",
+       0.031498
+      ],
+      [
+       "wiki-7",
+       0.030769
+      ],
+      [
+       "wiki-1",
+       0.030622
+      ],
+      [
+       "wiki-2",
+       0.029643
+      ],
+      [
+       "wiki-12",
+       0.02938
+      ],
+      [
+       "official-grey-shawl",
+       0.029199
+      ],
+      [
+       "wiki-6",
+       0.028958
+      ],
+      [
+       "official-second-roof",
+       0.02885
+      ],
+      [
+       "official-solar-pump",
+       0.02885
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q032",
+   "question": "We live high up in the mountains and the class is far away, who pays the daily ride for my daughter?",
+   "lang": "en",
+   "scheme_id": "hill-pupils",
+   "right": [
+    "wiki-2"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-2",
+       6.188676
+      ],
+      [
+       "official-street-cart",
+       3.952795
+      ],
+      [
+       "official-lantern",
+       3.793213
+      ],
+      [
+       "wiki-1",
+       3.510504
+      ],
+      [
+       "wiki-4",
+       2.772155
+      ],
+      [
+       "official-second-roof",
+       2.711511
+      ],
+      [
+       "official-solar-pump",
+       2.587474
+      ],
+      [
+       "official-first-steps",
+       1.969685
+      ],
+      [
+       "wiki-3",
+       1.888648
+      ],
+      [
+       "wiki-7",
+       1.873949
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-2",
+       0.628836
+      ],
+      [
+       "official-first-steps",
+       0.447665
+      ],
+      [
+       "wiki-12",
+       0.390069
+      ],
+      [
+       "official-harbour-net",
+       0.386048
+      ],
+      [
+       "wiki-3",
+       0.354106
+      ],
+      [
+       "official-solar-pump",
+       0.204053
+      ],
+      [
+       "wiki-10",
+       0.063006
+      ],
+      [
+       "official-lantern",
+       -0.04204
+      ],
+      [
+       "official-grey-shawl",
+       -0.111683
+      ],
+      [
+       "wiki-4",
+       -0.119969
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-2",
+       0.032787
+      ],
+      [
+       "official-first-steps",
+       0.030835
+      ],
+      [
+       "official-lantern",
+       0.030579
+      ],
+      [
+       "official-solar-pump",
+       0.030077
+      ],
+      [
+       "wiki-3",
+       0.029877
+      ],
+      [
+       "wiki-4",
+       0.02967
+      ],
+      [
+       "official-street-cart",
+       0.029462
+      ],
+      [
+       "wiki-12",
+       0.029387
+      ],
+      [
+       "official-second-roof",
+       0.02904
+      ],
+      [
+       "wiki-1",
+       0.028783
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q033",
+   "question": "samundar me jaane wale chhote boat ke maalik ko naya jaal kab milta hai?",
+   "lang": "hinglish",
+   "scheme_id": "harbour-net",
+   "right": [
+    "official-harbour-net",
+    "wiki-3"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-harbour-net",
+       2.834478
+      ],
+      [
+       "wiki-3",
+       2.801205
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-3",
+       0.757413
+      ],
+      [
+       "official-harbour-net",
+       0.62766
+      ],
+      [
+       "official-lantern",
+       0.294527
+      ],
+      [
+       "wiki-12",
+       0.261947
+      ],
+      [
+       "wiki-7",
+       0.192643
+      ],
+      [
+       "wiki-2",
+       0.184962
+      ],
+      [
+       "official-first-steps",
+       0.175832
+      ],
+      [
+       "wiki-4",
+       0.133493
+      ],
+      [
+       "wiki-6",
+       0.11732
+      ],
+      [
+       "official-street-cart",
+       0.080518
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-harbour-net",
+       0.032522
+      ],
+      [
+       "wiki-3",
+       0.032522
+      ],
+      [
+       "official-lantern",
+       0.015873
+      ],
+      [
+       "wiki-12",
+       0.015625
+      ],
+      [
+       "wiki-7",
+       0.015385
+      ],
+      [
+       "wiki-2",
+       0.015152
+      ],
+      [
+       "official-first-steps",
+       0.014925
+      ],
+      [
+       "wiki-4",
+       0.014706
+      ],
+      [
+       "wiki-6",
+       0.014493
+      ],
+      [
+       "official-street-cart",
+       0.014286
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q034",
+   "question": "i work all day and never learnt reading, is there something for grown ups after seven o'clock",
+   "lang": "en",
+   "scheme_id": "lantern",
+   "right": [
+    "official-lantern",
+    "wiki-4"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-4",
+       5.172667
+      ],
+      [
+       "official-lantern",
+       4.109772
+      ],
+      [
+       "official-first-steps",
+       3.7145
+      ],
+      [
+       "official-second-roof",
+       3.12981
+      ],
+      [
+       "wiki-1",
+       1.468318
+      ],
+      [
+       "official-solar-pump",
+       1.384688
+      ],
+      [
+       "official-street-cart",
+       1.362616
+      ],
+      [
+       "wiki-6",
+       1.122744
+      ],
+      [
+       "wiki-2",
+       1.06634
+      ],
+      [
+       "official-blue-kite",
+       0.859186
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-4",
+       0.607697
+      ],
+      [
+       "wiki-7",
+       0.520231
+      ],
+      [
+       "official-lantern",
+       0.479647
+      ],
+      [
+       "wiki-3",
+       0.370815
+      ],
+      [
+       "official-grey-shawl",
+       0.301034
+      ],
+      [
+       "official-blue-kite",
+       0.276077
+      ],
+      [
+       "wiki-1",
+       0.237467
+      ],
+      [
+       "official-first-steps",
+       0.235465
+      ],
+      [
+       "official-second-roof",
+       0.234651
+      ],
+      [
+       "official-harbour-net",
+       0.120976
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-4",
+       0.032787
+      ],
+      [
+       "official-lantern",
+       0.032002
+      ],
+      [
+       "official-first-steps",
+       0.030579
+      ],
+      [
+       "wiki-1",
+       0.03031
+      ],
+      [
+       "official-second-roof",
+       0.030118
+      ],
+      [
+       "wiki-7",
+       0.030018
+      ],
+      [
+       "official-blue-kite",
+       0.029437
+      ],
+      [
+       "official-grey-shawl",
+       0.029083
+      ],
+      [
+       "wiki-3",
+       0.028958
+      ],
+      [
+       "wiki-6",
+       0.02879
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q035",
+   "question": "the storm took the sheets off my house last month, how much money will i get to fix it",
+   "lang": "en",
+   "scheme_id": "second-roof",
+   "right": [
+    "official-second-roof"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-second-roof",
+       11.322815
+      ],
+      [
+       "wiki-7",
+       6.745128
+      ],
+      [
+       "wiki-6",
+       5.145038
+      ],
+      [
+       "wiki-2",
+       3.766941
+      ],
+      [
+       "wiki-1",
+       3.053618
+      ],
+      [
+       "official-grey-shawl",
+       2.41931
+      ],
+      [
+       "official-harbour-net",
+       2.102858
+      ],
+      [
+       "wiki-3",
+       1.765736
+      ],
+      [
+       "wiki-10",
+       1.412233
+      ],
+      [
+       "official-lantern",
+       1.372533
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "official-second-roof",
+       0.704726
+      ],
+      [
+       "official-street-cart",
+       0.551006
+      ],
+      [
+       "official-blue-kite",
+       0.542487
+      ],
+      [
+       "wiki-4",
+       0.470547
+      ],
+      [
+       "wiki-7",
+       0.360948
+      ],
+      [
+       "wiki-1",
+       0.243414
+      ],
+      [
+       "wiki-3",
+       0.191593
+      ],
+      [
+       "official-grey-shawl",
+       0.17514
+      ],
+      [
+       "official-harbour-net",
+       0.15753
+      ],
+      [
+       "wiki-6",
+       0.152363
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-second-roof",
+       0.032787
+      ],
+      [
+       "wiki-7",
+       0.031514
+      ],
+      [
+       "wiki-1",
+       0.030536
+      ],
+      [
+       "wiki-6",
+       0.030159
+      ],
+      [
+       "official-street-cart",
+       0.030018
+      ],
+      [
+       "official-grey-shawl",
+       0.029857
+      ],
+      [
+       "wiki-3",
+       0.029631
+      ],
+      [
+       "official-harbour-net",
+       0.029418
+      ],
+      [
+       "wiki-4",
+       0.029324
+      ],
+      [
+       "official-blue-kite",
+       0.029206
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q036",
+   "question": "hamare kuen ka paani peene layak hai ya nahi, kaun check karta hai?",
+   "lang": "hinglish",
+   "scheme_id": "clear-well",
+   "right": [
+    "wiki-6"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": null,
+     "top": []
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-10",
+       0.509235
+      ],
+      [
+       "wiki-6",
+       0.353562
+      ],
+      [
+       "official-lantern",
+       0.247763
+      ],
+      [
+       "wiki-12",
+       0.247088
+      ],
+      [
+       "official-first-steps",
+       0.175403
+      ],
+      [
+       "wiki-1",
+       0.149703
+      ],
+      [
+       "wiki-7",
+       0.067765
+      ],
+      [
+       "official-grey-shawl",
+       0.030524
+      ],
+      [
+       "wiki-4",
+       0.026361
+      ],
+      [
+       "wiki-3",
+       0.013798
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 2,
+     "top": [
+      [
+       "wiki-10",
+       0.016393
+      ],
+      [
+       "wiki-6",
+       0.016129
+      ],
+      [
+       "official-lantern",
+       0.015873
+      ],
+      [
+       "wiki-12",
+       0.015625
+      ],
+      [
+       "official-first-steps",
+       0.015385
+      ],
+      [
+       "wiki-1",
+       0.015152
+      ],
+      [
+       "wiki-7",
+       0.014925
+      ],
+      [
+       "official-grey-shawl",
+       0.014706
+      ],
+      [
+       "wiki-4",
+       0.014493
+      ],
+      [
+       "wiki-3",
+       0.014286
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q037",
+   "question": "my neighbour is 82, has no children and no money, what pension can she get?",
+   "lang": "en",
+   "scheme_id": "grey-shawl",
+   "right": [
+    "official-grey-shawl",
+    "wiki-7"
+   ],
+   "methods": {
+    "title": {
+     "place": 1,
+     "top": [
+      [
+       "official-grey-shawl",
+       2.152987
+      ],
+      [
+       "wiki-7",
+       2.152987
+      ]
+     ]
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-7",
+       7.082068
+      ],
+      [
+       "wiki-2",
+       6.694751
+      ],
+      [
+       "official-grey-shawl",
+       5.49004
+      ],
+      [
+       "official-blue-kite",
+       3.895976
+      ],
+      [
+       "official-second-roof",
+       3.670101
+      ],
+      [
+       "wiki-10",
+       3.511696
+      ],
+      [
+       "wiki-1",
+       2.932892
+      ],
+      [
+       "official-first-steps",
+       2.614184
+      ],
+      [
+       "official-harbour-net",
+       2.250975
+      ],
+      [
+       "wiki-3",
+       2.139678
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 2,
+     "top": [
+      [
+       "official-first-steps",
+       0.496302
+      ],
+      [
+       "official-grey-shawl",
+       0.492604
+      ],
+      [
+       "wiki-2",
+       0.434988
+      ],
+      [
+       "wiki-12",
+       0.434735
+      ],
+      [
+       "wiki-10",
+       0.367134
+      ],
+      [
+       "wiki-6",
+       0.349709
+      ],
+      [
+       "official-solar-pump",
+       0.216007
+      ],
+      [
+       "wiki-7",
+       0.115087
+      ],
+      [
+       "wiki-1",
+       0.010735
+      ],
+      [
+       "wiki-3",
+       -0.044862
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-grey-shawl",
+       0.032002
+      ],
+      [
+       "wiki-2",
+       0.032002
+      ],
+      [
+       "official-first-steps",
+       0.031099
+      ],
+      [
+       "wiki-7",
+       0.031099
+      ],
+      [
+       "wiki-10",
+       0.030536
+      ],
+      [
+       "wiki-12",
+       0.02971
+      ],
+      [
+       "wiki-1",
+       0.029418
+      ],
+      [
+       "official-blue-kite",
+       0.028612
+      ],
+      [
+       "official-harbour-net",
+       0.028577
+      ],
+      [
+       "wiki-3",
+       0.028571
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q038",
+   "question": "can i get mango plants for my field if i give old seeds from my grandfather",
+   "lang": "en",
+   "scheme_id": "seedling",
+   "right": [
+    "wiki-8"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-8",
+       8.188771
+      ],
+      [
+       "wiki-2",
+       4.391451
+      ],
+      [
+       "wiki-3",
+       3.924858
+      ],
+      [
+       "official-grey-shawl",
+       3.217302
+      ],
+      [
+       "official-harbour-net",
+       3.061085
+      ],
+      [
+       "wiki-7",
+       2.645288
+      ],
+      [
+       "wiki-4",
+       1.344724
+      ],
+      [
+       "official-street-cart",
+       1.314529
+      ],
+      [
+       "official-blue-kite",
+       1.252852
+      ],
+      [
+       "wiki-12",
+       0.932977
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-8",
+       0.701663
+      ],
+      [
+       "wiki-3",
+       0.456502
+      ],
+      [
+       "official-street-cart",
+       0.445886
+      ],
+      [
+       "official-solar-pump",
+       0.40897
+      ],
+      [
+       "official-harbour-net",
+       0.369171
+      ],
+      [
+       "wiki-1",
+       0.334942
+      ],
+      [
+       "wiki-6",
+       0.28806
+      ],
+      [
+       "official-blue-kite",
+       0.268638
+      ],
+      [
+       "official-second-roof",
+       0.249541
+      ],
+      [
+       "official-lantern",
+       0.132212
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-8",
+       0.032787
+      ],
+      [
+       "wiki-3",
+       0.032002
+      ],
+      [
+       "official-harbour-net",
+       0.030769
+      ],
+      [
+       "official-street-cart",
+       0.030579
+      ],
+      [
+       "wiki-2",
+       0.029643
+      ],
+      [
+       "official-solar-pump",
+       0.029514
+      ],
+      [
+       "official-blue-kite",
+       0.029199
+      ],
+      [
+       "official-grey-shawl",
+       0.028958
+      ],
+      [
+       "wiki-7",
+       0.02885
+      ],
+      [
+       "wiki-4",
+       0.028814
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q039",
+   "question": "mujhe sabzi ka thela lagana hai, bina guarantee ke kitna udhaar milega?",
+   "lang": "hinglish",
+   "scheme_id": "street-cart",
+   "right": [
+    "official-street-cart"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": null,
+     "top": []
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "official-street-cart",
+       0.810413
+      ],
+      [
+       "official-blue-kite",
+       0.774094
+      ],
+      [
+       "wiki-1",
+       0.729451
+      ],
+      [
+       "wiki-7",
+       0.611682
+      ],
+      [
+       "wiki-6",
+       0.547972
+      ],
+      [
+       "official-solar-pump",
+       0.503931
+      ],
+      [
+       "official-grey-shawl",
+       0.436464
+      ],
+      [
+       "wiki-4",
+       0.318086
+      ],
+      [
+       "wiki-8",
+       0.256415
+      ],
+      [
+       "wiki-3",
+       0.184193
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-street-cart",
+       0.016393
+      ],
+      [
+       "official-blue-kite",
+       0.016129
+      ],
+      [
+       "wiki-1",
+       0.015873
+      ],
+      [
+       "wiki-7",
+       0.015625
+      ],
+      [
+       "wiki-6",
+       0.015385
+      ],
+      [
+       "official-solar-pump",
+       0.015152
+      ],
+      [
+       "official-grey-shawl",
+       0.014925
+      ],
+      [
+       "wiki-4",
+       0.014706
+      ],
+      [
+       "wiki-8",
+       0.014493
+      ],
+      [
+       "wiki-3",
+       0.014286
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q040",
+   "question": "does my four year old get lunch where she plays in the morning",
+   "lang": "en",
+   "scheme_id": "first-steps",
+   "right": [
+    "official-first-steps",
+    "wiki-10"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": null,
+     "top": [
+      [
+       "wiki-2",
+       5.68842
+      ],
+      [
+       "official-blue-kite",
+       4.550605
+      ],
+      [
+       "wiki-3",
+       4.266643
+      ],
+      [
+       "official-harbour-net",
+       4.138796
+      ],
+      [
+       "official-street-cart",
+       3.164861
+      ],
+      [
+       "wiki-12",
+       2.152706
+      ],
+      [
+       "official-grey-shawl",
+       2.051121
+      ],
+      [
+       "wiki-8",
+       1.841908
+      ],
+      [
+       "wiki-7",
+       1.462769
+      ],
+      [
+       "wiki-1",
+       1.446538
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 5,
+     "top": [
+      [
+       "official-lantern",
+       0.66653
+      ],
+      [
+       "wiki-4",
+       0.52346
+      ],
+      [
+       "wiki-12",
+       0.462542
+      ],
+      [
+       "wiki-3",
+       0.351785
+      ],
+      [
+       "wiki-10",
+       0.299994
+      ],
+      [
+       "wiki-2",
+       0.255171
+      ],
+      [
+       "wiki-1",
+       0.242939
+      ],
+      [
+       "official-first-steps",
+       0.235556
+      ],
+      [
+       "official-harbour-net",
+       0.135717
+      ],
+      [
+       "wiki-7",
+       0.091728
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": null,
+     "top": [
+      [
+       "wiki-2",
+       0.031545
+      ],
+      [
+       "wiki-3",
+       0.031498
+      ],
+      [
+       "wiki-12",
+       0.031025
+      ],
+      [
+       "official-harbour-net",
+       0.030118
+      ],
+      [
+       "official-blue-kite",
+       0.030018
+      ],
+      [
+       "wiki-4",
+       0.030018
+      ],
+      [
+       "official-lantern",
+       0.02938
+      ],
+      [
+       "wiki-1",
+       0.029211
+      ],
+      [
+       "wiki-7",
+       0.028778
+      ],
+      [
+       "official-street-cart",
+       0.028718
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q041",
+   "question": "diesel is too costly for watering our small fields, can a few of us share something that runs on the sun?",
+   "lang": "en",
+   "scheme_id": "solar-pump",
+   "right": [
+    "official-solar-pump"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "official-solar-pump",
+       9.952611
+      ],
+      [
+       "wiki-6",
+       4.83951
+      ],
+      [
+       "official-first-steps",
+       3.234705
+      ],
+      [
+       "wiki-12",
+       3.170662
+      ],
+      [
+       "wiki-2",
+       3.091564
+      ],
+      [
+       "official-street-cart",
+       2.938685
+      ],
+      [
+       "wiki-1",
+       2.775719
+      ],
+      [
+       "wiki-3",
+       2.316257
+      ],
+      [
+       "wiki-10",
+       2.299748
+      ],
+      [
+       "wiki-8",
+       2.267067
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 3,
+     "top": [
+      [
+       "official-street-cart",
+       0.646149
+      ],
+      [
+       "wiki-1",
+       0.626561
+      ],
+      [
+       "official-solar-pump",
+       0.534387
+      ],
+      [
+       "wiki-3",
+       0.508038
+      ],
+      [
+       "official-blue-kite",
+       0.497956
+      ],
+      [
+       "official-harbour-net",
+       0.409893
+      ],
+      [
+       "wiki-7",
+       0.354018
+      ],
+      [
+       "wiki-6",
+       0.35007
+      ],
+      [
+       "wiki-2",
+       0.296458
+      ],
+      [
+       "wiki-8",
+       0.281827
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "official-solar-pump",
+       0.032266
+      ],
+      [
+       "official-street-cart",
+       0.031545
+      ],
+      [
+       "wiki-1",
+       0.031054
+      ],
+      [
+       "wiki-6",
+       0.030835
+      ],
+      [
+       "wiki-3",
+       0.030331
+      ],
+      [
+       "official-first-steps",
+       0.029958
+      ],
+      [
+       "wiki-2",
+       0.029877
+      ],
+      [
+       "wiki-7",
+       0.02901
+      ],
+      [
+       "official-harbour-net",
+       0.02885
+      ],
+      [
+       "wiki-12",
+       0.028612
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "q042",
+   "question": "hamare gaon me library nahi hai, kitabein ghar le jaane ke liye kya milta hai?",
+   "lang": "hinglish",
+   "scheme_id": "book-bus",
+   "right": [
+    "wiki-12"
+   ],
+   "methods": {
+    "title": {
+     "place": null,
+     "top": []
+    },
+    "bm25": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-12",
+       2.648136
+      ]
+     ]
+    },
+    "meaning": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-12",
+       0.460394
+      ],
+      [
+       "wiki-10",
+       0.212785
+      ],
+      [
+       "wiki-2",
+       0.179853
+      ],
+      [
+       "wiki-3",
+       0.168532
+      ],
+      [
+       "official-first-steps",
+       0.144673
+      ],
+      [
+       "official-lantern",
+       0.089283
+      ],
+      [
+       "official-harbour-net",
+       0.054089
+      ],
+      [
+       "wiki-8",
+       0.027343
+      ],
+      [
+       "wiki-6",
+       -0.066106
+      ],
+      [
+       "wiki-1",
+       -0.091673
+      ]
+     ]
+    },
+    "hybrid": {
+     "place": 1,
+     "top": [
+      [
+       "wiki-12",
+       0.032787
+      ],
+      [
+       "wiki-10",
+       0.016129
+      ],
+      [
+       "wiki-2",
+       0.015873
+      ],
+      [
+       "wiki-3",
+       0.015625
+      ],
+      [
+       "official-first-steps",
+       0.015385
+      ],
+      [
+       "official-lantern",
+       0.015152
+      ],
+      [
+       "official-harbour-net",
+       0.014925
+      ],
+      [
+       "wiki-8",
+       0.014706
+      ],
+      [
+       "wiki-6",
+       0.014493
+      ],
+      [
+       "wiki-1",
+       0.014286
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
