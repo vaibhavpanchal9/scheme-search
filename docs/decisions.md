@@ -519,3 +519,9 @@ of the visitor's system, so no font is loaded. Nothing moves.
 **The checks.** Vitest tests the parts with the made-up files, and CI builds the page. On the Mac, a
 script opens the built page in the installed Chrome at 360 and 1280 pixels. It takes pictures, looks
 for faults with axe, and uses the page with the keyboard alone.
+
+## 2027-01-01 (21): small words are marked if nothing else matches (adds to entry 20)
+
+Entry (20) leaves small words unmarked. The first look at the page showed a result without any mark: it
+was found only through "with" and "a". A visitor cannot see why it is there. So if a passage holds no
+other word of the question, its small words are marked after all.
