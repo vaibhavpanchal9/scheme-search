@@ -1,4 +1,5 @@
-// The built page in a real browser, with the made-up files: pictures, and what a picture cannot show.
+// The built page in a real browser: pictures, and what a picture cannot show. It looks at what is in dist/,
+// so at the made-up page or, after the test, at the real one.
 //
 //   npm run build:made-up && npm run look
 //
@@ -113,7 +114,8 @@ try {
       .getByRole("button", { name: /whole passage/ })
       .first()
       .click();
-    await page.getByRole("combobox").selectOption({ index: 13 }); // a dev question
+    const devQuestion = page.locator("optgroup").nth(1).locator("option").nth(1);
+    await page.getByRole("combobox").selectOption(await devQuestion.getAttribute("value"));
     await look(page, `${name}-2-after-a-search`);
     await page.context().close();
   }

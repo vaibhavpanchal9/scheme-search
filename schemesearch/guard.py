@@ -3,6 +3,7 @@
 Dev: the sha256 of dev.tsv stands in the committed log. So the questions were frozen first.
 Test: the rules of SPEC.md section 7 stand in the committed log, for exactly this test.tsv and this
 setting, and the test was never scored before.
+A result that may be shown: it is the real one (2027-01-01 (36)).
 """
 
 import hashlib
@@ -49,15 +50,18 @@ def allow_dev(folders):
 
 def allow_test(folders):
     """Returns the name of the setting, or stops. Without the entry test.tsv is not even opened."""
-    log = committed_log(folders)
     result = folders.results / "test.json"
     if result.exists():
         raise NotAllowed("the test was scored already: results/test.json exists")
     history = git(folders, "log", "--all", "--format=%h", "--", "results/test.json")
     if history.returncode or history.stdout.strip():
         raise NotAllowed("the test was scored already: an earlier commit has results/test.json")
+    return setting_of_the_entry(folders)
 
-    entries = re.split(r"^## ", log, flags=re.MULTILINE)
+
+def setting_of_the_entry(folders):
+    """The rules of SPEC.md section 7 are committed, for this test.tsv and the setting of dev."""
+    entries = re.split(r"^## ", committed_log(folders), flags=re.MULTILINE)
     entries = [entry for entry in entries if HEADING in entry.split("\n")[0].lower()]
     if not entries:
         raise NotAllowed(f"the committed log has no entry '{HEADING}' (SPEC.md section 7)")
@@ -77,3 +81,29 @@ def allow_test(folders):
     if setting.group(1) != chosen:
         raise NotAllowed(f"the entry names {setting.group(1)}, and dev has chosen {chosen}")
     return chosen
+
+
+def must_be_real(folders, path, part):
+    """A result file that evaluate.py wrote, from exactly the files that are here. Returns it."""
+    if not path.exists():
+        raise NotAllowed(f"results/{path.name} does not exist: the {part} questions are not scored")
+    result = json.loads(path.read_text(encoding="utf-8"))
+    if "made_up" in result:
+        raise NotAllowed(f"results/{path.name} is made up")
+    made_from = result.get("made_from", {})
+    if result.get("part") != part or f"questions/{part}.tsv" not in made_from:
+        raise NotAllowed(f"results/{path.name} is not a result of {part}")
+    for name, digest in made_from.items():
+        file = folders.root / name
+        if not file.exists() or sha256(file) != digest:
+            raise NotAllowed(f"results/{path.name} was made from another {name}")
+    return result
+
+
+def real_result(folders):
+    """The result of the test, if it may be shown. Analysis, README and page ask here."""
+    result = must_be_real(folders, folders.results / "test.json", "test")
+    chosen = setting_of_the_entry(folders)
+    if result["setting"]["name"] != chosen:
+        raise NotAllowed(f"results/test.json has another setting than {chosen}")
+    return result

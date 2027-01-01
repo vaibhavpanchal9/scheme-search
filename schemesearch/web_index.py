@@ -1,5 +1,5 @@
 """The index file for the search in the browser, and the lists for its check against Python
-(docs/decisions.md, 2027-01-01 (19)).
+(docs/decisions.md, 2027-01-01 (19) and (36)).
 
     python -m schemesearch.web_index build passages_150    writes web/public/index.json
     python -m schemesearch.web_index check                 writes web/check/, for all four settings
@@ -16,7 +16,8 @@ import random
 from schemesearch.bm25 import K1, B, passage_search
 from schemesearch.chunk import SETTINGS, cut, name_of
 from schemesearch.corpus import load
-from schemesearch.folders import ROOT
+from schemesearch.folders import ROOT, Folders
+from schemesearch.questions import read_questions, read_schemes
 
 WEB = ROOT / "web"
 SEED = 20270101
@@ -66,21 +67,32 @@ def random_lists(documents):
     ]
 
 
+def scored_questions(folders):
+    """The questions that were scored already. Before the test, test.tsv is not even opened."""
+    parts = ["dev", "test"] if (folders.results / "test.json").exists() else ["dev"]
+    schemes = read_schemes(folders.schemes)
+    return [q["question"] for p in parts for q in read_questions(folders.part(p), schemes)]
+
+
 def expected(documents, limit, with_title, lists):
     """What Python finds for each list: doc_id, score and the number of the best passage."""
     search = passage_search(cut(documents, limit, with_title))
     return [[list(hit) for hit in search.rank(question)[:TOP]] for question in lists]
 
 
+def as_bytes(content):
+    return json.dumps(content, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+
+
 def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
-    data = json.dumps(content, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    data = as_bytes(content)
     path.write_bytes(data)
     packed = len(gzip.compress(data, 9, mtime=0))
     print(f"{path.name}: {len(data):,} bytes, {packed:,} bytes as the browser gets it (gzip)")
 
 
-def main(argv=None, documents=None, web=WEB):
+def main(argv=None, documents=None, web=WEB, folders=None):
     settings = {name_of(*setting): setting for setting in SETTINGS}
     parser = argparse.ArgumentParser(description="Write the index for the search in the browser.")
     steps = parser.add_subparsers(dest="step", required=True)
@@ -94,11 +106,15 @@ def main(argv=None, documents=None, web=WEB):
     if args.step == "build":
         write(web / "public" / "index.json", build(documents, *settings[args.setting]))
         return
-    lists = random_lists(documents)
+    questions = scored_questions(folders or Folders())
+    lists = random_lists(documents) + questions
     for name, setting in settings.items():
         write(web / "check" / f"{name}.index.json", build(documents, *setting))
         found = expected(documents, *setting, lists)
-        write(web / "check" / f"{name}.expected.json", {"lists": lists, "found": found})
+        write(
+            web / "check" / f"{name}.expected.json",
+            {"lists": lists, "questions": len(questions), "found": found},
+        )
 
 
 if __name__ == "__main__":

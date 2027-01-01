@@ -1,9 +1,8 @@
 """The guard: dev only after its freeze, the test once and only after the log entry."""
 
-import json
-
 import made_up
 import pytest
+from made_up import entry
 
 from schemesearch import embed, guard
 from schemesearch import evaluate as ev
@@ -21,12 +20,6 @@ def folders(tmp_path):
     made_up.add_questions(folders, "test")
     made_up.commit(folders)
     return folders
-
-
-def entry(folders, sha=None, setting=None, heading="Before the test is scored"):
-    sha = sha or guard.sha256(folders.part("test"))
-    setting = setting or json.loads((folders.results / "dev_choice.json").read_text())["chosen"]
-    return f"\n## 2: {heading}\n\n- test.tsv: `{sha}`\n- chosen setting: `{setting}`\n\n## 3: x\n"
 
 
 def refused(folders, why):
@@ -150,3 +143,59 @@ def test_the_vectors_of_the_test_questions_wait_for_the_same_guard(folders, monk
     made_up.commit(folders)
     embed.save_question_vectors("test", folders, MadeUpModel)
     embed.save_question_vectors("dev", folders, MadeUpModel)
+
+
+# --- A result that may be shown (log entry 36) ----------------------------------------------------
+
+
+def not_real(folders, why):
+    with pytest.raises(guard.NotAllowed, match=why):
+        guard.real_result(folders)
+
+
+def test_the_result_of_the_rules_may_be_shown(tmp_path):
+    assert guard.real_result(made_up.scored(tmp_path))["part"] == "test"
+
+
+def test_before_the_test_there_is_nothing_to_show(folders):
+    made_up.add_to_log(folders, entry(folders))
+    made_up.commit(folders)
+    not_real(folders, "the test questions are not scored")
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "why"),
+    [
+        ('"part": "test"', '"made_up": true,\n "part": "test"', "is made up"),
+        ('"part": "test"', '"part": "dev"', "is not a result of test"),
+        ("questions/test.tsv", "questions/other.tsv", "is not a result of test"),
+        ('"name": "passages_150"', '"name": "passages_300"', "another setting than passages_150"),
+    ],
+)
+def test_a_changed_result_is_refused(tmp_path, old, new, why):
+    folders = made_up.scored(tmp_path)
+    path = folders.results / "test.json"
+    assert path.read_text().count(old) == 1
+    path.write_text(path.read_text().replace(old, new))
+    not_real(folders, why)
+
+
+@pytest.mark.parametrize(
+    "name", ["data/wiki.jsonl", "questions/test.tsv", "artifacts/questions_test.npy"]
+)
+def test_a_result_that_was_made_from_other_files_is_refused(tmp_path, name):
+    folders = made_up.scored(tmp_path)
+    with (folders.root / name).open("ab") as file:
+        file.write(b"\n")
+    not_real(folders, f"made from another {name}")
+    (folders.root / name).unlink()
+    not_real(folders, f"made from another {name}")
+
+
+def test_a_result_without_the_committed_rules_is_refused(tmp_path):
+    folders = made_up.scored(tmp_path)
+    log = folders.root / "docs" / "decisions.md"
+    log.write_text(log.read_text().replace("Before the test is scored", "Something"))
+    assert guard.real_result(folders)  # what counts is the last commit
+    made_up.commit(folders)
+    not_real(folders, "no entry")

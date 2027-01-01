@@ -5,7 +5,7 @@ import { defineConfig } from "vitest/config";
 //
 //   npm run dev             the page on this computer, with the made-up files of web/made-up/
 //   npm run build:made-up   the same as built files, in dist/
-//   npm run build           the real page. It needs index.json, test.json and dev.json in web/public/
+//   npm run build           the real page. First: python -m schemesearch.page write
 export default defineConfig(({ mode }) => ({
   // GitHub Pages serves the page from a folder, so every address in the build is relative.
   base: "./",

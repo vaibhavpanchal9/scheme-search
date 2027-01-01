@@ -22,17 +22,20 @@ No test needs the network, the model, the saved official pages or a secret.
 | The measuring | Averages and ranges, worked out by hand. The draws are the same each time. | `test_metrics.py`, `test_bootstrap.py` |
 | The scoring | What may be claimed and what not. A value is cut off and never rounded up, and a range is only made wider. | `test_evaluate.py` |
 | The guard | No scoring before the rules are committed, and none for a changed file or another setting. No second run, also if the result file was deleted. | `test_guard.py` |
-| The questions | Copied words and words of the title are flagged. The text is hidden while a question is typed. The tool does not even load a search. | `test_questions.py`, `test_write_questions.py` |
+| After the test | What the analysis counts, worked out by hand, and that it makes no claim. The README holds exactly the numbers of the result file, and every other number in it is on a list. Nothing goes online if the result is missing, invented or made from other files. | `test_analysis.py`, `test_readme.py`, `test_page.py`, `test_guard.py` |
+| The questions | Copied words, words of the title and a text that is there twice are flagged. The text is hidden while a question is typed. The tool does not even load a search. | `test_questions.py`, `test_write_questions.py` |
 | The repository | Saved pages, private notes, caches and secrets stay out of git. | `test_repository_rules.py` |
 | The browser | The same word rule, scores and order as in Python. What the page shows, and that only the claims of the result file say who is better. | `test_web_index.py`, `web/src/**/*.test.ts(x)` |
 
 **The same search twice.** The page has its own keyword search, in TypeScript. CI draws 300 lists of random
 words from the documents and sends them through Python and through TypeScript. The top 10 must be the same:
-documents, order, scores to the last digit, and passages. This is done for all four settings. It prints
-only how many lists are the same, because nobody may see a search result before the questions are frozen.
+documents, order, scores to the last digit, and passages. This is done for all four settings. The 30 dev
+questions take the same way, and the 70 test questions as soon as the test is scored. It prints only how
+many are the same, because nobody may see a search result before the questions are frozen.
 
 **CI** runs all of this on every push to main: lint, tests, the check of the results, the comparison of the
-two searches, and a build of the page.
+two searches, and a build of the page. A second workflow puts the page online. It starts only by hand, runs
+all of this first, and compares the built page with the result files, byte for byte.
 
 ## How we know that the tests can fail
 
@@ -73,8 +76,8 @@ page gives no count.
 
 ## Checks that were made once, by hand or with a second program
 
-- **The scoring** was written a second time as a separate program and compared on random made-up data. It
-  found that equal scores could be ordered by the last digit of a sum
+- **The scoring** was written a second time as a separate program and compared on random made-up data, and
+  later on the 30 dev questions. It found that equal scores could be ordered by the last digit of a sum
   ([entry 18](decisions.md#2027-01-01-18-equal-scores-must-be-equal-for-the-computer-too)).
 - **The official pages** were read a second time in another way, and all parts were the same. Both readings
   had the same gap: on one page the site's own small windows stood in the text. A look for their words
@@ -91,5 +94,5 @@ page gives no count.
 - The saved official pages are not in the repository. So CI cannot read them again. It checks the texts that
   were made from them.
 - The page was not opened on a real phone or in Safari.
-- No test compares the README with the results yet. It comes with the results.
+- The step that puts the page online has not run yet. Its order is tested as text only.
 - No test can say whether a question is a good one, or whether its scheme is the only right answer.

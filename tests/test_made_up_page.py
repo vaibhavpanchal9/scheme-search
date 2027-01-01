@@ -46,7 +46,11 @@ def test_all_files_say_that_they_are_made_up_and_name_no_real_address():
 
 def test_the_real_scripts_never_write_this_mark():
     for path in (made_up_page.ROOT / "schemesearch").glob("*.py"):
-        assert "made_up" not in path.read_text(encoding="utf-8"), path.name
+        code = path.read_text(encoding="utf-8")
+        if path.name == "guard.py":  # it reads the mark, to refuse such a file. It writes no file.
+            assert "write" not in code.partition('"""\n\nimport')[2] and "open(" not in code
+        else:
+            assert "made_up" not in code, path.name
 
 
 def test_the_index_has_what_the_source_line_of_the_page_needs():

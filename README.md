@@ -12,7 +12,11 @@ of India.
 
 ## What was found
 
+<!-- results: written by schemesearch/readme.py, not by hand -->
+
 *Comes after the test.*
+
+<!-- end of results -->
 
 ## How it works
 

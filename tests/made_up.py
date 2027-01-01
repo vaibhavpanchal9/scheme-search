@@ -3,10 +3,14 @@
 The vectors are chosen by hand. The first number means rain, the second boats, the third learning.
 """
 
+import functools
 import json
+import shutil
 import subprocess
+import tempfile
+from pathlib import Path
 
-from schemesearch import dense
+from schemesearch import dense, evaluate, guard
 from schemesearch.chunk import cut
 from schemesearch.corpus import load
 from schemesearch.embed import SETTINGS, for_passage, for_question, name_of
@@ -91,3 +95,33 @@ def add_passage_vectors(folders):
 def add_to_log(folders, text):
     with (folders.root / "docs" / "decisions.md").open("a") as file:
         file.write(text)
+
+
+def entry(folders, sha=None, setting=None, heading="Before the test is scored"):
+    sha = sha or guard.sha256(folders.part("test"))
+    setting = setting or json.loads((folders.results / "dev_choice.json").read_text())["chosen"]
+    return f"\n## 2: {heading}\n\n- test.tsv: `{sha}`\n- chosen setting: `{setting}`\n\n## 3: x\n"
+
+
+def scored(root):
+    """The project as it is after the test: dev and test are scored, by the rules."""
+    shutil.copytree(Path(scored_once().name), root, dirs_exist_ok=True)
+    return Folders(root)
+
+
+@functools.cache
+def scored_once():
+    """Made one time for all tests. Each test gets a copy, and the folder goes when Python ends."""
+    place = tempfile.TemporaryDirectory()
+    folders = project(place.name)
+    add_passage_vectors(folders)
+    add_questions(folders, "dev")
+    add_to_log(folders, f"\n## 1: dev.tsv {guard.sha256(folders.part('dev'))}\n")
+    commit(folders)
+    evaluate.score_dev(folders)
+    add_questions(folders, "test")
+    add_to_log(folders, entry(folders))
+    commit(folders)
+    evaluate.score_test(folders)
+    commit(folders)
+    return place

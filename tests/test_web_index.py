@@ -2,6 +2,7 @@
 
 import json
 
+import made_up
 import pytest
 
 from schemesearch import web_index as web
@@ -111,6 +112,25 @@ def test_the_page_needs_a_named_setting(tmp_path, capsys):
     index = json.loads((tmp_path / "public" / "index.json").read_text(encoding="utf-8"))
     assert index["setting"] == "passages_300"
     assert "index.json: " in capsys.readouterr().out
+
+
+def test_the_check_uses_the_test_questions_only_after_the_test(tmp_path):
+    folders = made_up.project(tmp_path)
+    made_up.add_questions(folders, "dev")
+    folders.part("test").write_text("not even opened")
+    dev = [question for _, question, *_ in made_up.QUESTIONS]
+    assert web.scored_questions(folders) == dev
+    made_up.add_questions(folders, "test")
+    assert web.scored_questions(folders) == dev
+    folders.results.mkdir()
+    (folders.results / "test.json").write_text("{}")
+    assert web.scored_questions(folders) == dev + dev
+
+    web.main(["check"], DOCUMENTS, tmp_path / "web", folders)
+    saved = (tmp_path / "web" / "check" / "passages_150.expected.json").read_text(encoding="utf-8")
+    expected = json.loads(saved)
+    assert expected["questions"] == 6 and expected["lists"][300:] == dev + dev
+    assert len(expected["found"]) == 306
 
 
 def test_the_check_files_cover_all_four_settings_and_nothing_found_is_printed(tmp_path, capsys):

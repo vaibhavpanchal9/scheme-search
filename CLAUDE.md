@@ -84,6 +84,18 @@ npm --prefix web run look                                   # pictures and check
 .venv/bin/python -m schemesearch.web_index build <setting>  # the page's index, after dev has chosen
 ```
 
+After the test, in this order. Each one stops if `results/test.json` is not the real result (log entry 36).
+
+```
+.venv/bin/python -m schemesearch.analysis                   # results/test_analysis.md, log entry 35
+.venv/bin/python -m schemesearch.readme                     # the numbers into the README
+.venv/bin/python -m schemesearch.page write                 # the real files of the page, web/public/
+npm --prefix web run build                                  # the real page, web/dist/
+.venv/bin/python -m schemesearch.page check                 # is the built page the real one?
+npm --prefix web run look                                   # pictures, for Vaibhav to see first
+gh workflow run page.yml                                    # ask first: this puts the page online
+```
+
 `guard.py` refuses `dev` and `test` if the rules of log entry 17 are not met. Never go around it.
 
 Only `fetch_wikipedia.py` and `embed.py download` may use the network. A test holds that. No test may
@@ -134,6 +146,8 @@ Checks that put faults into the code run with the network blocked.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
   1 January 2027, log entry (19).
 - Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20), (21)
-  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. It still needs the real files, a check that no made-up file goes online, and
-  the deploy.
+  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. The way of the real files, the last check and the workflow `page.yml` are
+  built and tested with made-up data, log entry (36). GitHub Pages is not switched on yet.
+- After the test: the analysis and the README's numbers are built, log entries (35) and (36). A draft of
+  the log entry before the test lies in `private/`. The README's line "In work until" has to go then.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

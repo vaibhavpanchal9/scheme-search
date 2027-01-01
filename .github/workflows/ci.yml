@@ -1,12 +1,14 @@
 name: ci
 
-# Every push to main runs the lint and the tests. Nothing is deployed yet: the live page comes in stage 7.
+# Every push to main runs the lint and the tests. Nothing goes online here. page.yml does that, and it
+# calls this workflow first.
 # This workflow needs no secret, and it may only read the repository.
 # The tests need no network: they read the files that are in the repository.
 
 on:
   push:
     branches: [main]
+  workflow_call:
 
 permissions:
   contents: read
@@ -58,7 +60,8 @@ jobs:
         run: npm run typecheck
       - name: tests (Vitest)
         run: npm test
-      # Python writes the index and what it finds for 300 lists of random words. No package is needed.
+      # Python writes the index and what it finds: for 300 lists of random words, and for the questions
+      # that were scored already. No package is needed.
       - name: what Python finds
         working-directory: .
         run: python -m schemesearch.web_index check
