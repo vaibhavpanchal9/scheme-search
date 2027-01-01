@@ -661,3 +661,15 @@ what comes after. Keyword search reads the whole passage.
 
 So with 300 words the meaning search misses the end of about 1 passage in 100. Nothing is changed
 because of this. Dev chooses between the settings, as entry (11) says.
+
+## 2027-01-01 (29): the vectors of the passages are saved
+
+Made after the freeze, from the frozen passages, by the way of entry (13): four files in `artifacts/`,
+together 8.0 million bytes. `artifacts/vectors.json` names the sha256 of each file and of its texts.
+
+Checked: for each setting a sample of 32 passages, with the longest ones in it, was computed a second time
+with the average made by hand. The largest difference in any number was 0.0000002 or less. A test in CI
+holds the files to the frozen passages, without the model.
+
+No question was compared with them. `questions/` is now also under the rule that git changes no line
+ends, because its files are frozen by their sha256 too.

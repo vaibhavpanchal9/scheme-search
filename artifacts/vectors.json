@@ -1,0 +1,50 @@
+{
+ "passages_150": {
+  "file": "passages_150.npy",
+  "sha256": "1d1293bdbba3eefdda764f7fa0e4433fb9b1782b398a5755f8c0917639738a21",
+  "rows": 1715,
+  "numbers_per_row": 384,
+  "sha256_of_texts": "cd43678309243f343075cbe6f40d50e0d9c3bf0523edba5884b85e729678bd8d",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "sentence-transformers": "6.3.0"
+ },
+ "passages_150_title": {
+  "file": "passages_150_title.npy",
+  "sha256": "36831886c281288e3e5d32a284d8b8b5dbd3047b2a1fd71ba2dae7dd62dfc354",
+  "rows": 1715,
+  "numbers_per_row": 384,
+  "sha256_of_texts": "a01fcefde5576ae1faa1c466658aa71fffc379a30db7326f4e8778dd1a1af336",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "sentence-transformers": "6.3.0"
+ },
+ "passages_300": {
+  "file": "passages_300.npy",
+  "sha256": "9036666abe7844e98978412663f2adfad90f50f94bbe04886ce4177b19cb2b0f",
+  "rows": 894,
+  "numbers_per_row": 384,
+  "sha256_of_texts": "0fa9373539a99d47fcbe39a766f56ea99cae02f9c13db235647b419c1929aba3",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "sentence-transformers": "6.3.0"
+ },
+ "passages_300_title": {
+  "file": "passages_300_title.npy",
+  "sha256": "8f57eba4e857a1aabb9c0cce2bbe84e4f8f083f7eb7882dee3d70767d2d1364b",
+  "rows": 894,
+  "numbers_per_row": 384,
+  "sha256_of_texts": "304e543acb8c237be926148119118717a4e189f8cdf0fe8b79c726afd51c3ef4",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "torch": "2.16.0",
+  "transformers": "5.27.1",
+  "sentence-transformers": "6.3.0"
+ }
+}

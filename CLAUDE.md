@@ -120,8 +120,8 @@ need the model.
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
   code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
   log entries (11) and (12).
-- Stage 3 (meaning search): prepared on 1 January 2027, log entry (13). The model is on the Mac. The
-  documents are frozen, so the vectors of the passages can be made.
+- Stage 3 (meaning search): the vectors of all passages are in `artifacts/` since 1 January 2027, log
+  entries (13) and (29). The vectors of the questions wait for the freeze of `dev.tsv`.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
