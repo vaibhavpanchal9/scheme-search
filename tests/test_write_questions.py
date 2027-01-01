@@ -135,7 +135,8 @@ def many_schemes(folders, written):
     ids = [f"s{n:02}" for n in range(1, 41)]
     made_up.write_table(folders.schemes, ("scheme_id", "doc_id"), [(i, "wiki-1") for i in ids])
     folders.order.write_text("".join(f"{n}. `{i}` x\n" for n, i in enumerate(ids, start=1)))
-    lines = [(f"q{n:03}", GOOD, "en", f"s{n:02}", "") for n in range(1, written + 1)]
+    # Each with a text of its own, because no two questions may be the same (log entry 31).
+    lines = [(f"q{n:03}", f"{GOOD} {n}", "en", f"s{n:02}", "") for n in range(1, written + 1)]
     made_up.write_table(folders.part("dev"), QUESTION_COLUMNS, lines)
 
 
@@ -146,9 +147,9 @@ def test_after_30_dev_questions_it_stops_and_then_goes_on_in_the_test_file(folde
     assert "HINGLISH" in screen.seen[0][1]  # number 30 is a third one
     assert rows(folders, "dev")[-1] == f"q030\t{GOOD}\thinglish\ts30\t"
     with pytest.raises(Stop):
-        run(folders, "", GOOD, "", "q")
+        run(folders, "", f"{GOOD} too", "", "q")
     assert len(rows(folders, "dev")) == 30
-    assert rows(folders, "test") == [f"q031\t{GOOD}\ten\ts31\t"]
+    assert rows(folders, "test") == [f"q031\t{GOOD} too\ten\ts31\t"]
 
 
 def test_a_deleted_line_is_asked_for_again_with_its_number_and_scheme(folders):
@@ -170,6 +171,38 @@ def test_the_second_check_names_what_is_still_flagged(folders, capsys):
     )
     assert check(Writer(folders, Screen())) == 1
     assert "in the title: ['loan']" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("then", ["", "k"])
+def test_a_text_that_another_question_has_is_not_saved(folders, then):
+    many_schemes(folders, 30)  # question 31 goes into the other file, and it is refused there too
+    screen = Screen("", f"{GOOD.upper()}, 7?", then, f"{GOOD} 77", "", "q")
+    with pytest.raises(Stop):
+        Writer(folders, screen).run()
+    typed = [visible for prompt, visible in screen.seen if prompt == QUESTION]
+    assert "Question 7 has the same text already." in typed[1] and "Return = save" not in typed[1]
+    assert "Question 7 has" in typed[2] and "Question 7 has" not in typed[3]
+    assert rows(folders, "test") == [f"q031\t{GOOD} 77\ten\ts31\t"]
+
+
+def test_a_deleted_question_may_come_back_with_its_old_text(folders):
+    many_schemes(folders, 5)
+    path = folders.part("dev")
+    path.write_text("".join(x for x in path.open() if not x.startswith("q003")))
+    with pytest.raises(Stop):
+        run(folders, "", f"{GOOD} 3", "", "q")
+    assert rows(folders, "dev")[-1].startswith(f"q003\t{GOOD} 3\t")
+
+
+def test_the_second_check_finds_the_same_text_in_both_files(folders, capsys):
+    made_up.write_table(folders.part("dev"), QUESTION_COLUMNS, made_up.QUESTIONS)
+    first, second = made_up.QUESTIONS[:2]
+    doubles = [("q031", first[1].upper() + "?", "en", first[3], first[4])]
+    made_up.write_table(folders.part("test"), QUESTION_COLUMNS, doubles)
+    assert check(Writer(folders, Screen())) == 1
+    out = capsys.readouterr().out
+    assert f"the same text as {first[0]}" in out and "1 questions are still flagged" in out
+    assert f"{second[0]}:" not in out
 
 
 def test_an_unknown_scheme_in_the_order_stops_the_tool(folders):

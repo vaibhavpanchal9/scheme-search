@@ -129,6 +129,12 @@ def from_title(question, documents):
     return [w for w in own if w in titles and w not in SMALL_WORDS and len(w) > 1]
 
 
+def same_text(question, others):
+    """The id of the first other question with the same words in the same order, or None."""
+    mine = words(question)
+    return next((other["id"] for other in others if words(other["question"]) == mine), None)
+
+
 def note(kept, reworded):
     parts = ["reworded"] if reworded else []
     return "; ".join(parts + ([f"kept: {', '.join(kept)}"] if kept else []))

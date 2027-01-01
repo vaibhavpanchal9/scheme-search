@@ -29,6 +29,7 @@ from schemesearch.questions import (
     read_questions,
     read_rows,
     read_schemes,
+    same_text,
     still_flagged,
 )
 from schemesearch.text import tidy, words
@@ -106,7 +107,7 @@ class Writer:
             (self.documents[i] for i in ids), key=lambda d: d["source"] != "official"
         )
         language = "hinglish" if number % 3 == 0 else "en"
-        draft = Draft(documents)
+        draft = Draft(documents, self.written())
         while True:
             if not self.look(scheme, documents, number, language):
                 return
@@ -190,8 +191,9 @@ class Writer:
 class Draft:
     """A question that is not saved yet, and what the check says about it."""
 
-    def __init__(self, documents):
+    def __init__(self, documents, others):
         self.documents = documents
+        self.others = others  # the saved questions
         self.question = ""
         self.problem = ""
         self.copied, self.from_title, self.kept = [], [], []
@@ -208,6 +210,8 @@ class Draft:
             self.problem = "Please use Latin letters only."
         elif len(words(question)) < FEWEST_WORDS:
             self.problem = "This is too short for a question."
+        elif double := same_text(question, self.others):
+            self.problem = f"Question {int(double[1:])} has the same text already."
 
     def is_fine(self):
         return bool(self.question) and not (self.problem or self.copied or self.from_title)
@@ -239,16 +243,20 @@ class Draft:
 
 def check(writer):
     """Check every saved question again. Returns how many are still flagged."""
-    flagged = 0
+    flagged, before = 0, []
     for part in ("dev", "test"):
         rows = writer.read(part)
         for row in rows:
             documents = [writer.documents[i] for i in writer.schemes[row["scheme_id"]]]
             pieces, title = still_flagged(row, documents)
-            if pieces or title:
+            double = same_text(row["question"], before)
+            before.append(row)
+            if pieces or title or double:
                 flagged += 1
                 print(f"{row['id']}: {row['question']}")
                 print(f"      copied: {pieces or 'nothing'}, in the title: {title or 'nothing'}")
+                if double:
+                    print(f"      the same text as {double}")
         kept = sum("kept:" in row["note"] for row in rows)
         reworded = sum("reworded" in row["note"] for row in rows)
         either = sum("kept:" in row["note"] or "reworded" in row["note"] for row in rows)
