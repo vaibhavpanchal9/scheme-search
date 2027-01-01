@@ -39,7 +39,7 @@ The virtual environment is `.venv`, with Python 3.12, the same version as CI.
 .venv/bin/python -m ruff format --check .  # the layout of the code
 ```
 
-CI (`.github/workflows/ci.yml`) runs these three on every push to main.
+CI (`.github/workflows/ci.yml`) runs these three on every push to main, and `evaluate check`.
 
 ```
 .venv/bin/python -m schemesearch.fetch_wikipedia list    # ask first: which pages are in the category
@@ -58,7 +58,19 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 .venv/bin/python -m schemesearch.embed download             # ask first: the model, once
 .venv/bin/python -m schemesearch.embed lengths              # after the freeze: what is too long
 .venv/bin/python -m schemesearch.embed passages             # after the freeze: the vectors
+.venv/bin/python -m schemesearch.embed dev                  # after the freeze of dev.tsv
+.venv/bin/python -m schemesearch.embed test                 # after the log entry of SPEC.md section 7
 ```
+
+```
+.venv/bin/python -m schemesearch.write_questions            # Vaibhav writes the questions. No search.
+.venv/bin/python -m schemesearch.write_questions check      # the wording of all saved questions
+.venv/bin/python -m schemesearch.evaluate dev               # after the freeze of dev.tsv
+.venv/bin/python -m schemesearch.evaluate test              # ONCE, after the entry of SPEC.md section 7
+.venv/bin/python -m schemesearch.evaluate check             # compute results/ again, writes nothing
+```
+
+`guard.py` refuses `dev` and `test` if the rules of log entry 17 are not met. Never go around it.
 
 Only `fetch_wikipedia.py` and `embed.py download` may use the network. A test holds that. No test may
 need the model.
@@ -76,6 +88,8 @@ need the model.
   sha256 of each. No test may need them: the parser is tested on a small made-up page.
 - `cache/`: the raw answers of Wikipedia's API, and the model for meaning search. **Not in git.**
 - `artifacts/`: the saved vectors, with their sha256 (from stage 3).
+- `questions/`: the guide, and from stage 1b the order, the skips and the questions.
+- `results/`: written by `evaluate.py` only, never by hand.
 - `private/`: the author's own notes. **Not in git.**
 - `docs/decisions.md`: the log of decisions.
 
@@ -90,4 +104,6 @@ need the model.
   log entries (11) and (12).
 - Stage 3 (meaning search): prepared on 1 January 2027, log entry (13). The model is on the Mac. The
   vectors wait for the freeze of stage 1b.
+- The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
+  log entries (16) to (18). Tested on made-up data only.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
