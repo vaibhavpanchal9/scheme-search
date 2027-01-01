@@ -54,6 +54,9 @@ A second job does the same for `web/`, and checks the browser's search against P
 
 **Show no search result on the real documents** before the questions are frozen (log entry 11).
 
+**Show Vaibhav nothing of dev's results** before `test.tsv` is frozen: no number, no ranking, no example,
+and not which method was better (log entry 33). Do not print `results/`.
+
 ```
 .venv/bin/python -m pip install -r requirements-model.txt   # ask first: only to make vectors
 .venv/bin/python -m schemesearch.embed download             # ask first: the model, once

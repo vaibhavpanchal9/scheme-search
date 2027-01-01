@@ -715,3 +715,36 @@ equal questions for two schemes cannot both be right, and one of them would coun
   or a question mark does not make another question.
 - A refused double does not count as "reworded". That word stays for copied words and words of the title,
   as in entry (16).
+
+## 2027-01-01 (32): the 30 dev questions are frozen
+
+Vaibhav wrote all 30. No search has run on any of them. From now on no dev question changes. If a mistake
+is found later, it stays and is named in the README.
+
+| File | sha256 |
+|---|---|
+| `questions/dev.tsv` | `d0d63c77a3e180ed1d6b136b493a736e8d50946f26ffd8b211c520a9bbd39a71` |
+
+- **The schemes** are the first 30 of `questions/order.md`. None was skipped. 20 questions are in
+  English and 10 in Hinglish: every third one.
+- **The check of the wording:** 1 of 30 questions was flagged while it was written (number 26). It was
+  reworded, and it kept one ordinary word of the title ("english"). No question kept the name of a place.
+  Now nothing is flagged.
+- **A double:** question 1 first had the same text as question 2. Vaibhav wrote question 1 again before the
+  freeze. So its line is the last one of the file. By the rule of entry (31) this does not count as
+  reworded. Now no two questions have the same text.
+
+## 2027-01-01 (33): Vaibhav sees the results of dev only after test.tsv is frozen
+
+Written before dev is scored. The rule is Vaibhav's.
+
+The 70 test questions are not written yet. Whoever knows what a search found, or which method was ahead,
+writes other questions. So until the sha256 of `questions/test.tsv` stands in this log:
+
+- Claude Code shows Vaibhav no number, no ranking and no example of dev, and does not say which method was
+  better. It only says whether the steps worked.
+- Vaibhav does not open `results/`, and no search runs for Vaibhav on the real documents.
+- The files of dev are on GitHub before that, because the order of the commits is the proof. CI computes
+  them again, and prints only "the same" or "DIFFERENT".
+- The log names the chosen setting, which is only the length of the passages and whether the title is
+  added. It does not say how any method did.

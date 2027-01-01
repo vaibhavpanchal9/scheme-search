@@ -70,16 +70,19 @@ def test_the_order_names_every_scheme_once():
     assert len(order) == len(set(order))
 
 
-def test_the_frozen_files_are_the_ones_that_the_log_names():
+@pytest.mark.parametrize(
+    ("heading", "paths"),
+    [
+        (
+            "the documents are frozen",
+            ("data/wiki.jsonl", "data/official.jsonl", "data/schemes.tsv", "questions/order.md"),
+        ),
+        ("the 30 dev questions are frozen", ("questions/dev.tsv",)),
+    ],
+)
+def test_the_frozen_files_are_the_ones_that_the_log_names(heading, paths):
     log = (ROOT / "docs" / "decisions.md").read_text(encoding="utf-8")
-    (entry,) = [
-        e for e in re.split(r"^## ", log, flags=re.M) if "the documents are frozen" in e[:80]
-    ]
-    for path in (
-        "data/wiki.jsonl",
-        "data/official.jsonl",
-        "data/schemes.tsv",
-        "questions/order.md",
-    ):
+    (entry,) = [e for e in re.split(r"^## ", log, flags=re.M) if heading in e.split("\n")[0]]
+    for path in paths:
         digest = hashlib.sha256((ROOT / path).read_bytes()).hexdigest()
         assert re.search(rf"^\| `{re.escape(path)}` \| `{digest}` \|$", entry, flags=re.M), path
