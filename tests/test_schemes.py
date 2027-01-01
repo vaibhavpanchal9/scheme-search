@@ -28,7 +28,9 @@ def test_the_document_that_gives_the_id_comes_first():
     assert rows[1:] == [("wiki-3", "wiki-3"), ("wiki-3", "official-a"), ("wiki-3", "wiki-1")]
 
 
-@pytest.mark.parametrize("pairs", [[("wiki-1", "wiki-9")], [("wiki-1", "wiki-3"), ("wiki-3", "x")]])
+@pytest.mark.parametrize(
+    "pairs", [[("wiki-1", "wiki-9")], [("wiki-1", "wiki-3"), ("wiki-3", "official-a")]]
+)
 def test_a_pair_with_an_unknown_or_a_repeated_document_is_refused(pairs):
     with pytest.raises(ValueError, match="a pair names"):
         schemes.scheme_rows(MADE_UP, pairs)

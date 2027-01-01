@@ -19,6 +19,7 @@ def test_the_draws_are_10000_rows_with_replacement_and_always_the_same():
     assert rows.shape == (10_000, 70)
     assert rows.min() == 0 and rows.max() == 69
     assert any(len(set(row)) < 70 for row in rows[:5])  # some question comes twice
+    bs.draws.cache_clear()  # draws() remembers its rows. Now it has to draw them again.
     assert np.array_equal(rows, bs.draws(70))
 
 

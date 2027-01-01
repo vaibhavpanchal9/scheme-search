@@ -116,8 +116,10 @@ def test_the_listing_goes_one_level_down_follows_continue_and_counts_a_page_once
     second = {"query": {"pages": [page(2, "Old name", redirect=True)]}}
     missions = {"query": {"pages": [page(1, "Scheme A"), page(3, "List of schemes")]}}
     server = Server((200, {}, first), (200, {}, second), (200, {}, missions))
-    categories, articles = fw.listing(fetcher_for(server, tmp_path))
+    fetcher = fetcher_for(server, tmp_path)
+    categories, articles = fw.listing(fetcher)
 
+    assert "gcmcontinue=next" in fetcher.log["category_main_2.json"]["url"]
     assert [(c["title"], len(c["pages"])) for c in categories] == [
         (fw.CATEGORY, 2),
         ("Category:Missions", 2),
