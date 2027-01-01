@@ -415,3 +415,20 @@ no other setting. CI uses it, and anyone who wants to check the numbers.
 
 **Numbers.** The files hold 6 decimals, and claims and choices are read from these. The tables show 3
 decimals. A value is cut off there and not rounded up, and a range is only ever made wider.
+
+## 2027-01-01 (18): equal scores must be equal for the computer too
+
+A correction in the code of entry (11), written before any question exists. No result changes.
+
+The rule is "ties go by doc_id". The code could break it. In hybrid search the places 3 and 80 give
+exactly the same points as the places 24 and 30. But a computer keeps only about 16 digits of 1/63, so
+the two sums can differ in the last one. Then that digit decides, and not the doc_id. BM25 has the same
+problem when it adds the same numbers in another order. It is rare: with 2,000 pairs of random
+rankings, the top 10 of hybrid search was another one in 1 case.
+
+- **Hybrid search** now adds exact fractions.
+- **BM25 and title-only search** now round each score to 6 decimals before ranking, as meaning search
+  does since entry (13). This also helps another computer, or JavaScript on the page, to give the same
+  order.
+
+It was found by computing the scoring a second time with a separate program, on random made-up data.
