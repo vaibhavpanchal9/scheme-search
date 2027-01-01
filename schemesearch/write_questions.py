@@ -169,7 +169,7 @@ class Writer:
             )
             for line in draft.remarks():
                 self.screen.show(line)
-            keep = "   k = keep: they are ordinary words" if draft.can_keep() else ""
+            keep = "   k = keep: ordinary words or places" if draft.can_keep() else ""
             save = "   Return = save it" if draft.is_fine() else ""
             self.screen.show(f"? = look again{save}{keep}   q = stop\n")
             answer = tidy(self.screen.ask("Your question: ")).strip()
@@ -228,7 +228,10 @@ class Draft:
         for piece in self.copied:
             yield f'Copied from the document: "{piece}". Please say it in your own words.'
         if self.from_title:
-            yield f"In the title: {', '.join(self.from_title)}. A name or a short form must go."
+            yield (
+                f"In the title: {', '.join(self.from_title)}. The scheme's name or short form must "
+                "go. An ordinary word or a place may stay."
+            )
         if self.is_fine():
             yield "Nothing is flagged."
         yield ""

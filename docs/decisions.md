@@ -633,3 +633,31 @@ detail in each question that sets the scheme apart.
 - `questions/order.md`: all schemes, sorted by scheme_id and then shuffled by Python's
   `random.Random(20270101)`. Articles that describe no single scheme, such as "Pensions in India", are
   in the list too. They are skipped by the rule of the guide, with the reason written down.
+
+## 2027-01-01 (28): the documents are frozen
+
+282 documents, 281 schemes: 215 articles of Wikipedia and 67 official pages. No question is written yet.
+Only the check of entry (19) has searched in them, with random words, and it shows nobody what it finds.
+
+From now on no document, no pair and no place in the list changes. A test compares these four files with
+this table. If a mistake is found later, it stays and is named in the README.
+
+| File | sha256 |
+|---|---|
+| `data/wiki.jsonl` | `e23b93302852ef2e892d54ae4dbbb790662b0c43966c382c19e12946a74cb6bd` |
+| `data/official.jsonl` | `a7378f9ba94b27ffaf715e08a39d04a5898dc1afb63cca9d99309c695799840c` |
+| `data/schemes.tsv` | `3f5453139b1c22f10ed7ec3c3ca7508f34b3669543d5ce16563ccd27001f8ff6` |
+| `questions/order.md` | `115759c0b01c2cd5f3e4f4dc0f6789a84378ca2794495cb881527ee2700af410` |
+
+**Passages that are too long for the model** (entry 13). It reads at most 512 tokens and does not see
+what comes after. Keyword search reads the whole passage.
+
+| Setting | Passages | Longer than 512 tokens | The longest, in tokens |
+|---|---|---|---|
+| `passages_150` | 1715 | 0 | 376 |
+| `passages_150_title` | 1715 | 0 | 379 |
+| `passages_300` | 894 | 8 | 730 |
+| `passages_300_title` | 894 | 10 | 733 |
+
+So with 300 words the meaning search misses the end of about 1 passage in 100. Nothing is changed
+because of this. Dev chooses between the settings, as entry (11) says.

@@ -21,6 +21,7 @@ what a search finds writes other questions.
 | Ask as a person who does not know the scheme. No name, no short form. | With the name, keyword search is too easy. |
 | Use your own words. Never 4 words in a row from the text. | Copied words help keyword search. |
 | An ordinary word may stay, also if it is in the title: "pension", "farmer", "loan". | People use these words. Without them, meaning search would get an advantage. |
+| The name of a state or a place may stay too, also if it is in the title. | People say where they live. It also sets two similar schemes apart. |
 | Add one detail: who, how much, or for what. | Two schemes must not fit one question. |
 | Every third question is in Hinglish, with Latin letters. | We want to see which method copes with it. |
 
@@ -33,8 +34,8 @@ Take about 2 minutes for each question.
 3. `?` shows the scheme again. When you go back to writing, it is hidden again.
 4. The tool checks your words:
    - **Copied from the document:** 4 words in a row. Say it in your own words. This cannot be kept.
-   - **In the title:** decide yourself. A name or a short form must go. An ordinary word may stay:
-     press `k`. The word is written into the column `note`.
+   - **In the title:** decide yourself. The scheme's name or short form must go. An ordinary word or a
+     place may stay: press `k`. The word is written into the column `note`.
 5. Return saves. Each question is on the disk before the next one comes. `q` stops at any time.
 
 **To write a question again** before the freeze: open `dev.tsv` or `test.tsv`, delete its line, and

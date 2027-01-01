@@ -89,6 +89,7 @@ need the model.
 ```
 .venv/bin/python -m schemesearch.parse_official          # check the saved pages, no network
 .venv/bin/python -m schemesearch.official                # official_raw/ -> data/, after corpus
+.venv/bin/python -m schemesearch.schemes                 # the pairs and the shuffled order
 ```
 
 ## Where things are
@@ -113,12 +114,14 @@ need the model.
 - Stage 0 (setup): done on 1 January 2027, the first push was green.
 - Stage 1 (the Wikipedia articles, the pilot pages): done on 1 January 2027. The counts are in
   `data/manifest.json`. All three pilot pages can be read.
-- Stage 1b (the official pages, the pairs, the passages, the freeze): waits for the saved pages.
+- Stage 1b (the official pages, the pairs, the passages, the freeze): done on 1 January 2027, log
+  entries (22) to (28). 282 documents, 281 schemes. **They are frozen: nothing in `data/` and no line of
+  `questions/order.md` changes any more.** A test compares them with entry (28).
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
   code is done on 1 January 2027. The 30 dev questions are still to be written. The choices are in the
   log entries (11) and (12).
 - Stage 3 (meaning search): prepared on 1 January 2027, log entry (13). The model is on the Mac. The
-  vectors wait for the freeze of stage 1b.
+  documents are frozen, so the vectors of the passages can be made.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
