@@ -230,6 +230,17 @@ def write(documents, manifest, folder=DATA):
     (folder / "manifest.json").write_text(text, encoding="utf-8")
 
 
+def load(folder=DATA):
+    """Both sources as one collection: Wikipedia, and the official pages once they are there."""
+    documents = []
+    for name in ("wiki.jsonl", "official.jsonl"):
+        path = Path(folder) / name
+        if path.exists():
+            with path.open(encoding="utf-8") as file:
+                documents += [json.loads(line) for line in file]
+    return documents
+
+
 def main():
     try:
         documents, manifest = build()
