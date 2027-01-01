@@ -23,9 +23,11 @@ cache/
 # macOS
 .DS_Store
 
-# The web page (stage 7)
+# The web page. The index and the files of its check are made new by web_index.py (log entry 19).
 node_modules/
 web/dist/
+web/public/index.json
+web/check/
 
 # Editors and local settings
 .idea/

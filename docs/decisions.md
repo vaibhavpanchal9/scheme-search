@@ -432,3 +432,47 @@ rankings, the top 10 of hybrid search was another one in 1 case.
   order.
 
 It was found by computing the scoring a second time with a separate program, on random made-up data.
+
+## 2027-01-01 (19): the keyword search in the browser, and its check against Python
+
+Written before its code. This is the first part of the page (SPEC.md, stage 4). It has no design, no
+text and no deploy yet.
+
+**The tools** are those of an earlier project of Vaibhav, `pune-aqi`, with the same versions: React,
+Vite, Vitest, TypeScript, Biome. Its lock file is taken over, so also the packages behind them are the
+same. No package may run a script while it is installed.
+
+**The index file** is written by Python (`schemesearch/web_index.py`) with the same BM25 class that
+the scoring uses. The browser only reads it.
+
+- It holds k1, b, the average length, the documents (doc_id, title, link, source), the passages with
+  their lengths, and for each word the passages that have it and how often.
+- It holds the idf values, so the browser computes no logarithm. Two computers can differ in the last
+  digit of a logarithm. An idf depends only on the number of passages that have the word. So the file
+  has one value for each such number, and not one for each word. This makes it smaller.
+- The setting, such as `passages_150`, must be named. There is no default, because dev chooses it.
+- The file is not in git. It is made new from `data/` each time, so it cannot be out of date.
+
+**The search in TypeScript** (`web/src/search/`) takes the same steps as Python, in the same order:
+the words of entries (11) and (12), BM25, the best passage of each document, ties by doc_id.
+
+- Each score is rounded with `Number(score.toFixed(6))`, as Vaibhav decided. Like Python's `round`, it
+  looks at the exact value of the number. `Math.round(score * 1e6) / 1e6` multiplies first, and that
+  product has an error of its own. One difference stays: if a score lies exactly in the middle between
+  two values, Python takes the even one and JavaScript the larger one. The check below would show it.
+- doc_ids are compared as text. They may hold ASCII characters only, and the script that writes the
+  index refuses others. Python and JavaScript order all other characters in different ways.
+
+**The check** runs in CI, and whenever it is asked for:
+
+- Python draws 300 lists of 1 to 12 random words from the documents, with the fixed seed 20270101. The
+  words are taken as they stand in the text, such as "Rs.6,000," or "farmer's". So the word rule is
+  checked too. Half of the lists come from the running text, where common words are frequent. The
+  other half come from the list of different words, where most are rare.
+- For each list the top 10 must be the same: the same documents in the same order, the same scores to
+  the last digit, and the same best passage.
+- All four settings are checked with the same 300 lists. So it does not matter which one dev chooses.
+- It prints only how many lists are the same. What was found stays in a file that git ignores. Nobody
+  reads it, because no search result may be seen before the questions are frozen.
+
+The check of SPEC.md section 8 with the real questions comes later, when they are frozen.
