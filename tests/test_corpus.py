@@ -28,6 +28,13 @@ def test_a_heading_without_text_goes_but_one_with_a_filled_sub_heading_stays():
     assert corpus.clean(raw) == "Text.\n\nBenefits\n\nMoney\n6,000 a year."
 
 
+def test_footnote_marks_go_but_other_words_in_brackets_stay():
+    raw = "It paid 82.8 million.[1][23] An NSC [National Saving Certificate] is given.[4]"
+    assert corpus.clean(raw) == (
+        "It paid 82.8 million. An NSC [National Saving Certificate] is given."
+    )
+
+
 def test_odd_spaces_become_normal_and_invisible_characters_go():
     assert corpus.clean("Rs.\u00a06,000\u2009 a\u200b year\u00ad \t.") == "Rs. 6,000 a year ."
 

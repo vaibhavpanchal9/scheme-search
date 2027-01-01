@@ -157,3 +157,13 @@ it counts once, by its address.
 **The file name** is `category_position_short-name.mhtml`. Category and position must be there. The
 short name is for the eye, so capitals and brackets in it are fine. The guide for saving is
 `docs/saving_official_pages.md`.
+
+## 2027-01-01 (9): one addition to the cleaning
+
+Entry (7) said that a change to the cleaning is a new entry. This is the one change.
+
+Footnote marks such as `[1]` are removed. Wikipedia's plain text should not have them, but a few
+texts do. Other words in square brackets stay, because they belong to the sentence.
+
+This was seen in the raw answers in the cache, before the documents were frozen and before any
+question was written. No second fetch was needed.

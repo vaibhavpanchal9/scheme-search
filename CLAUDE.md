@@ -49,6 +49,10 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 
 Only `fetch_wikipedia.py` may use the network. A test holds that.
 
+```
+.venv/bin/python -m schemesearch.parse_official          # check the saved pages, no network
+```
+
 ## Where things are
 
 - `schemesearch/`: the code.
@@ -63,5 +67,7 @@ Only `fetch_wikipedia.py` may use the network. A test holds that.
 ## What is done, and what waits
 
 - Stage 0 (setup): done on 1 January 2027, the first push was green.
-- Stage 1 (the Wikipedia articles, the pilot pages): in work.
+- Stage 1 (the Wikipedia articles, the pilot pages): done on 1 January 2027. The counts are in
+  `data/manifest.json`. All three pilot pages can be read.
+- Stage 1b (the official pages, the pairs, the passages, the freeze): waits for the saved pages.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

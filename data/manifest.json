@@ -1,0 +1,2973 @@
+{
+ "wikipedia": {
+  "file": {
+   "path": "data/wiki.jsonl",
+   "bytes": 1081252,
+   "sha256": "b51d3c18057f64e703bac73c71f50835baeaabef4a7b6457a5ef909975d7fcda"
+  },
+  "category": "Category:Government schemes in India",
+  "categories": [
+   {
+    "title": "Category:Government schemes in India",
+    "pages": 127
+   },
+   {
+    "title": "Category:Health programmes in India",
+    "pages": 26
+   },
+   {
+    "title": "Category:Indian missions",
+    "pages": 21
+   },
+   {
+    "title": "Category:Government welfare schemes in Andhra Pradesh",
+    "pages": 10
+   },
+   {
+    "title": "Category:Government welfare schemes in Kerala",
+    "pages": 3
+   },
+   {
+    "title": "Category:Government welfare schemes in Tamil Nadu",
+    "pages": 4
+   },
+   {
+    "title": "Category:Government schemes in Madhya Pradesh",
+    "pages": 7
+   },
+   {
+    "title": "Category:Government schemes in Rajasthan",
+    "pages": 3
+   },
+   {
+    "title": "Category:Social security in India",
+    "pages": 16
+   },
+   {
+    "title": "Category:Government schemes in Telangana",
+    "pages": 9
+   },
+   {
+    "title": "Category:Government schemes in Karnataka",
+    "pages": 3
+   },
+   {
+    "title": "Category:Government schemes in Odisha",
+    "pages": 14
+   },
+   {
+    "title": "Category:Government schemes in West Bengal",
+    "pages": 4
+   },
+   {
+    "title": "Category:Government schemes in Uttar Pradesh",
+    "pages": 6
+   },
+   {
+    "title": "Category:Government schemes in Maharashtra",
+    "pages": 4
+   },
+   {
+    "title": "Category:Government schemes in Chhattisgarh",
+    "pages": 3
+   }
+  ],
+  "fetched_from": "2027-01-01T09:55:02+00:00",
+  "fetched_to": "2027-01-01T10:03:09+00:00",
+  "licence": "CC BY-SA 4.0",
+  "minimum_characters": 500,
+  "pages_found": 227,
+  "pages_left_out": {
+   "redirect": {
+    "count": 1,
+    "pages": [
+     {
+      "title": "Annadatha Sukhibhava"
+     }
+    ]
+   },
+   "list_of": {
+    "count": 2,
+    "pages": [
+     {
+      "title": "List of schemes of the government of India"
+     },
+     {
+      "title": "List of schemes of the government of Odisha"
+     }
+    ]
+   },
+   "short": {
+    "count": 9,
+    "pages": [
+     {
+      "title": "Akankshya Yojana",
+      "characters": 384
+     },
+     {
+      "title": "Amma Hastham",
+      "characters": 412
+     },
+     {
+      "title": "CM Kishan Yojana",
+      "characters": 411
+     },
+     {
+      "title": "Deen Dayal Antyoday Upchar Yojna",
+      "characters": 269
+     },
+     {
+      "title": "Eklavya Model Residential School",
+      "characters": 154
+     },
+     {
+      "title": "Farmer Income Protection Scheme (PM AASHA)",
+      "characters": 491
+     },
+     {
+      "title": "Mukhya Mantri Yuva Swarozgar Yojana",
+      "characters": 244
+     },
+     {
+      "title": "Pradhan Mantri Digital Health Mission",
+      "characters": 386
+     },
+     {
+      "title": "Unnat Jyoti by Affordable LEDs for All",
+      "characters": 455
+     }
+    ]
+   }
+  },
+  "pages_kept": 215,
+  "documents": [
+   {
+    "doc_id": "wiki-50969103",
+    "title": "102 (ambulance service)",
+    "url": "https://en.wikipedia.org/wiki/102_(ambulance_service)",
+    "revision_id": 1379306425,
+    "revision_date": "2026-10-09T03:41:28Z",
+    "fetched_at": "2027-01-01T09:59:53+00:00",
+    "characters": 3654,
+    "sha256": "9ba51a0d62040f7adade643d849d85f7221198882bd4dd4bcf7735251bbe5fd8",
+    "categories": [
+     "Category:Government schemes in Odisha",
+     "Category:Government schemes in Uttar Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-14890682",
+    "title": "15 point Programme for minorities",
+    "url": "https://en.wikipedia.org/wiki/15_point_Programme_for_minorities",
+    "revision_id": 1383765558,
+    "revision_date": "2026-11-04T18:56:32Z",
+    "fetched_at": "2027-01-01T09:56:35+00:00",
+    "characters": 3919,
+    "sha256": "143c7a86b335dfa331d11f8097107d9b6acb6459c480ebcf295bc3762e1a8640",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-56883659",
+    "title": "Aarogya Lakshmi scheme",
+    "url": "https://en.wikipedia.org/wiki/Aarogya_Lakshmi_scheme",
+    "revision_id": 1376666466,
+    "revision_date": "2026-09-25T15:13:19Z",
+    "fetched_at": "2027-01-01T10:00:35+00:00",
+    "characters": 1038,
+    "sha256": "e2fdb9f39714b679234d77abe74967ae3b20c06f74ec511c1867641bc1e425f7",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-56713416",
+    "title": "Aasara pension",
+    "url": "https://en.wikipedia.org/wiki/Aasara_pension",
+    "revision_id": 1394167549,
+    "revision_date": "2026-12-31T03:43:32Z",
+    "fetched_at": "2027-01-01T10:00:25+00:00",
+    "characters": 543,
+    "sha256": "5809d09a6bd407b41d60a3f484da369690c2300fc68bb808102c9179182d383c",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-82514170",
+    "title": "Academic Bank of Credits (India)",
+    "url": "https://en.wikipedia.org/wiki/Academic_Bank_of_Credits_(India)",
+    "revision_id": 1364040728,
+    "revision_date": "2026-07-14T03:33:32Z",
+    "fetched_at": "2027-01-01T10:02:54+00:00",
+    "characters": 1739,
+    "sha256": "fc496c8e94003acc49cf64ffb3118b4ead3499e57f3737e918eeb867a97b05b7",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-45245961",
+    "title": "Accessible India Campaign",
+    "url": "https://en.wikipedia.org/wiki/Accessible_India_Campaign",
+    "revision_id": 1387970631,
+    "revision_date": "2026-11-26T05:34:16Z",
+    "fetched_at": "2027-01-01T09:59:03+00:00",
+    "characters": 4844,
+    "sha256": "649b19904ac26e63d0f76e5ee46b393e70c559975c35685289977a0a7636b30e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-22899601",
+    "title": "Accredited Social Health Activist",
+    "url": "https://en.wikipedia.org/wiki/Accredited_Social_Health_Activist",
+    "revision_id": 1383027673,
+    "revision_date": "2026-10-31T16:18:13Z",
+    "fetched_at": "2027-01-01T09:56:42+00:00",
+    "characters": 3996,
+    "sha256": "a44c07775a7d035b112e833f51775e6f8d0ad7dd9cda341aa69fdfcf376937ae",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-47343813",
+    "title": "Ahar Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ahar_Yojana",
+    "revision_id": 1390935474,
+    "revision_date": "2026-12-11T14:54:39Z",
+    "fetched_at": "2027-01-01T09:59:21+00:00",
+    "characters": 2082,
+    "sha256": "392099ab159a6b6f14d56972cc1555accea2b2a95596bf48e5b6417fa1610bc4",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-40549135",
+    "title": "Amma Kudineer",
+    "url": "https://en.wikipedia.org/wiki/Amma_Kudineer",
+    "revision_id": 1387772868,
+    "revision_date": "2026-11-25T10:45:56Z",
+    "fetched_at": "2027-01-01T09:58:10+00:00",
+    "characters": 1160,
+    "sha256": "023790934b7678281c030b64ebc86e51f560c846f142bd3dfc8c95eafc7e2555",
+    "categories": [
+     "Category:Government welfare schemes in Tamil Nadu"
+    ]
+   },
+   {
+    "doc_id": "wiki-56282264",
+    "title": "Amma Odi & KCR Kit",
+    "url": "https://en.wikipedia.org/wiki/Amma_Odi_%26_KCR_Kit",
+    "revision_id": 1387660299,
+    "revision_date": "2026-11-25T00:54:21Z",
+    "fetched_at": "2027-01-01T10:00:22+00:00",
+    "characters": 2959,
+    "sha256": "07736cd40a2fcf1d3de9400d9d3fc32cf296d44b6a69a18fb5308e88f25f85c7",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-39572685",
+    "title": "Amma Unavagam",
+    "url": "https://en.wikipedia.org/wiki/Amma_Unavagam",
+    "revision_id": 1390913731,
+    "revision_date": "2026-12-11T12:12:41Z",
+    "fetched_at": "2027-01-01T09:57:50+00:00",
+    "characters": 2245,
+    "sha256": "a3fa926e3b4a96aa1ab67dfb61b4890c0dd0b62916085a6e04d95752d6703b02",
+    "categories": [
+     "Category:Government welfare schemes in Tamil Nadu"
+    ]
+   },
+   {
+    "doc_id": "wiki-74588587",
+    "title": "Amrit Bharat Station Scheme",
+    "url": "https://en.wikipedia.org/wiki/Amrit_Bharat_Station_Scheme",
+    "revision_id": 1393690966,
+    "revision_date": "2026-12-28T14:07:39Z",
+    "fetched_at": "2027-01-01T10:02:16+00:00",
+    "characters": 4498,
+    "sha256": "46a71528daf5cc52320d5b99ee32531477d83138f85112a73b3e23d1dd9005a5",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-16387185",
+    "title": "Anganwadi",
+    "url": "https://en.wikipedia.org/wiki/Anganwadi",
+    "revision_id": 1387975571,
+    "revision_date": "2026-11-26T05:58:27Z",
+    "fetched_at": "2027-01-01T09:56:38+00:00",
+    "characters": 6008,
+    "sha256": "ed7f75a8084e8a94ab325576bc35ae4549635254cf4274bfd10dcea055f13f8e",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-77623326",
+    "title": "Anna Canteen",
+    "url": "https://en.wikipedia.org/wiki/Anna_Canteen",
+    "revision_id": 1393232472,
+    "revision_date": "2026-12-25T05:14:15Z",
+    "fetched_at": "2027-01-01T10:02:34+00:00",
+    "characters": 1169,
+    "sha256": "2609af855885c3fa0e37f8ad6210c3e6fc69352a29f5896d86dd410d34b72425",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-37494037",
+    "title": "Antyodaya Anna Yojana",
+    "url": "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+    "revision_id": 1383352504,
+    "revision_date": "2026-11-02T07:02:44Z",
+    "fetched_at": "2027-01-01T09:57:39+00:00",
+    "characters": 2896,
+    "sha256": "6b3e397df47fc4df6617163ed57a9aed968437fdbd590d99f647c9972d063ae7",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-74390725",
+    "title": "Atal Beemit Vyakti Kalyan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Atal_Beemit_Vyakti_Kalyan_Yojana",
+    "revision_id": 1360716990,
+    "revision_date": "2026-06-23T04:16:56Z",
+    "fetched_at": "2027-01-01T10:02:15+00:00",
+    "characters": 2211,
+    "sha256": "bd843dc5b95a2321d7160043b4cc36cf42859d2d14fd840517b4dfe85269bd1e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-62675596",
+    "title": "Atal Bhujal Yojana",
+    "url": "https://en.wikipedia.org/wiki/Atal_Bhujal_Yojana",
+    "revision_id": 1365913863,
+    "revision_date": "2026-07-25T04:23:29Z",
+    "fetched_at": "2027-01-01T10:01:10+00:00",
+    "characters": 811,
+    "sha256": "4e87eeeff2083d788981e832ae7ce7a2810c1dd4eadb01888c734d5f86d9d6e7",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-82950142",
+    "title": "Atal Canteen scheme",
+    "url": "https://en.wikipedia.org/wiki/Atal_Canteen_scheme",
+    "revision_id": 1390585001,
+    "revision_date": "2026-12-10T02:45:37Z",
+    "fetched_at": "2027-01-01T10:02:57+00:00",
+    "characters": 2323,
+    "sha256": "8071f6d8d655aa6e3d081cf91e801c10a286c1ea2a782563d9a78732bffdeb7d",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56893650",
+    "title": "Atal Innovation Mission",
+    "url": "https://en.wikipedia.org/wiki/Atal_Innovation_Mission",
+    "revision_id": 1369002567,
+    "revision_date": "2026-08-12T08:18:30Z",
+    "fetched_at": "2027-01-01T10:00:37+00:00",
+    "characters": 2186,
+    "sha256": "ee7fdb98d9ba36723ab55196f137ec69b85a5bfde9501dee6fd03683478d0099",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-48392643",
+    "title": "Atal Mission for Rejuvenation and Urban Transformation",
+    "url": "https://en.wikipedia.org/wiki/Atal_Mission_for_Rejuvenation_and_Urban_Transformation",
+    "revision_id": 1387438754,
+    "revision_date": "2026-11-23T23:19:51Z",
+    "fetched_at": "2027-01-01T09:59:28+00:00",
+    "characters": 5190,
+    "sha256": "b476d4583da5efcb455c24b2c21e8f93160b84d0c8aaf5396dc087f1fa3856bb",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-46661619",
+    "title": "Atal Pension Yojana",
+    "url": "https://en.wikipedia.org/wiki/Atal_Pension_Yojana",
+    "revision_id": 1392369935,
+    "revision_date": "2026-12-19T10:22:44Z",
+    "fetched_at": "2027-01-01T09:59:14+00:00",
+    "characters": 3885,
+    "sha256": "1c3fdd78ec6d9ae401faa1aeb88d79a4432925004e32489579ecc63d92b58c6b",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-48916986",
+    "title": "Auxiliary nurse midwife",
+    "url": "https://en.wikipedia.org/wiki/Auxiliary_nurse_midwife",
+    "revision_id": 1296389328,
+    "revision_date": "2025-06-19T18:29:28Z",
+    "fetched_at": "2027-01-01T09:59:37+00:00",
+    "characters": 3733,
+    "sha256": "bf3657e35bbb014823e4f955c6cf0d530c7e6f8ef04f924275517c444bd9568d",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-57150286",
+    "title": "Ayushman Bharat Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ayushman_Bharat_Yojana",
+    "revision_id": 1393570690,
+    "revision_date": "2026-12-27T18:55:41Z",
+    "fetched_at": "2027-01-01T10:00:39+00:00",
+    "characters": 9704,
+    "sha256": "ad940cf3580a3326c48528e47de3f08ad1eb61de5bbb96cb37e7443f2ed0a80f",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-37695357",
+    "title": "Balwadi Nutrition Programme",
+    "url": "https://en.wikipedia.org/wiki/Balwadi_Nutrition_Programme",
+    "revision_id": 1364085945,
+    "revision_date": "2026-07-14T11:37:20Z",
+    "fetched_at": "2027-01-01T09:57:41+00:00",
+    "characters": 634,
+    "sha256": "4d04c20598d40bbd706b13870d24e74003d34c85b3b752a392dbeff572f07a8a",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-39721876",
+    "title": "Bangaru Thalli (scheme)",
+    "url": "https://en.wikipedia.org/wiki/Bangaru_Thalli_(scheme)",
+    "revision_id": 1387981498,
+    "revision_date": "2026-11-26T06:29:39Z",
+    "fetched_at": "2027-01-01T09:57:54+00:00",
+    "characters": 5877,
+    "sha256": "7752451bb2cd2af6dac8074eb537d41aed43616fc59a39b0700335658e8694b4",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-83416103",
+    "title": "Banishree scholarship",
+    "url": "https://en.wikipedia.org/wiki/Banishree_scholarship",
+    "revision_id": 1386433457,
+    "revision_date": "2026-11-18T14:28:42Z",
+    "fetched_at": "2027-01-01T10:03:04+00:00",
+    "characters": 2028,
+    "sha256": "60a8af2aacc70e3dea0d2cfeefa0c89571a6c3ef14c8b3c1534584d3ae4379dc",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-44310194",
+    "title": "Beti Bachao Beti Padhao",
+    "url": "https://en.wikipedia.org/wiki/Beti_Bachao_Beti_Padhao",
+    "revision_id": 1386390939,
+    "revision_date": "2026-11-18T07:04:20Z",
+    "fetched_at": "2027-01-01T09:58:42+00:00",
+    "characters": 7285,
+    "sha256": "31e66a15ad80121d4f0b0c2289ae15c3b6fdace53bf72925e3c2c52193ef85f6",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44922491",
+    "title": "Bhamashah Yojana",
+    "url": "https://en.wikipedia.org/wiki/Bhamashah_Yojana",
+    "revision_id": 1388117619,
+    "revision_date": "2026-11-26T17:55:07Z",
+    "fetched_at": "2027-01-01T09:58:59+00:00",
+    "characters": 635,
+    "sha256": "9d8d93ef2c46c498e7207b4555e46e78f64766909fe24b778a7afee2fae4183c",
+    "categories": [
+     "Category:Government schemes in Rajasthan",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-27700717",
+    "title": "Bharat Nirman",
+    "url": "https://en.wikipedia.org/wiki/Bharat_Nirman",
+    "revision_id": 1290424470,
+    "revision_date": "2025-05-14T18:43:45Z",
+    "fetched_at": "2027-01-01T09:56:54+00:00",
+    "characters": 1601,
+    "sha256": "49cc829805ae63f03d7cc52f2c17f3edec043ab072b5b52f1e46a86dfd362b43",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-49310891",
+    "title": "Bharatmala",
+    "url": "https://en.wikipedia.org/wiki/Bharatmala",
+    "revision_id": 1367230925,
+    "revision_date": "2026-08-01T21:19:43Z",
+    "fetched_at": "2027-01-01T09:59:42+00:00",
+    "characters": 9519,
+    "sha256": "dd89c5d74e82635ff206b9410de45ed2c8b76d006c3682c0687cd7380d25f1aa",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-58118016",
+    "title": "Bhavantar Bhugtan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Bhavantar_Bhugtan_Yojana",
+    "revision_id": 1241017011,
+    "revision_date": "2024-08-18T20:59:02Z",
+    "fetched_at": "2027-01-01T10:00:47+00:00",
+    "characters": 815,
+    "sha256": "07d2796f288992dc9b881d77d5fe74da9cb211e38b75f3568f62680ac937b5d7",
+    "categories": [
+     "Category:Government schemes in Madhya Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-5796304",
+    "title": "Bhore Committee",
+    "url": "https://en.wikipedia.org/wiki/Bhore_Committee",
+    "revision_id": 1334219473,
+    "revision_date": "2026-01-22T06:40:35Z",
+    "fetched_at": "2027-01-01T09:56:12+00:00",
+    "characters": 3354,
+    "sha256": "6fa9148081722a4fa00ad45c2b199f993d42565e29015bb9f11a6ef11247184f",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-43579033",
+    "title": "Biju Krushak Kalyan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Biju_Krushak_Kalyan_Yojana",
+    "revision_id": 1390925549,
+    "revision_date": "2026-12-11T13:44:11Z",
+    "fetched_at": "2027-01-01T09:58:29+00:00",
+    "characters": 615,
+    "sha256": "f45508ca1f5ef11628dc9750689debacd70b218969300d2a3f209d84d6b81f66",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-41374154",
+    "title": "Centrally Sponsored Scheme",
+    "url": "https://en.wikipedia.org/wiki/Centrally_Sponsored_Scheme",
+    "revision_id": 1389827531,
+    "revision_date": "2026-12-05T23:10:49Z",
+    "fetched_at": "2027-01-01T09:58:15+00:00",
+    "characters": 11084,
+    "sha256": "e4e3083ff8db5329f270d74043a5ba6d181590e9da27aeb7484f819dc95d8a37",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-51292651",
+    "title": "Clean UP, Green UP",
+    "url": "https://en.wikipedia.org/wiki/Clean_UP,_Green_UP",
+    "revision_id": 1324039492,
+    "revision_date": "2025-11-25T05:45:56Z",
+    "fetched_at": "2027-01-01T10:00:02+00:00",
+    "characters": 536,
+    "sha256": "fb1a1e9bb40b7d3ea141140b017c63e715877cbd4081a7f77e303f3e750ae3da",
+    "categories": [
+     "Category:Government schemes in Uttar Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-65396642",
+    "title": "Code on Social Security, 2020",
+    "url": "https://en.wikipedia.org/wiki/Code_on_Social_Security,_2020",
+    "revision_id": 1387440204,
+    "revision_date": "2026-11-23T23:28:55Z",
+    "fetched_at": "2027-01-01T10:01:37+00:00",
+    "characters": 1699,
+    "sha256": "34527c978c4253982a3ad2b46db1ae874cf87a36238e79e4bdd415e7d1da064d",
+    "categories": [
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44331028",
+    "title": "Deen Dayal Mobile Health Clinic",
+    "url": "https://en.wikipedia.org/wiki/Deen_Dayal_Mobile_Health_Clinic",
+    "revision_id": 1275893913,
+    "revision_date": "2025-02-15T18:28:05Z",
+    "fetched_at": "2027-01-01T09:58:50+00:00",
+    "characters": 538,
+    "sha256": "7ee7fa99a566e8dab87e028283b8d34671f4ae19aefb424b49ef70d85734ca3c",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Government schemes in Madhya Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-44330312",
+    "title": "Deen Dayal Upadhyaya Antyodaya Yojana",
+    "url": "https://en.wikipedia.org/wiki/Deen_Dayal_Upadhyaya_Antyodaya_Yojana",
+    "revision_id": 1353814121,
+    "revision_date": "2026-05-12T14:41:28Z",
+    "fetched_at": "2027-01-01T09:58:44+00:00",
+    "characters": 4866,
+    "sha256": "0dbf642edc916c46b8cb0eb5d3334beaee880bb191126ddcbd469111d664a5af",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44620322",
+    "title": "Deen Dayal Upadhyaya Gram Jyoti Yojana",
+    "url": "https://en.wikipedia.org/wiki/Deen_Dayal_Upadhyaya_Gram_Jyoti_Yojana",
+    "revision_id": 1386391260,
+    "revision_date": "2026-11-18T07:07:22Z",
+    "fetched_at": "2027-01-01T09:58:54+00:00",
+    "characters": 2098,
+    "sha256": "8bbbbfbbfb270eb0fb61b4945853a4e14f88a57c45ad152ceb1798fd2261c41f",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44330391",
+    "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+    "url": "https://en.wikipedia.org/wiki/Deen_Dayal_Upadhyaya_Grameen_Kaushalya_Yojana",
+    "revision_id": 1282097770,
+    "revision_date": "2025-03-24T08:58:31Z",
+    "fetched_at": "2027-01-01T09:58:45+00:00",
+    "characters": 908,
+    "sha256": "bbbafe446a83133632527b9e517a979ce88dd6c9d3321318277dbaab7dcaea58",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-66474549",
+    "title": "Deendayal Disabled Rehabilitation Scheme",
+    "url": "https://en.wikipedia.org/wiki/Deendayal_Disabled_Rehabilitation_Scheme",
+    "revision_id": 1248953637,
+    "revision_date": "2024-10-02T11:43:13Z",
+    "fetched_at": "2027-01-01T10:01:44+00:00",
+    "characters": 1308,
+    "sha256": "b51426b203d06e263a5098810477d580a41bf5961c58362445150f512c6ca740",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-61512537",
+    "title": "Didi Ke Bolo",
+    "url": "https://en.wikipedia.org/wiki/Didi_Ke_Bolo",
+    "revision_id": 1364083909,
+    "revision_date": "2026-07-14T11:16:21Z",
+    "fetched_at": "2027-01-01T10:01:05+00:00",
+    "characters": 1977,
+    "sha256": "fc566873a34315653d83c0fb1949744e54987bab90ca2dfc3765d1ea80e207e7",
+    "categories": [
+     "Category:Government schemes in West Bengal"
+    ]
+   },
+   {
+    "doc_id": "wiki-43921488",
+    "title": "Digital India",
+    "url": "https://en.wikipedia.org/wiki/Digital_India",
+    "revision_id": 1387681059,
+    "revision_date": "2026-11-25T02:38:16Z",
+    "fetched_at": "2027-01-01T09:58:37+00:00",
+    "characters": 6765,
+    "sha256": "5e0496f9996bd766a5f7240f05ec10d191a4e0bae21a56a189de75b4e3c0406b",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59641200",
+    "title": "Digital India Land Record Modernization Programme",
+    "url": "https://en.wikipedia.org/wiki/Digital_India_Land_Record_Modernization_Programme",
+    "revision_id": 1370356714,
+    "revision_date": "2026-08-20T17:31:28Z",
+    "fetched_at": "2027-01-01T10:00:56+00:00",
+    "characters": 930,
+    "sha256": "4dde95379a2d78b32355127e3d784ffea3135a912ccd9c8a396db1f3b06499a6",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-38169567",
+    "title": "Direct Benefit Transfer",
+    "url": "https://en.wikipedia.org/wiki/Direct_Benefit_Transfer",
+    "revision_id": 1390678662,
+    "revision_date": "2026-12-10T12:41:41Z",
+    "fetched_at": "2027-01-01T09:57:43+00:00",
+    "characters": 6423,
+    "sha256": "991a71cd5096aaed4293ba5fdc6fa61d5658ec0a20489f4bbb2f9cbecb40274e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-40759540",
+    "title": "District AIDS Prevention and Control Unit",
+    "url": "https://en.wikipedia.org/wiki/District_AIDS_Prevention_and_Control_Unit",
+    "revision_id": 1346660033,
+    "revision_date": "2026-04-02T03:03:14Z",
+    "fetched_at": "2027-01-01T09:58:12+00:00",
+    "characters": 610,
+    "sha256": "da214af535cb4bb1ba4b711415e190d19eb13b7a3040e8b754947a3e7e5d314e",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56851090",
+    "title": "Double Bedroom Housing scheme",
+    "url": "https://en.wikipedia.org/wiki/Double_Bedroom_Housing_scheme",
+    "revision_id": 1376912883,
+    "revision_date": "2026-09-26T23:32:35Z",
+    "fetched_at": "2027-01-01T10:00:32+00:00",
+    "characters": 2584,
+    "sha256": "89079000d358a05de4aff3d127556b049b1cd737f638117891d035eb7c8dd3b8",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-2865841",
+    "title": "Employees' Provident Fund Organisation",
+    "url": "https://en.wikipedia.org/wiki/Employees%27_Provident_Fund_Organisation",
+    "revision_id": 1387072672,
+    "revision_date": "2026-11-22T09:30:38Z",
+    "fetched_at": "2027-01-01T09:56:07+00:00",
+    "characters": 16065,
+    "sha256": "b434ddc7b4e99171f5078ee3f1376e67ee59b443082f413860c6fc912fcbabad",
+    "categories": [
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-30968552",
+    "title": "Employees' State Insurance Corporation",
+    "url": "https://en.wikipedia.org/wiki/Employees%27_State_Insurance_Corporation",
+    "revision_id": 1391999715,
+    "revision_date": "2026-12-17T05:04:14Z",
+    "fetched_at": "2027-01-01T09:56:58+00:00",
+    "characters": 9614,
+    "sha256": "9d456686bf2b0a89dd3d1160c5ef32fdeb92bee5ef36cb97d2e551ffde3d5706",
+    "categories": [
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-83760848",
+    "title": "Ex-servicemen Contributory Health Scheme",
+    "url": "https://en.wikipedia.org/wiki/Ex-servicemen_Contributory_Health_Scheme",
+    "revision_id": 1366802251,
+    "revision_date": "2026-07-30T09:22:25Z",
+    "fetched_at": "2027-01-01T10:03:05+00:00",
+    "characters": 4118,
+    "sha256": "6c301451259e42701b85f4b5088038bbfc07e65fe5ff2a49a109a0b8776e877e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-25163313",
+    "title": "Family planning in India",
+    "url": "https://en.wikipedia.org/wiki/Family_planning_in_India",
+    "revision_id": 1390515372,
+    "revision_date": "2026-12-09T18:38:12Z",
+    "fetched_at": "2027-01-01T09:56:47+00:00",
+    "characters": 15788,
+    "sha256": "51c4627cf484f5c98d95c59f4ea97503495c2b66fba458da217a8fcf746e7101",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-39803018",
+    "title": "Fee Reimbursement Scheme",
+    "url": "https://en.wikipedia.org/wiki/Fee_Reimbursement_Scheme",
+    "revision_id": 1376670762,
+    "revision_date": "2026-09-25T15:42:57Z",
+    "fetched_at": "2027-01-01T09:58:01+00:00",
+    "characters": 2931,
+    "sha256": "abbbf048ff3c7f78cf3c616d9972a7d432227517f557b53d545dec645599bdb8",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-40007229",
+    "title": "Free electricity to farmers (Andhra Pradesh)",
+    "url": "https://en.wikipedia.org/wiki/Free_electricity_to_farmers_(Andhra_Pradesh)",
+    "revision_id": 1376458962,
+    "revision_date": "2026-09-24T07:01:28Z",
+    "fetched_at": "2027-01-01T09:58:09+00:00",
+    "characters": 663,
+    "sha256": "a95a5e49f882de7e6e9eeb09d91feb7c3b5ba3b5425b5c996e7ba0b10eee7982",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-43063591",
+    "title": "Free laptop distribution scheme of the Uttar Pradesh government",
+    "url": "https://en.wikipedia.org/wiki/Free_laptop_distribution_scheme_of_the_Uttar_Pradesh_government",
+    "revision_id": 1325145244,
+    "revision_date": "2025-12-01T11:45:45Z",
+    "fetched_at": "2027-01-01T09:58:23+00:00",
+    "characters": 3157,
+    "sha256": "201d026545c9b89c758f250548f743dc85a913dd45d682e91b0e3f1c24f61595",
+    "categories": [
+     "Category:Government schemes in Uttar Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-50287691",
+    "title": "Give up LPG subsidy",
+    "url": "https://en.wikipedia.org/wiki/Give_up_LPG_subsidy",
+    "revision_id": 1381298361,
+    "revision_date": "2026-10-21T12:23:39Z",
+    "fetched_at": "2027-01-01T09:59:47+00:00",
+    "characters": 8001,
+    "sha256": "5056d3b1ffaf257667309dc7701c6018c1f8b911c03fc8e27ab40a86862f6dec",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59507194",
+    "title": "Gopabandhu Jan Arogya Yojana",
+    "url": "https://en.wikipedia.org/wiki/Gopabandhu_Jan_Arogya_Yojana",
+    "revision_id": 1388005546,
+    "revision_date": "2026-11-26T08:22:29Z",
+    "fetched_at": "2027-01-01T10:00:54+00:00",
+    "characters": 4464,
+    "sha256": "a3e3b7bad25c5383f50a5f15ab2191582f81436fc563c077e400ce0bfb6f1804",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-66473770",
+    "title": "Gramin Bhandaran Yojana",
+    "url": "https://en.wikipedia.org/wiki/Gramin_Bhandaran_Yojana",
+    "revision_id": 1341727712,
+    "revision_date": "2026-03-04T18:41:15Z",
+    "fetched_at": "2027-01-01T10:01:43+00:00",
+    "characters": 1736,
+    "sha256": "8650cc9e951bfc75d10896ccfb4786fe5be163e6d6532a6211fe31908dc90db7",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-32615958",
+    "title": "Green card scheme in Odisha",
+    "url": "https://en.wikipedia.org/wiki/Green_card_scheme_in_Odisha",
+    "revision_id": 1206631492,
+    "revision_date": "2024-02-12T18:04:32Z",
+    "fetched_at": "2027-01-01T09:57:07+00:00",
+    "characters": 1217,
+    "sha256": "ebbff8fd7623422cab6e15df818a0039bec1eb72fa6c762040858a69e9d7df77",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-85159983",
+    "title": "Haritha Karma Sena",
+    "url": "https://en.wikipedia.org/wiki/Haritha_Karma_Sena",
+    "revision_id": 1394066224,
+    "revision_date": "2026-12-30T13:49:22Z",
+    "fetched_at": "2027-01-01T10:03:09+00:00",
+    "characters": 4208,
+    "sha256": "d63199a73b88c961f84ca51fefe591e242d02f8da32514f7cdfe42725fe7c6d3",
+    "categories": [
+     "Category:Government welfare schemes in Kerala"
+    ]
+   },
+   {
+    "doc_id": "wiki-46547504",
+    "title": "Heritage City Development and Augmentation Yojana",
+    "url": "https://en.wikipedia.org/wiki/Heritage_City_Development_and_Augmentation_Yojana",
+    "revision_id": 1368085016,
+    "revision_date": "2026-08-06T23:18:50Z",
+    "fetched_at": "2027-01-01T09:59:09+00:00",
+    "characters": 2141,
+    "sha256": "933b62a8c75120f150f1bbf7a2d9da624589829a6a81c03c55ad5b2e68f17c9e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-51306596",
+    "title": "Income declaration scheme, 2016",
+    "url": "https://en.wikipedia.org/wiki/Income_declaration_scheme,_2016",
+    "revision_id": 1359195789,
+    "revision_date": "2026-06-13T19:20:10Z",
+    "fetched_at": "2027-01-01T10:00:04+00:00",
+    "characters": 1125,
+    "sha256": "f152d874c171d47c94e1bf858bdb55da578bbddc8bfb8149167334ddace797ef",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-35694307",
+    "title": "Indian missions",
+    "url": "https://en.wikipedia.org/wiki/Indian_missions",
+    "revision_id": 1359135753,
+    "revision_date": "2026-06-13T09:27:15Z",
+    "fetched_at": "2027-01-01T09:57:30+00:00",
+    "characters": 7345,
+    "sha256": "15300f45a329daf294aa88819cf78f8eef1372b2ebb8d79484af329074f2c0fb",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-54427509",
+    "title": "Indira Canteens",
+    "url": "https://en.wikipedia.org/wiki/Indira_Canteens",
+    "revision_id": 1390955274,
+    "revision_date": "2026-12-11T17:04:54Z",
+    "fetched_at": "2027-01-01T10:00:13+00:00",
+    "characters": 1637,
+    "sha256": "e875c1212a2d8db731d99762247450bbe75aa40eb9207cce3316ac53cfd2c4a9",
+    "categories": [
+     "Category:Government schemes in Karnataka"
+    ]
+   },
+   {
+    "doc_id": "wiki-75359017",
+    "title": "Indira Rasoi",
+    "url": "https://en.wikipedia.org/wiki/Indira_Rasoi",
+    "revision_id": 1390996773,
+    "revision_date": "2026-12-11T21:21:30Z",
+    "fetched_at": "2027-01-01T10:02:22+00:00",
+    "characters": 1548,
+    "sha256": "4d948f0a162646a81701e82781c12d8e897c0ed9ced7f11dfae0860513fce08a",
+    "categories": [
+     "Category:Government schemes in Rajasthan"
+    ]
+   },
+   {
+    "doc_id": "wiki-39787559",
+    "title": "Indiramma (housing scheme)",
+    "url": "https://en.wikipedia.org/wiki/Indiramma_(housing_scheme)",
+    "revision_id": 1390055729,
+    "revision_date": "2026-12-07T06:29:01Z",
+    "fetched_at": "2027-01-01T09:57:58+00:00",
+    "characters": 720,
+    "sha256": "334734b68ac63516afe7af725a552bf39dd273db122afa380844ce2234acabb7",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-31164570",
+    "title": "Integrated Child Development Services",
+    "url": "https://en.wikipedia.org/wiki/Integrated_Child_Development_Services",
+    "revision_id": 1387695850,
+    "revision_date": "2026-11-25T03:56:30Z",
+    "fetched_at": "2027-01-01T09:57:03+00:00",
+    "characters": 4863,
+    "sha256": "b22bf54979a36c803ac2e900f72290e2edaf314a40546f1d0757f74a7225c449",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-43105375",
+    "title": "Integrated Child Protection Scheme",
+    "url": "https://en.wikipedia.org/wiki/Integrated_Child_Protection_Scheme",
+    "revision_id": 1376817394,
+    "revision_date": "2026-09-26T11:24:35Z",
+    "fetched_at": "2027-01-01T09:58:25+00:00",
+    "characters": 1368,
+    "sha256": "c3aae10ed29df8b30757c7a94445a39a72bfc51d794153de669c3ea3d5b30b4c",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44414115",
+    "title": "Jago Grahak Jago",
+    "url": "https://en.wikipedia.org/wiki/Jago_Grahak_Jago",
+    "revision_id": 1325166194,
+    "revision_date": "2025-12-01T14:49:59Z",
+    "fetched_at": "2027-01-01T09:58:53+00:00",
+    "characters": 1669,
+    "sha256": "c0b29f9b27646fe9d762b926aafad78ad184faf0044c952247e2d4d94555209e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-61351660",
+    "title": "Jal Jeevan Mission",
+    "url": "https://en.wikipedia.org/wiki/Jal_Jeevan_Mission",
+    "revision_id": 1393098792,
+    "revision_date": "2026-12-24T06:31:27Z",
+    "fetched_at": "2027-01-01T10:01:04+00:00",
+    "characters": 4064,
+    "sha256": "36fb739ca7574e14908bda9b178b67372d132a824b2c897c130648650355d2a8",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-82432574",
+    "title": "Jal Shakti Abhiyan",
+    "url": "https://en.wikipedia.org/wiki/Jal_Shakti_Abhiyan",
+    "revision_id": 1368395827,
+    "revision_date": "2026-08-08T20:41:19Z",
+    "fetched_at": "2027-01-01T10:02:53+00:00",
+    "characters": 5207,
+    "sha256": "22a15bb357152bf7c0a6412ecb3e4467e583d44612143a9a6e099001c1f48949",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-50342807",
+    "title": "Jalyukt Shivar Abhiyan",
+    "url": "https://en.wikipedia.org/wiki/Jalyukt_Shivar_Abhiyan",
+    "revision_id": 1229731968,
+    "revision_date": "2024-06-18T12:40:38Z",
+    "fetched_at": "2027-01-01T09:59:49+00:00",
+    "characters": 1189,
+    "sha256": "442d2f088d47073ef7b72fb576d5b36bba9c8ad088579709fd0c26581bfa2af8",
+    "categories": [
+     "Category:Government schemes in Maharashtra"
+    ]
+   },
+   {
+    "doc_id": "wiki-62269117",
+    "title": "Jammu Suraksha Yojana",
+    "url": "https://en.wikipedia.org/wiki/Jammu_Suraksha_Yojana",
+    "revision_id": 1369392838,
+    "revision_date": "2026-08-14T18:15:59Z",
+    "fetched_at": "2027-01-01T10:01:09+00:00",
+    "characters": 3103,
+    "sha256": "7aa56d9e9f6ddb8b4ba0aeafd573d034e05073ee55e30f6eff306edbfe5995db",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-8031984",
+    "title": "Jawaharlal Nehru National Urban Renewal Mission",
+    "url": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_National_Urban_Renewal_Mission",
+    "revision_id": 1387698436,
+    "revision_date": "2026-11-25T04:08:39Z",
+    "fetched_at": "2027-01-01T09:56:18+00:00",
+    "characters": 10463,
+    "sha256": "1225f32a7718c2f53f7a374c00bab11e359326537335f3b0929ea15d3860264c",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-39220990",
+    "title": "Jyotigram Yojana",
+    "url": "https://en.wikipedia.org/wiki/Jyotigram_Yojana",
+    "revision_id": 1255590698,
+    "revision_date": "2024-11-05T18:42:30Z",
+    "fetched_at": "2027-01-01T09:57:48+00:00",
+    "characters": 4701,
+    "sha256": "dcf6a0efc63a443e73e35f3f36a0da3e83a50c71bd6d94957754848757692c7d",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-83412446",
+    "title": "KALIA Yojana",
+    "url": "https://en.wikipedia.org/wiki/KALIA_Yojana",
+    "revision_id": 1392419280,
+    "revision_date": "2026-12-19T19:34:31Z",
+    "fetched_at": "2027-01-01T10:02:58+00:00",
+    "characters": 1180,
+    "sha256": "ce394917923038535a50244bd568d1f86f712ead1a2e37504298f2d890625133",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-47694161",
+    "title": "Kalyana Lakshmi - Shaadi Mubarak",
+    "url": "https://en.wikipedia.org/wiki/Kalyana_Lakshmi_-_Shaadi_Mubarak",
+    "revision_id": 1388173329,
+    "revision_date": "2026-11-26T22:21:34Z",
+    "fetched_at": "2027-01-01T09:59:25+00:00",
+    "characters": 1314,
+    "sha256": "921bd29424977480637f5da5578ae1a996cca631e3fcd114014cdbd83618e704",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-51236213",
+    "title": "Kamdhenu Yojna",
+    "url": "https://en.wikipedia.org/wiki/Kamdhenu_Yojna",
+    "revision_id": 1303817331,
+    "revision_date": "2025-08-02T06:32:35Z",
+    "fetched_at": "2027-01-01T10:00:00+00:00",
+    "characters": 1625,
+    "sha256": "42d56be2d003f61d0b553ec56cfa3c163459816eedba7689141ab691ab57177c",
+    "categories": [
+     "Category:Government schemes in Uttar Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-48494550",
+    "title": "Kanyashree Prakalpa",
+    "url": "https://en.wikipedia.org/wiki/Kanyashree_Prakalpa",
+    "revision_id": 1354087435,
+    "revision_date": "2026-05-14T06:08:00Z",
+    "fetched_at": "2027-01-01T09:59:30+00:00",
+    "characters": 5312,
+    "sha256": "2a891f07e1b610f38953e97d71a5ee690964490dba3061cf0bec89220e203447",
+    "categories": [
+     "Category:Government schemes in West Bengal"
+    ]
+   },
+   {
+    "doc_id": "wiki-12230704",
+    "title": "Kapsi",
+    "url": "https://en.wikipedia.org/wiki/Kapsi",
+    "revision_id": 1393985531,
+    "revision_date": "2026-12-30T04:19:06Z",
+    "fetched_at": "2027-01-01T09:56:29+00:00",
+    "characters": 10499,
+    "sha256": "a859dcc1688f0fda0b1d8ff7b9a7c9fe39ac2e470fd6dbff9ffb0636f23c2908",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-3536072",
+    "title": "Kasturba Gandhi Balika Vidyalaya",
+    "url": "https://en.wikipedia.org/wiki/Kasturba_Gandhi_Balika_Vidyalaya",
+    "revision_id": 1391884745,
+    "revision_date": "2026-12-16T13:44:43Z",
+    "fetched_at": "2027-01-01T09:56:09+00:00",
+    "characters": 2815,
+    "sha256": "00bddf6d121ead82c14e64ebb681ea97ea28383fe2a86b1b37f953166fb0c8c0",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-51397340",
+    "title": "Kerala State Development Corporation for Christian Converts from Scheduled Castes and the Recommended Communities",
+    "url": "https://en.wikipedia.org/wiki/Kerala_State_Development_Corporation_for_Christian_Converts_from_Scheduled_Castes_and_the_Recommended_Communities",
+    "revision_id": 1390946986,
+    "revision_date": "2026-12-11T16:11:06Z",
+    "fetched_at": "2027-01-01T10:00:06+00:00",
+    "characters": 1177,
+    "sha256": "4f8646fdcd73a59a7c1a40dcfb75b253971843aab032bccd6d30e0e6714741bd",
+    "categories": [
+     "Category:Government welfare schemes in Kerala"
+    ]
+   },
+   {
+    "doc_id": "wiki-66303490",
+    "title": "Khelo India",
+    "url": "https://en.wikipedia.org/wiki/Khelo_India",
+    "revision_id": 1392438353,
+    "revision_date": "2026-12-19T22:12:25Z",
+    "fetched_at": "2027-01-01T10:01:41+00:00",
+    "characters": 1937,
+    "sha256": "d266b8ad0510c95495acb5215fb61a585da6e284e8bcef37a123aca4d38ffa33",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56786269",
+    "title": "Khushi Scheme",
+    "url": "https://en.wikipedia.org/wiki/Khushi_Scheme",
+    "revision_id": 1390961359,
+    "revision_date": "2026-12-11T17:44:33Z",
+    "fetched_at": "2027-01-01T10:00:27+00:00",
+    "characters": 679,
+    "sha256": "29462efb209bdef5cd2cd7a322bc5619d8863f17afa165166397898611d1933e",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-8228501",
+    "title": "Kishore Vaigyanik Protsahan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Kishore_Vaigyanik_Protsahan_Yojana",
+    "revision_id": 1340734897,
+    "revision_date": "2026-02-27T09:33:12Z",
+    "fetched_at": "2027-01-01T09:56:20+00:00",
+    "characters": 1763,
+    "sha256": "2b5f61acdc0955af5cee9928e082059f329c12f3f04327b806538d6245980303",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59438727",
+    "title": "Kishori Shakti Yojana",
+    "url": "https://en.wikipedia.org/wiki/Kishori_Shakti_Yojana",
+    "revision_id": 1296585510,
+    "revision_date": "2025-06-20T22:39:46Z",
+    "fetched_at": "2027-01-01T10:00:51+00:00",
+    "characters": 973,
+    "sha256": "be7f6a771e8451cd952fc60c2695affc47ce55c2803d79e64c765a1d25372fa0",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-81434158",
+    "title": "Krida Prabodhini",
+    "url": "https://en.wikipedia.org/wiki/Krida_Prabodhini",
+    "revision_id": 1344364811,
+    "revision_date": "2026-03-20T00:47:38Z",
+    "fetched_at": "2027-01-01T10:02:50+00:00",
+    "characters": 6441,
+    "sha256": "e5b7dbd1407f3afdf35e695e8be6ee179627f11c574c8a4a719f6f753d5f16fb",
+    "categories": [
+     "Category:Government schemes in Maharashtra"
+    ]
+   },
+   {
+    "doc_id": "wiki-80405848",
+    "title": "Krishak Bandhu Scheme",
+    "url": "https://en.wikipedia.org/wiki/Krishak_Bandhu_Scheme",
+    "revision_id": 1390889500,
+    "revision_date": "2026-12-11T09:27:42Z",
+    "fetched_at": "2027-01-01T10:02:44+00:00",
+    "characters": 509,
+    "sha256": "f953aebb0f1397f11f1c595128b845fab6c4af5a12326a75e9fe319f9381e3b7",
+    "categories": [
+     "Category:Government schemes in West Bengal"
+    ]
+   },
+   {
+    "doc_id": "wiki-69135596",
+    "title": "Kudumbashree",
+    "url": "https://en.wikipedia.org/wiki/Kudumbashree",
+    "revision_id": 1394013536,
+    "revision_date": "2026-12-30T07:56:54Z",
+    "fetched_at": "2027-01-01T10:01:56+00:00",
+    "characters": 10277,
+    "sha256": "c9ab2f2b1b8fc209966b912c38c231ca509c9ee9989ec90ec75937b7513835ab",
+    "categories": [
+     "Category:Government welfare schemes in Kerala"
+    ]
+   },
+   {
+    "doc_id": "wiki-37356277",
+    "title": "Ladli Laxmi Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ladli_Laxmi_Yojana",
+    "revision_id": 1376167888,
+    "revision_date": "2026-09-22T13:55:26Z",
+    "fetched_at": "2027-01-01T09:57:35+00:00",
+    "characters": 7270,
+    "sha256": "5be46ea894a2138002940b497cf77d6e3a824e101d49b89d8ecd45b3ab0bc1b7",
+    "categories": [
+     "Category:Government schemes in Madhya Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-72186128",
+    "title": "Maa Bharati Ke Sapoot",
+    "url": "https://en.wikipedia.org/wiki/Maa_Bharati_Ke_Sapoot",
+    "revision_id": 1354509009,
+    "revision_date": "2026-05-16T21:46:04Z",
+    "fetched_at": "2027-01-01T10:02:06+00:00",
+    "characters": 576,
+    "sha256": "4ae55cc9f9d763b1c211ac923052526167cf32a4a8dea20dbad09426ff138a88",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-54459794",
+    "title": "Madhu Babu Pension Yojana",
+    "url": "https://en.wikipedia.org/wiki/Madhu_Babu_Pension_Yojana",
+    "revision_id": 1390955337,
+    "revision_date": "2026-12-11T17:05:24Z",
+    "fetched_at": "2027-01-01T10:00:16+00:00",
+    "characters": 2592,
+    "sha256": "d3345d661cca922cbd9ac223020ca4d04a73ed92c13d01ee9e6798776f6ce774",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-30167302",
+    "title": "Madhya Pradesh Rural Livelihoods Project",
+    "url": "https://en.wikipedia.org/wiki/Madhya_Pradesh_Rural_Livelihoods_Project",
+    "revision_id": 1326290684,
+    "revision_date": "2025-12-08T04:08:43Z",
+    "fetched_at": "2027-01-01T09:56:56+00:00",
+    "characters": 10987,
+    "sha256": "912ba402c57d95384b05ec09a0ba6b40013912fd9ed9eb876ed0f0abd57bc9b8",
+    "categories": [
+     "Category:Government schemes in Madhya Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-58088880",
+    "title": "Maharashtra Arthik Vikas Mahamandal",
+    "url": "https://en.wikipedia.org/wiki/Maharashtra_Arthik_Vikas_Mahamandal",
+    "revision_id": 1383287434,
+    "revision_date": "2026-11-01T23:05:49Z",
+    "fetched_at": "2027-01-01T10:00:45+00:00",
+    "characters": 1228,
+    "sha256": "d83558f5638bf3ac4dfc1f934df426fda2814c6ccca1587fb97dad0722385a4d",
+    "categories": [
+     "Category:Government schemes in Maharashtra"
+    ]
+   },
+   {
+    "doc_id": "wiki-43172607",
+    "title": "Mahatma Gandhi Pravasi Suraksha Yojana",
+    "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi_Pravasi_Suraksha_Yojana",
+    "revision_id": 1382390567,
+    "revision_date": "2026-10-28T13:17:12Z",
+    "fetched_at": "2027-01-01T09:58:27+00:00",
+    "characters": 617,
+    "sha256": "04fda6145d7416cbc9456ea6c8f9954af131c5ece104dcc6b0df475153e9d392",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-49122173",
+    "title": "Mahatma Jyotiba Phule Jan Arogya Yojana",
+    "url": "https://en.wikipedia.org/wiki/Mahatma_Jyotiba_Phule_Jan_Arogya_Yojana",
+    "revision_id": 1387718632,
+    "revision_date": "2026-11-25T05:40:31Z",
+    "fetched_at": "2027-01-01T09:59:39+00:00",
+    "characters": 14994,
+    "sha256": "55a304ae6bd493f1c2081cdc47d49b3380ba98cd7fb65049f7a0cf887560a594",
+    "categories": [
+     "Category:Government schemes in Maharashtra"
+    ]
+   },
+   {
+    "doc_id": "wiki-43963934",
+    "title": "Make in India",
+    "url": "https://en.wikipedia.org/wiki/Make_in_India",
+    "revision_id": 1392645976,
+    "revision_date": "2026-12-21T06:14:38Z",
+    "fetched_at": "2027-01-01T09:58:39+00:00",
+    "characters": 16491,
+    "sha256": "074a9f1ba480a72832aff427c7a6d480a70d38a9ec3e2605886cbe369823a49f",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-52480443",
+    "title": "Make in Odisha",
+    "url": "https://en.wikipedia.org/wiki/Make_in_Odisha",
+    "revision_id": 1391851932,
+    "revision_date": "2026-12-16T08:41:42Z",
+    "fetched_at": "2027-01-01T10:00:08+00:00",
+    "characters": 2968,
+    "sha256": "bc1ed467f99421e48bae3954c999d960632627cc4edf97a0d4e5e9bf364f13fc",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-39875383",
+    "title": "Mana Biyyam",
+    "url": "https://en.wikipedia.org/wiki/Mana_Biyyam",
+    "revision_id": 1376755491,
+    "revision_date": "2026-09-26T01:58:54Z",
+    "fetched_at": "2027-01-01T09:58:03+00:00",
+    "characters": 1190,
+    "sha256": "8560bdf25136d6aa77b9161a74f0c579f7edbf574f85464651675c1b3d712ce6",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-51150571",
+    "title": "Mega Food Parks",
+    "url": "https://en.wikipedia.org/wiki/Mega_Food_Parks",
+    "revision_id": 1385763838,
+    "revision_date": "2026-11-15T03:00:21Z",
+    "fetched_at": "2027-01-01T09:59:58+00:00",
+    "characters": 1581,
+    "sha256": "56be86306ce5aca9cdaaca1dcc74a2754ef5057ef4b01e77ca55667909950697",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-12104225",
+    "title": "Members of Parliament Local Area Development Scheme",
+    "url": "https://en.wikipedia.org/wiki/Members_of_Parliament_Local_Area_Development_Scheme",
+    "revision_id": 1388032180,
+    "revision_date": "2026-11-26T11:02:31Z",
+    "fetched_at": "2027-01-01T09:56:28+00:00",
+    "characters": 11581,
+    "sha256": "fcfa55e34296ab5af95f7cfa4b9325a1731651064fe27e1900eabc60e4c6bc00",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-75036329",
+    "title": "Mera Yuva Bharat",
+    "url": "https://en.wikipedia.org/wiki/Mera_Yuva_Bharat",
+    "revision_id": 1372380252,
+    "revision_date": "2026-08-31T13:35:38Z",
+    "fetched_at": "2027-01-01T10:02:21+00:00",
+    "characters": 1479,
+    "sha256": "38090de1dcef9f8110fc6fd90f21bc7acaaf2363ee2a3f43cee659886b394c0a",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-74383877",
+    "title": "Merchandise Export from India Scheme",
+    "url": "https://en.wikipedia.org/wiki/Merchandise_Export_from_India_Scheme",
+    "revision_id": 1315509633,
+    "revision_date": "2025-10-07T01:45:21Z",
+    "fetched_at": "2027-01-01T10:02:13+00:00",
+    "characters": 2073,
+    "sha256": "4c3a645d047715117aec242f27670462e64ec3a8c082eb4892e56334ce0ed093",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-46361672",
+    "title": "Micro Units Development and Refinance Agency Bank",
+    "url": "https://en.wikipedia.org/wiki/Micro_Units_Development_and_Refinance_Agency_Bank",
+    "revision_id": 1390931781,
+    "revision_date": "2026-12-11T14:29:27Z",
+    "fetched_at": "2027-01-01T09:59:07+00:00",
+    "characters": 2319,
+    "sha256": "ad21c95706d2d9f630d06f96613100e931294bf2cda149203d6b72306a3ee35f",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-875125",
+    "title": "Midday Meal Scheme",
+    "url": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme",
+    "revision_id": 1391105101,
+    "revision_date": "2026-12-12T10:33:30Z",
+    "fetched_at": "2027-01-01T09:56:02+00:00",
+    "characters": 17773,
+    "sha256": "fb6c7a5859ef4939486f173764bad5f9319cfe6e8d45a569e9445dabe0ba142d",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56622016",
+    "title": "Mission Bhagiratha",
+    "url": "https://en.wikipedia.org/wiki/Mission_Bhagiratha",
+    "revision_id": 1388033096,
+    "revision_date": "2026-11-26T11:06:51Z",
+    "fetched_at": "2027-01-01T10:00:23+00:00",
+    "characters": 3827,
+    "sha256": "bc72937ab648d48ace883341fa0113274fff6794addb01e69b38a9a89fc61257",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-44847728",
+    "title": "Mission Indradhanush",
+    "url": "https://en.wikipedia.org/wiki/Mission_Indradhanush",
+    "revision_id": 1368708294,
+    "revision_date": "2026-08-10T17:12:04Z",
+    "fetched_at": "2027-01-01T09:58:57+00:00",
+    "characters": 5735,
+    "sha256": "7b06f0d3a19982b272fd93ff2cf28d90a65db15e11527b2cb33ed3a2f57db763",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-80661627",
+    "title": "Mission Parivar Vikas",
+    "url": "https://en.wikipedia.org/wiki/Mission_Parivar_Vikas",
+    "revision_id": 1319388895,
+    "revision_date": "2025-10-29T14:24:57Z",
+    "fetched_at": "2027-01-01T10:02:48+00:00",
+    "characters": 968,
+    "sha256": "45ef1233521ab2c32ba1ff554159a8dc8456da48e5690afff9d024519ed6037d",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Government schemes in Madhya Pradesh",
+     "Category:Government schemes in Rajasthan",
+     "Category:Government schemes in Uttar Pradesh",
+     "Category:Government schemes in Chhattisgarh"
+    ]
+   },
+   {
+    "doc_id": "wiki-64309592",
+    "title": "MSME-Champions",
+    "url": "https://en.wikipedia.org/wiki/MSME-Champions",
+    "revision_id": 1313948571,
+    "revision_date": "2025-09-28T23:38:15Z",
+    "fetched_at": "2027-01-01T10:01:31+00:00",
+    "characters": 1111,
+    "sha256": "4226f00f4d6afd3866ffa6cc470914aba47d1ba0cbcba907404f61464710e296",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-77435167",
+    "title": "Namo Drone Didi Scheme",
+    "url": "https://en.wikipedia.org/wiki/Namo_Drone_Didi_Scheme",
+    "revision_id": 1369498054,
+    "revision_date": "2026-08-15T10:19:45Z",
+    "fetched_at": "2027-01-01T10:02:28+00:00",
+    "characters": 1402,
+    "sha256": "7ad44e271b329cdf8f1bd5e94d2c4cf771a68bd9bd089eeb88ee720fb3d5f71c",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-69520441",
+    "title": "Nand Ghar",
+    "url": "https://en.wikipedia.org/wiki/Nand_Ghar",
+    "revision_id": 1388333404,
+    "revision_date": "2026-11-27T17:41:32Z",
+    "fetched_at": "2027-01-01T10:02:00+00:00",
+    "characters": 5892,
+    "sha256": "c0531dcaba8632c789c565f23ef8af0ddced2a2c1252942cea71b1a11d684ba0",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-65379865",
+    "title": "National Action Plan for Climate Change",
+    "url": "https://en.wikipedia.org/wiki/National_Action_Plan_for_Climate_Change",
+    "revision_id": 1387728750,
+    "revision_date": "2026-11-25T06:31:02Z",
+    "fetched_at": "2027-01-01T10:01:36+00:00",
+    "characters": 15016,
+    "sha256": "d83901f74897aa270f505187fe71c54d6672c920beae1069259c452bcbd6c4c2",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-62978524",
+    "title": "National Cancer Control Programme",
+    "url": "https://en.wikipedia.org/wiki/National_Cancer_Control_Programme",
+    "revision_id": 1318615723,
+    "revision_date": "2025-10-24T23:42:33Z",
+    "fetched_at": "2027-01-01T10:01:14+00:00",
+    "characters": 2804,
+    "sha256": "68ce8a7f2f7f47dccea20755432f92e6344ca3ba6e4d3a9b1a058cd163501b0e",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-60073694",
+    "title": "National Education Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Education_Mission",
+    "revision_id": 1385492451,
+    "revision_date": "2026-11-13T15:18:05Z",
+    "fetched_at": "2027-01-01T10:01:01+00:00",
+    "characters": 3946,
+    "sha256": "badd11d3b95f94b6b2fe23454946bede16789c6b76035b95a702c571b9f3c481",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-34431817",
+    "title": "National Food For Work Programme",
+    "url": "https://en.wikipedia.org/wiki/National_Food_For_Work_Programme",
+    "revision_id": 1357731835,
+    "revision_date": "2026-06-04T10:37:18Z",
+    "fetched_at": "2027-01-01T09:57:19+00:00",
+    "characters": 1461,
+    "sha256": "1f5e3e8f742b6256c64b5f3f3ba99efd9036fe29a385e7ec88b34f74a6700097",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-77325974",
+    "title": "National Health Claims Exchange",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Claims_Exchange",
+    "revision_id": 1387729130,
+    "revision_date": "2026-11-25T06:32:36Z",
+    "fetched_at": "2027-01-01T10:02:27+00:00",
+    "characters": 953,
+    "sha256": "188bfa88956b1699ea2c2df6fe94cdcac546c5249ba31541e1e477db5bf86e3c",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-33106995",
+    "title": "National Health Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Mission",
+    "revision_id": 1389457113,
+    "revision_date": "2026-12-03T20:57:00Z",
+    "fetched_at": "2027-01-01T09:57:09+00:00",
+    "characters": 11169,
+    "sha256": "f64cac8262decedb82fa8795de6b9f5b6e4780ab09eeaa9a8abcbcbac0d654b9",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-63262072",
+    "title": "National Health Policy",
+    "url": "https://en.wikipedia.org/wiki/National_Health_Policy",
+    "revision_id": 1227743045,
+    "revision_date": "2024-06-07T15:21:15Z",
+    "fetched_at": "2027-01-01T10:01:18+00:00",
+    "characters": 713,
+    "sha256": "d5deaeecfc6ec2ddbb83a8e8f873034c162d3352cf16e11d39c68d53e3cee248",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-31882139",
+    "title": "National Horticulture Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Horticulture_Mission",
+    "revision_id": 1276760566,
+    "revision_date": "2025-02-20T15:56:26Z",
+    "fetched_at": "2027-01-01T09:57:06+00:00",
+    "characters": 1142,
+    "sha256": "eb726c69bb9a92c7165ba783a56a1ae79d437941e388c906778c7428a9f8958e",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-35694196",
+    "title": "National Initiative on Climate Resilient Agriculture",
+    "url": "https://en.wikipedia.org/wiki/National_Initiative_on_Climate_Resilient_Agriculture",
+    "revision_id": 1393434791,
+    "revision_date": "2026-12-26T21:16:48Z",
+    "fetched_at": "2027-01-01T09:57:29+00:00",
+    "characters": 8915,
+    "sha256": "33523878832b46a9d9c05fe2656b7f6cf1fb55b694ced03cdfdfb40b5d0eb8b8",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-57378494",
+    "title": "National Leprosy Eradication Program",
+    "url": "https://en.wikipedia.org/wiki/National_Leprosy_Eradication_Program",
+    "revision_id": 1364850240,
+    "revision_date": "2026-07-18T22:04:07Z",
+    "fetched_at": "2027-01-01T10:00:41+00:00",
+    "characters": 1568,
+    "sha256": "dce86a471ed4e7376ef75b7cd6399fbd44de5a17e1695be08e05f64be455e78d",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-21488758",
+    "title": "National Mission for Manuscripts",
+    "url": "https://en.wikipedia.org/wiki/National_Mission_for_Manuscripts",
+    "revision_id": 1387388978,
+    "revision_date": "2026-11-23T19:16:27Z",
+    "fetched_at": "2027-01-01T09:56:39+00:00",
+    "characters": 3844,
+    "sha256": "bb3f15ab2cb54cf222f504c2e2aaf92424105a424fcaf618810a2169a2fb652b",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-69480041",
+    "title": "National Scheme on welfare of Fishermen",
+    "url": "https://en.wikipedia.org/wiki/National_Scheme_on_welfare_of_Fishermen",
+    "revision_id": 1390058222,
+    "revision_date": "2026-12-07T06:45:51Z",
+    "fetched_at": "2027-01-01T10:01:59+00:00",
+    "characters": 771,
+    "sha256": "93f3d5354eae2e87ac3524cddd73e4b49a2115ba201f9cc73529a8020eb8f58f",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-1426865",
+    "title": "National Service Scheme",
+    "url": "https://en.wikipedia.org/wiki/National_Service_Scheme",
+    "revision_id": 1385491146,
+    "revision_date": "2026-11-13T15:07:33Z",
+    "fetched_at": "2027-01-01T09:56:05+00:00",
+    "characters": 4085,
+    "sha256": "a8abc3a6c3f77ca83f0a8074964212c9a1bafcf1020d21f1015c6c80b88d17f5",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-33361548",
+    "title": "National Social Assistance Scheme",
+    "url": "https://en.wikipedia.org/wiki/National_Social_Assistance_Scheme",
+    "revision_id": 1391161342,
+    "revision_date": "2026-12-12T18:54:53Z",
+    "fetched_at": "2027-01-01T09:57:11+00:00",
+    "characters": 12901,
+    "sha256": "ad7941827ca0be4fe666187e6ab0d8da44dcd68995ed9dfb9162a2bbf49be0f4",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-27091917",
+    "title": "National Solar Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Solar_Mission",
+    "revision_id": 1387147806,
+    "revision_date": "2026-11-22T19:57:07Z",
+    "fetched_at": "2027-01-01T09:56:53+00:00",
+    "characters": 6674,
+    "sha256": "2fff62fcb89357d87b44b0ed07cabce2b8eb0faa07ecb17fb14f7f2aca777473",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-11483483",
+    "title": "National TB Elimination Program (India)",
+    "url": "https://en.wikipedia.org/wiki/National_TB_Elimination_Program_(India)",
+    "revision_id": 1392996795,
+    "revision_date": "2026-12-23T15:26:27Z",
+    "fetched_at": "2027-01-01T09:56:24+00:00",
+    "characters": 13350,
+    "sha256": "df9b24ee84e71511370d9a2977464a98a931b83f916eeebe0421d2010dccbd01",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-25790874",
+    "title": "National Translation Mission",
+    "url": "https://en.wikipedia.org/wiki/National_Translation_Mission",
+    "revision_id": 1376916213,
+    "revision_date": "2026-09-27T00:02:27Z",
+    "fetched_at": "2027-01-01T09:56:48+00:00",
+    "characters": 25395,
+    "sha256": "8cced18f1c714da131bb2628f4b61d0a8cce89c11946fc71c4601a4a98431535",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-25994706",
+    "title": "National Youth Festival (India)",
+    "url": "https://en.wikipedia.org/wiki/National_Youth_Festival_(India)",
+    "revision_id": 1391019504,
+    "revision_date": "2026-12-11T23:04:00Z",
+    "fetched_at": "2027-01-01T09:56:51+00:00",
+    "characters": 14100,
+    "sha256": "a2209cd9621a48a936b23d7a4468203c42dd18c2b2b01eb03a6d255a8fcae83e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-64658741",
+    "title": "Neer Nirmal Pariyojana",
+    "url": "https://en.wikipedia.org/wiki/Neer_Nirmal_Pariyojana",
+    "revision_id": 982063054,
+    "revision_date": "2020-10-05T23:38:38Z",
+    "fetched_at": "2027-01-01T10:01:34+00:00",
+    "characters": 679,
+    "sha256": "fbbe4a092061ab0f73d2a11dfbfe1a018508306c34a7920d2164aad2a1375d4e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-23355542",
+    "title": "New welfarism",
+    "url": "https://en.wikipedia.org/wiki/New_welfarism",
+    "revision_id": 1373010188,
+    "revision_date": "2026-09-03T13:55:44Z",
+    "fetched_at": "2027-01-01T09:56:45+00:00",
+    "characters": 1362,
+    "sha256": "9f2bf51880408f2d682736d0acff2619e98d8cc1251dc39b4a01d36e8e6d955d",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-65525408",
+    "title": "Nikshay Poshan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Nikshay_Poshan_Yojana",
+    "revision_id": 1311586809,
+    "revision_date": "2025-09-15T22:26:42Z",
+    "fetched_at": "2027-01-01T10:01:39+00:00",
+    "characters": 1405,
+    "sha256": "391d5fce9a87e57638d5176e4339901185df0563b610dc0fe84662d7b72e9830",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-38676185",
+    "title": "Nirbhaya Fund",
+    "url": "https://en.wikipedia.org/wiki/Nirbhaya_Fund",
+    "revision_id": 1387731572,
+    "revision_date": "2026-11-25T06:43:57Z",
+    "fetched_at": "2027-01-01T09:57:45+00:00",
+    "characters": 2721,
+    "sha256": "ac2efd1ab42913b930f89c69bc36688932adc03f48fd8d42e7010b1a7f3dd539",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-72808156",
+    "title": "One District One Product (Uttar Pradesh)",
+    "url": "https://en.wikipedia.org/wiki/One_District_One_Product_(Uttar_Pradesh)",
+    "revision_id": 1386082028,
+    "revision_date": "2026-11-16T20:37:27Z",
+    "fetched_at": "2027-01-01T10:02:09+00:00",
+    "characters": 1175,
+    "sha256": "2d152f8a4c0bd4d6bcdffb73fa59ddf4f68fa942e25069e661275251ae8e90d6",
+    "categories": [
+     "Category:Government schemes in Uttar Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-78459302",
+    "title": "One Nation One Subscription",
+    "url": "https://en.wikipedia.org/wiki/One_Nation_One_Subscription",
+    "revision_id": 1376899231,
+    "revision_date": "2026-09-26T21:35:41Z",
+    "fetched_at": "2027-01-01T10:02:37+00:00",
+    "characters": 1466,
+    "sha256": "b84fb6e679d673182dfa0bd81ff11395da5d8ce32d2cf06e756d32e496b2754b",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-61137599",
+    "title": "Operation Greens",
+    "url": "https://en.wikipedia.org/wiki/Operation_Greens",
+    "revision_id": 1354032401,
+    "revision_date": "2026-05-13T22:13:52Z",
+    "fetched_at": "2027-01-01T10:01:02+00:00",
+    "characters": 4567,
+    "sha256": "2da0964ba39fa2eff27b07141533143831b7e260e70375ce81b0bcbd4a92125e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59335054",
+    "title": "PEETHA",
+    "url": "https://en.wikipedia.org/wiki/PEETHA",
+    "revision_id": 1390966550,
+    "revision_date": "2026-12-11T18:17:44Z",
+    "fetched_at": "2027-01-01T10:00:48+00:00",
+    "characters": 956,
+    "sha256": "017fb7a6b3da023bb75beb1c06b511b684758e5a62df858bca6cee62d8746cfb",
+    "categories": [
+     "Category:Government schemes in Odisha"
+    ]
+   },
+   {
+    "doc_id": "wiki-33624996",
+    "title": "Pensions in India",
+    "url": "https://en.wikipedia.org/wiki/Pensions_in_India",
+    "revision_id": 1383718762,
+    "revision_date": "2026-11-04T10:40:18Z",
+    "fetched_at": "2027-01-01T09:57:15+00:00",
+    "characters": 4200,
+    "sha256": "8cb4db77382c1fc1fa93fa5eac385206bc6ae49b910bdf03ec5b6224b77652c3",
+    "categories": [
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-63506922",
+    "title": "PM CARES Fund",
+    "url": "https://en.wikipedia.org/wiki/PM_CARES_Fund",
+    "revision_id": 1387455673,
+    "revision_date": "2026-11-24T00:53:20Z",
+    "fetched_at": "2027-01-01T10:01:24+00:00",
+    "characters": 40417,
+    "sha256": "3b68efdfa30e9809997c6464d8a979c07f8d6d10b92798a5c745e3a31e39bab8",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-63340356",
+    "title": "Police Mitra scheme",
+    "url": "https://en.wikipedia.org/wiki/Police_Mitra_scheme",
+    "revision_id": 1371713963,
+    "revision_date": "2026-08-28T01:28:28Z",
+    "fetched_at": "2027-01-01T10:01:20+00:00",
+    "characters": 1873,
+    "sha256": "7284ec9873fd375cdd3a2a1ec69ecb8fd1b051939cd86f17625c0622b07840da",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-33385352",
+    "title": "Pooled Finance Development Fund Scheme",
+    "url": "https://en.wikipedia.org/wiki/Pooled_Finance_Development_Fund_Scheme",
+    "revision_id": 1377825986,
+    "revision_date": "2026-10-01T09:50:25Z",
+    "fetched_at": "2027-01-01T09:57:13+00:00",
+    "characters": 3149,
+    "sha256": "66aeb5367af3ca894636bd15692025953466bd1ead62bff5023e1ae9b0c332d9",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-63774814",
+    "title": "Population Control Bill, 2019",
+    "url": "https://en.wikipedia.org/wiki/Population_Control_Bill,_2019",
+    "revision_id": 1380911512,
+    "revision_date": "2026-10-18T18:44:59Z",
+    "fetched_at": "2027-01-01T10:01:26+00:00",
+    "characters": 1931,
+    "sha256": "c9475be4c0d1c5a94aedfebf406678ad9527b4d703607aa328b154a8cbeec583",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-35555334",
+    "title": "Pradhan Mantri Adarsh Gram Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Adarsh_Gram_Yojana",
+    "revision_id": 1387449339,
+    "revision_date": "2026-11-24T00:18:32Z",
+    "fetched_at": "2027-01-01T09:57:27+00:00",
+    "characters": 4042,
+    "sha256": "12ba280cc361312636fa315562458559becd4d89df805e43c4fa8173aad27e3d",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-47676374",
+    "title": "Pradhan Mantri Awas Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Awas_Yojana",
+    "revision_id": 1390933492,
+    "revision_date": "2026-12-11T14:41:35Z",
+    "fetched_at": "2027-01-01T09:59:23+00:00",
+    "characters": 8559,
+    "sha256": "f23878fdc9df7cb540d8bd8240ba684434dbe787a2f838cec2cfc6654cc19927",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-54903991",
+    "title": "Pradhan Mantri Bharatiya Janaushadhi Pariyojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Bharatiya_Janaushadhi_Pariyojana",
+    "revision_id": 1387739839,
+    "revision_date": "2026-11-25T07:20:21Z",
+    "fetched_at": "2027-01-01T10:00:18+00:00",
+    "characters": 7931,
+    "sha256": "cbe0b30416c4c25e4382f9126f91deb62471562db69ad40683c5bbd9909f0463",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-49473880",
+    "title": "Pradhan Mantri Fasal Bima Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Fasal_Bima_Yojana",
+    "revision_id": 1342955743,
+    "revision_date": "2026-03-11T13:26:17Z",
+    "fetched_at": "2027-01-01T09:59:43+00:00",
+    "characters": 9785,
+    "sha256": "56d9a5948ef10ee3a7592dbb1bebe1b7431fd132fe31638e7a2dcea9c7126128",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-64462283",
+    "title": "Pradhan Mantri Garib Kalyan Anna Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Garib_Kalyan_Anna_Yojana",
+    "revision_id": 1392695710,
+    "revision_date": "2026-12-21T15:27:11Z",
+    "fetched_at": "2027-01-01T10:01:32+00:00",
+    "characters": 11376,
+    "sha256": "9b16c74a66366eec8d9c871d39f831646292b593e8c4e355d41f883f7ac490be",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-52925658",
+    "title": "Pradhan Mantri Garib Kalyan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Garib_Kalyan_Yojana",
+    "revision_id": 1381298590,
+    "revision_date": "2026-10-21T12:25:53Z",
+    "fetched_at": "2027-01-01T10:00:09+00:00",
+    "characters": 1121,
+    "sha256": "dedd53f30a3652455ff8b0ed121f15fdced4a9c47d0a29b342e46af321f784fd",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-71914414",
+    "title": "Pradhan Mantri Gati Shakti",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Gati_Shakti",
+    "revision_id": 1381298847,
+    "revision_date": "2026-10-21T12:29:02Z",
+    "fetched_at": "2027-01-01T10:02:04+00:00",
+    "characters": 1947,
+    "sha256": "b6560d42919ef4cc68e979de1990155bff78e47b41566f4fd2b8105a6b2f7204",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-9940286",
+    "title": "Pradhan Mantri Gram Sadak Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Gram_Sadak_Yojana",
+    "revision_id": 1323346690,
+    "revision_date": "2025-11-21T05:10:35Z",
+    "fetched_at": "2027-01-01T09:56:22+00:00",
+    "characters": 4534,
+    "sha256": "169a7ad6b2b30b7977a8d127b04f79cb6624e301a80b0001621ddcd52041bacf",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-31106854",
+    "title": "Pradhan Mantri Gramin Awas Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Gramin_Awas_Yojana",
+    "revision_id": 1391021095,
+    "revision_date": "2026-12-11T23:11:18Z",
+    "fetched_at": "2027-01-01T09:57:02+00:00",
+    "characters": 7862,
+    "sha256": "ecf4e2d22e30e190a6bb8afe2cccff585f958e382ee4d6750646f7bf943040d7",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-43680437",
+    "title": "Pradhan Mantri Jan Dhan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Jan_Dhan_Yojana",
+    "revision_id": 1388050137,
+    "revision_date": "2026-11-26T12:16:13Z",
+    "fetched_at": "2027-01-01T09:58:31+00:00",
+    "characters": 8439,
+    "sha256": "4ee5f96da2edd5e180a3be1157bff6e7a74174dd3df9b6b93e9b5a06325961fb",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-46661517",
+    "title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Jeevan_Jyoti_Bima_Yojana",
+    "revision_id": 1383386315,
+    "revision_date": "2026-11-02T12:09:22Z",
+    "fetched_at": "2027-01-01T09:59:13+00:00",
+    "characters": 5308,
+    "sha256": "c508e25880070e84358091673ab6359e90aa2512cbaf220ea70553f64cc9283a",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-51008214",
+    "title": "Pradhan Mantri Kaushal Vikas Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kaushal_Vikas_Yojana",
+    "revision_id": 1379912978,
+    "revision_date": "2026-10-12T16:56:59Z",
+    "fetched_at": "2027-01-01T09:59:56+00:00",
+    "characters": 3460,
+    "sha256": "4a0014cc43b96121737866fa72d9f6f9e9f32b9522ec790df4090a8322e4a67a",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59826197",
+    "title": "Pradhan Mantri Kisan Samman Nidhi",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Samman_Nidhi",
+    "revision_id": 1387739855,
+    "revision_date": "2026-11-25T07:20:26Z",
+    "fetched_at": "2027-01-01T10:00:58+00:00",
+    "characters": 1715,
+    "sha256": "c384bc84db0a1fc7148d1020f9474416a6b82461861e05516be401bc7ec33664",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-66483001",
+    "title": "Pradhan Mantri Kisan Urja Suraksha Evam Utthan Mahabhiyan Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Kisan_Urja_Suraksha_Evam_Utthan_Mahabhiyan_Yojana",
+    "revision_id": 1387739862,
+    "revision_date": "2026-11-25T07:20:28Z",
+    "fetched_at": "2027-01-01T10:01:47+00:00",
+    "characters": 2998,
+    "sha256": "f2a432f05f04f6e78e8fb18f4e6a6685b13ee98bdee0ab43365709537e3096e3",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-48565717",
+    "title": "Pradhan Mantri Krishi Sinchai Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Krishi_Sinchai_Yojana",
+    "revision_id": 1387739872,
+    "revision_date": "2026-11-25T07:20:30Z",
+    "fetched_at": "2027-01-01T09:59:34+00:00",
+    "characters": 3119,
+    "sha256": "37b7c2103b63ba19fdb7b51e1c608038816d1e75245332e55c471cb9c81b97fa",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-38693784",
+    "title": "Pradhan Mantri Matri Vandana Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matri_Vandana_Yojana",
+    "revision_id": 1387739884,
+    "revision_date": "2026-11-25T07:20:33Z",
+    "fetched_at": "2027-01-01T09:57:47+00:00",
+    "characters": 5610,
+    "sha256": "0d364b642970d67b35f0c69c72faa05e995e89c5359db7d8dd69ec880ee11bfe",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-63976068",
+    "title": "Pradhan Mantri Matsya Sampada Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matsya_Sampada_Yojana",
+    "revision_id": 1336671984,
+    "revision_date": "2026-02-05T02:39:42Z",
+    "fetched_at": "2027-01-01T10:01:29+00:00",
+    "characters": 3757,
+    "sha256": "7e37dfbad163078e5aedf57eb1119bd8d36122ddb553879c0c3eba1865706562",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-78767516",
+    "title": "Pradhan Mantri Schools for Rising India",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Schools_for_Rising_India",
+    "revision_id": 1388151201,
+    "revision_date": "2026-11-26T20:36:36Z",
+    "fetched_at": "2027-01-01T10:02:40+00:00",
+    "characters": 2002,
+    "sha256": "e0df2bd943083236ba8feeee9b495721b71b0cd059ec9bce38b1905444fd7760",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-59829175",
+    "title": "Pradhan Mantri Shram Yogi Mandhan",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Shram_Yogi_Mandhan",
+    "revision_id": 1378948805,
+    "revision_date": "2026-10-07T01:59:11Z",
+    "fetched_at": "2027-01-01T10:00:59+00:00",
+    "characters": 1701,
+    "sha256": "4cac54c286b74c1c0cfe5aed03ff54d0d115260fa4dfbdf4dc18f966d07a35e9",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-46661388",
+    "title": "Pradhan Mantri Suraksha Bima Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Suraksha_Bima_Yojana",
+    "revision_id": 1323282106,
+    "revision_date": "2025-11-20T21:05:36Z",
+    "fetched_at": "2027-01-01T09:59:11+00:00",
+    "characters": 3332,
+    "sha256": "48a4d0385432d955516ed79fff9acafae8f3cc358d39502f685bcc5b62c3ada3",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-78364876",
+    "title": "Pradhan Mantri Surya Ghar Muft Bijli Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Surya_Ghar_Muft_Bijli_Yojana",
+    "revision_id": 1375371754,
+    "revision_date": "2026-09-17T11:55:41Z",
+    "fetched_at": "2027-01-01T10:02:35+00:00",
+    "characters": 1833,
+    "sha256": "2223e0d9a73c7090fa9ad3f6706f3b0618c6829c86cc39a6b82042b6be80c3af",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-78510558",
+    "title": "Pradhan Mantri SVANidhi Scheme",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_SVANidhi_Scheme",
+    "revision_id": 1331084882,
+    "revision_date": "2026-01-04T11:59:00Z",
+    "fetched_at": "2027-01-01T10:02:38+00:00",
+    "characters": 2163,
+    "sha256": "57a8605b9af5a9dbd77bbcf96c7e3d7e51840b91e1e9871977d317b13ca3619e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-50632717",
+    "title": "Pradhan Mantri Ujjwala Yojana",
+    "url": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Ujjwala_Yojana",
+    "revision_id": 1388050146,
+    "revision_date": "2026-11-26T12:16:16Z",
+    "fetched_at": "2027-01-01T09:59:51+00:00",
+    "characters": 5213,
+    "sha256": "b2d8e0d846885388877680cb29e0a2f651765bf05e0aac3ddb100f16b9e2e70e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-34628259",
+    "title": "Primary Health Centre (India)",
+    "url": "https://en.wikipedia.org/wiki/Primary_Health_Centre_(India)",
+    "revision_id": 1387449419,
+    "revision_date": "2026-11-24T00:19:05Z",
+    "fetched_at": "2027-01-01T09:57:23+00:00",
+    "characters": 1029,
+    "sha256": "09d3892aaf5f69f02df1056f4c1e928d7b306e7741fa72981f3ca52c20b4462d",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-80493431",
+    "title": "Prime Minister Internship Scheme",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister_Internship_Scheme",
+    "revision_id": 1370895177,
+    "revision_date": "2026-08-23T16:42:53Z",
+    "fetched_at": "2027-01-01T10:02:46+00:00",
+    "characters": 9136,
+    "sha256": "81f372a841290982529c32bafded665ae0ca84b4c2df9cc03ecdcfb88afd96fd",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-57616727",
+    "title": "Prime Minister's National Relief Fund",
+    "url": "https://en.wikipedia.org/wiki/Prime_Minister%27s_National_Relief_Fund",
+    "revision_id": 1377353570,
+    "revision_date": "2026-09-29T01:49:13Z",
+    "fetched_at": "2027-01-01T10:00:44+00:00",
+    "characters": 4342,
+    "sha256": "56f399b0aaef920e6205fdd21a98fba93c3747fb62a6a1515266dd87375bb4a6",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-83785344",
+    "title": "Priyadarshini free travel scheme",
+    "url": "https://en.wikipedia.org/wiki/Priyadarshini_free_travel_scheme",
+    "revision_id": 1375770367,
+    "revision_date": "2026-09-19T23:57:20Z",
+    "fetched_at": "2027-01-01T10:03:07+00:00",
+    "characters": 3338,
+    "sha256": "eee7a03afba7bc93ee98bc9985f2bef18f3c81bebe428515990e857c78d58ea4",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-77448025",
+    "title": "Project Sarvoday",
+    "url": "https://en.wikipedia.org/wiki/Project_Sarvoday",
+    "revision_id": 1334062226,
+    "revision_date": "2026-01-21T08:23:33Z",
+    "fetched_at": "2027-01-01T10:02:30+00:00",
+    "characters": 1173,
+    "sha256": "a1513d06e8c90001057d9894864d01250f35aec50ffb41f23db5f26b87cb64d4",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-12467431",
+    "title": "Providing Urban Amenities to Rural Areas",
+    "url": "https://en.wikipedia.org/wiki/Providing_Urban_Amenities_to_Rural_Areas",
+    "revision_id": 1312090280,
+    "revision_date": "2025-09-18T15:48:00Z",
+    "fetched_at": "2027-01-01T09:56:31+00:00",
+    "characters": 2748,
+    "sha256": "e6da0820153c389884bf0a89d9c92c4f61e3bcfabba6df0b6ad5bb646750b2ad",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-34629197",
+    "title": "Public health system in India",
+    "url": "https://en.wikipedia.org/wiki/Public_health_system_in_India",
+    "revision_id": 1386070471,
+    "revision_date": "2026-11-16T19:22:18Z",
+    "fetched_at": "2027-01-01T09:57:25+00:00",
+    "characters": 18101,
+    "sha256": "25b036c7a10f43c3704154547e7e1202bcc73ed6c1637f44f6a8857fe475acfc",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-1104894",
+    "title": "Pulse Polio",
+    "url": "https://en.wikipedia.org/wiki/Pulse_Polio",
+    "revision_id": 1394234908,
+    "revision_date": "2026-12-31T14:54:39Z",
+    "fetched_at": "2027-01-01T09:56:04+00:00",
+    "characters": 6818,
+    "sha256": "88d90c92767b623c39e94e428f6b99694b103c56a5cc0ca2efb1132ecd04812f",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-72334703",
+    "title": "Rajiv Gandhi Kisan Nyay Yojana",
+    "url": "https://en.wikipedia.org/wiki/Rajiv_Gandhi_Kisan_Nyay_Yojana",
+    "revision_id": 1377820166,
+    "revision_date": "2026-10-01T08:29:58Z",
+    "fetched_at": "2027-01-01T10:02:08+00:00",
+    "characters": 1968,
+    "sha256": "8131eca5a7c9350f242512f348956d33ad566997bcd4fa53e28891cc383ec356",
+    "categories": [
+     "Category:Government schemes in Chhattisgarh"
+    ]
+   },
+   {
+    "doc_id": "wiki-39881620",
+    "title": "Rajiv Yuva Kiranalu",
+    "url": "https://en.wikipedia.org/wiki/Rajiv_Yuva_Kiranalu",
+    "revision_id": 1388054623,
+    "revision_date": "2026-11-26T12:36:15Z",
+    "fetched_at": "2027-01-01T09:58:07+00:00",
+    "characters": 9062,
+    "sha256": "2d4a622a7edd4ef0b6e461157cd91186e2c97481a044c988c5ae4821cb7e29b6",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-70207116",
+    "title": "Rashtriya Barh Ayog",
+    "url": "https://en.wikipedia.org/wiki/Rashtriya_Barh_Ayog",
+    "revision_id": 1294038460,
+    "revision_date": "2025-06-05T05:37:43Z",
+    "fetched_at": "2027-01-01T10:02:02+00:00",
+    "characters": 1956,
+    "sha256": "49b71731f745e438872a889df4d0c819808549775a666535a204e7cf985d384e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-41815924",
+    "title": "Rashtriya Madhyamik Shiksha Abhiyan",
+    "url": "https://en.wikipedia.org/wiki/Rashtriya_Madhyamik_Shiksha_Abhiyan",
+    "revision_id": 1364717221,
+    "revision_date": "2026-07-18T03:09:59Z",
+    "fetched_at": "2027-01-01T09:58:19+00:00",
+    "characters": 8291,
+    "sha256": "1bcbeede38c5361e58a12687c022bd48107f693402e2fac232dc5591e1b28a91",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-31014942",
+    "title": "Rashtriya Swasthya Bima Yojana",
+    "url": "https://en.wikipedia.org/wiki/Rashtriya_Swasthya_Bima_Yojana",
+    "revision_id": 1387449995,
+    "revision_date": "2026-11-24T00:22:54Z",
+    "fetched_at": "2027-01-01T09:57:00+00:00",
+    "characters": 3364,
+    "sha256": "58f61fe2e42994aa10bf11b7483c019372d1a3faded990defdb7e53fd1ce747b",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-41815414",
+    "title": "Rashtriya Uchchatar Shiksha Abhiyan",
+    "url": "https://en.wikipedia.org/wiki/Rashtriya_Uchchatar_Shiksha_Abhiyan",
+    "revision_id": 1372753857,
+    "revision_date": "2026-09-02T03:22:58Z",
+    "fetched_at": "2027-01-01T09:58:18+00:00",
+    "characters": 5298,
+    "sha256": "176878c297e18e41042a365db14028232e52c85d42830e12310f92da51474542",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-42328287",
+    "title": "Ration card (India)",
+    "url": "https://en.wikipedia.org/wiki/Ration_card_(India)",
+    "revision_id": 1390678428,
+    "revision_date": "2026-12-10T12:40:00Z",
+    "fetched_at": "2027-01-01T09:58:21+00:00",
+    "characters": 13412,
+    "sha256": "da80818e262973626fd49d539fddce21c496358c9a1c00119b9bdee045c0f1da",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-35699892",
+    "title": "Remunerative Approach for Agriculture and Allied sector Rejuvenation",
+    "url": "https://en.wikipedia.org/wiki/Remunerative_Approach_for_Agriculture_and_Allied_sector_Rejuvenation",
+    "revision_id": 1367147320,
+    "revision_date": "2026-08-01T08:15:26Z",
+    "fetched_at": "2027-01-01T09:57:32+00:00",
+    "characters": 3681,
+    "sha256": "4344100039d617e506e98bf369c328a105c2013e08211d43aeeebb0f56d2b9c0",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56850666",
+    "title": "Rythu Bandhu scheme",
+    "url": "https://en.wikipedia.org/wiki/Rythu_Bandhu_scheme",
+    "revision_id": 1388060665,
+    "revision_date": "2026-11-26T12:58:29Z",
+    "fetched_at": "2027-01-01T10:00:30+00:00",
+    "characters": 3871,
+    "sha256": "19a9b7ad9819d9bd64c74c1e2dee092ac4a697876e8ec8c420b02580206953da",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-37475420",
+    "title": "Sabla (India)",
+    "url": "https://en.wikipedia.org/wiki/Sabla_(India)",
+    "revision_id": 1139593099,
+    "revision_date": "2023-02-15T22:35:07Z",
+    "fetched_at": "2027-01-01T09:57:37+00:00",
+    "characters": 1541,
+    "sha256": "9e04d8a24aebaab3b50e8a29ba044851b2dc09d72603505e1d0a47035433dd61",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56808939",
+    "title": "Samathuvapuram",
+    "url": "https://en.wikipedia.org/wiki/Samathuvapuram",
+    "revision_id": 1387750405,
+    "revision_date": "2026-11-25T08:10:26Z",
+    "fetched_at": "2027-01-01T10:00:28+00:00",
+    "characters": 2199,
+    "sha256": "e0f49a87ce593a8fc0cfd61f5540423c39d9898d298a4a621be6e06811f215bc",
+    "categories": [
+     "Category:Government welfare schemes in Tamil Nadu"
+    ]
+   },
+   {
+    "doc_id": "wiki-6914082",
+    "title": "Sampoorna Grameen Rozgar Yojana",
+    "url": "https://en.wikipedia.org/wiki/Sampoorna_Grameen_Rozgar_Yojana",
+    "revision_id": 1382600812,
+    "revision_date": "2026-10-29T12:17:25Z",
+    "fetched_at": "2027-01-01T09:56:16+00:00",
+    "characters": 6940,
+    "sha256": "2d1016a0caa47f82248872b9d3fb90c1fc789149bc9e9e39727d141d8afa95ca",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-44080361",
+    "title": "Sansad Adarsh Gram Yojana",
+    "url": "https://en.wikipedia.org/wiki/Sansad_Adarsh_Gram_Yojana",
+    "revision_id": 1387751701,
+    "revision_date": "2026-11-25T08:16:46Z",
+    "fetched_at": "2027-01-01T09:58:41+00:00",
+    "characters": 4455,
+    "sha256": "cfb07b6fd1d6d0038eba44f908ee7053e334d124871e1fdfff507ed8d4f70835",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-56054176",
+    "title": "Saubhagya scheme",
+    "url": "https://en.wikipedia.org/wiki/Saubhagya_scheme",
+    "revision_id": 1388064964,
+    "revision_date": "2026-11-26T13:13:07Z",
+    "fetched_at": "2027-01-01T10:00:20+00:00",
+    "characters": 1835,
+    "sha256": "b4cfd8ebff1482ac1e69cca4c51f462db3bb4143aa61a044d41e22dc43702d18",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-39741023",
+    "title": "SC, ST Sub-Plan (Andhra Pradesh)",
+    "url": "https://en.wikipedia.org/wiki/SC,_ST_Sub-Plan_(Andhra_Pradesh)",
+    "revision_id": 1387752905,
+    "revision_date": "2026-11-25T08:24:06Z",
+    "fetched_at": "2027-01-01T09:57:56+00:00",
+    "characters": 780,
+    "sha256": "28c256b226bc8de01f07acbf7296c17c6d6d5670135877ea48fbb24702243b38",
+    "categories": [
+     "Category:Government welfare schemes in Andhra Pradesh"
+    ]
+   },
+   {
+    "doc_id": "wiki-40964498",
+    "title": "Shaadi Bhagya scheme",
+    "url": "https://en.wikipedia.org/wiki/Shaadi_Bhagya_scheme",
+    "revision_id": 1387753533,
+    "revision_date": "2026-11-25T08:27:55Z",
+    "fetched_at": "2027-01-01T09:58:14+00:00",
+    "characters": 1103,
+    "sha256": "919217844986095715bde7b34edfbc945000baf0c482cc14e0f9ba9081b5ad8f",
+    "categories": [
+     "Category:Government schemes in Karnataka"
+    ]
+   },
+   {
+    "doc_id": "wiki-66494113",
+    "title": "Shramew Jayate Yojana",
+    "url": "https://en.wikipedia.org/wiki/Shramew_Jayate_Yojana",
+    "revision_id": 1388068715,
+    "revision_date": "2026-11-26T13:26:16Z",
+    "fetched_at": "2027-01-01T10:01:48+00:00",
+    "characters": 1414,
+    "sha256": "f61d9c27b7495f8e013f7487277bcd2aa52d9c7aac76ca7c0ff6a192abc417a8",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-48535552",
+    "title": "Skill India",
+    "url": "https://en.wikipedia.org/wiki/Skill_India",
+    "revision_id": 1392871005,
+    "revision_date": "2026-12-22T18:27:30Z",
+    "fetched_at": "2027-01-01T09:59:32+00:00",
+    "characters": 4854,
+    "sha256": "1b58f029a34862294f7965c70ca518eb903ffbd628158313586b240265b37104",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-47125810",
+    "title": "Smart Cities Mission",
+    "url": "https://en.wikipedia.org/wiki/Smart_Cities_Mission",
+    "revision_id": 1387756265,
+    "revision_date": "2026-11-25T08:45:08Z",
+    "fetched_at": "2027-01-01T09:59:19+00:00",
+    "characters": 5930,
+    "sha256": "7682611e038cdae1abbd3fe7897dd4d7af1a8583bf3e4b794df625d8e49344df",
+    "categories": [
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-14099632",
+    "title": "Social security in India",
+    "url": "https://en.wikipedia.org/wiki/Social_security_in_India",
+    "revision_id": 1388159793,
+    "revision_date": "2026-11-26T21:18:19Z",
+    "fetched_at": "2027-01-01T09:56:33+00:00",
+    "characters": 26931,
+    "sha256": "c68315d5b5f65998d3fd60bcce9a282478be3d99065a471fcd2d05485aa94d84",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Social security in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-45603023",
+    "title": "Soil Health Card Scheme",
+    "url": "https://en.wikipedia.org/wiki/Soil_Health_Card_Scheme",
+    "revision_id": 1388071350,
+    "revision_date": "2026-11-26T13:35:34Z",
+    "fetched_at": "2027-01-01T09:59:05+00:00",
+    "characters": 1924,
+    "sha256": "ffcc45a194c1d70c7535ae88ba0afb3047701efd044fe7af7af32ea19dc470c3",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-76909893",
+    "title": "Sovereign Gold Bond",
+    "url": "https://en.wikipedia.org/wiki/Sovereign_Gold_Bond",
+    "revision_id": 1388071973,
+    "revision_date": "2026-11-26T13:38:25Z",
+    "fetched_at": "2027-01-01T10:02:25+00:00",
+    "characters": 5135,
+    "sha256": "511f997b18ad36f661257ba7c166bdeda3fec7310db552b630f3d115170e7359",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-61587151",
+    "title": "Special Area Games Scheme",
+    "url": "https://en.wikipedia.org/wiki/Special_Area_Games_Scheme",
+    "revision_id": 1389107693,
+    "revision_date": "2026-12-01T21:36:01Z",
+    "fetched_at": "2027-01-01T10:01:07+00:00",
+    "characters": 7676,
+    "sha256": "12a3e888515da58f89324cc6ee737ec64afa4a41ac06d081d370f50924637503",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-50069953",
+    "title": "Stand-Up India",
+    "url": "https://en.wikipedia.org/wiki/Stand-Up_India",
+    "revision_id": 1388073395,
+    "revision_date": "2026-11-26T13:44:36Z",
+    "fetched_at": "2027-01-01T09:59:45+00:00",
+    "characters": 1391,
+    "sha256": "c6c9dcc3ef634d6af6c59d69a642a68208b4cf0c0e1e31c5b405db038fc8b289",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-80020271",
+    "title": "Startup India",
+    "url": "https://en.wikipedia.org/wiki/Startup_India",
+    "revision_id": 1381298191,
+    "revision_date": "2026-10-21T12:21:08Z",
+    "fetched_at": "2027-01-01T10:02:42+00:00",
+    "characters": 3373,
+    "sha256": "758e96a2c729d8965107dbe9069ac9dd89747421d6d3678208d0b8bbd3b08dea",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-5892435",
+    "title": "Subsidies in India",
+    "url": "https://en.wikipedia.org/wiki/Subsidies_in_India",
+    "revision_id": 1375649934,
+    "revision_date": "2026-09-19T03:43:14Z",
+    "fetched_at": "2027-01-01T09:56:14+00:00",
+    "characters": 28349,
+    "sha256": "86d79e1224ba1480d8d86bd30b6492dec226d01a0d1c8623bfb9819373cabe2e",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-45231744",
+    "title": "Sukanya Samriddhi Account",
+    "url": "https://en.wikipedia.org/wiki/Sukanya_Samriddhi_Account",
+    "revision_id": 1394231221,
+    "revision_date": "2026-12-31T14:12:49Z",
+    "fetched_at": "2027-01-01T09:59:01+00:00",
+    "characters": 8357,
+    "sha256": "0571e7078d28762ba2b75176d1983c5f1edd82a2aa6b802bc5313ccd07841de9",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-68533102",
+    "title": "Svamitva Yojana",
+    "url": "https://en.wikipedia.org/wiki/Svamitva_Yojana",
+    "revision_id": 1321010525,
+    "revision_date": "2025-11-08T02:34:36Z",
+    "fetched_at": "2027-01-01T10:01:52+00:00",
+    "characters": 1695,
+    "sha256": "00a93d0f4d336891de39be78a9d192d285c2823bce57a5b9cec2256c1b001a02",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-43881386",
+    "title": "Swachh Bharat Mission",
+    "url": "https://en.wikipedia.org/wiki/Swachh_Bharat_Mission",
+    "revision_id": 1393558903,
+    "revision_date": "2026-12-27T17:21:23Z",
+    "fetched_at": "2027-01-01T09:58:33+00:00",
+    "characters": 29745,
+    "sha256": "f684e0f4837731f03ba364bca5ffa8f426dd9445b4cde63a98b53944d0e4c853",
+    "categories": [
+     "Category:Government schemes in India",
+     "Category:Indian missions"
+    ]
+   },
+   {
+    "doc_id": "wiki-68050613",
+    "title": "Swami Atmanand English Medium School",
+    "url": "https://en.wikipedia.org/wiki/Swami_Atmanand_English_Medium_School",
+    "revision_id": 1388076071,
+    "revision_date": "2026-11-26T13:56:24Z",
+    "fetched_at": "2027-01-01T10:01:50+00:00",
+    "characters": 1018,
+    "sha256": "b95dc70d4947dbf1487543f47d427da1509e5b2394429ccd53700f81c556ddf8",
+    "categories": [
+     "Category:Government schemes in Chhattisgarh"
+    ]
+   },
+   {
+    "doc_id": "wiki-36737684",
+    "title": "Swarna Jayanti Shahari Rozgar Yojana",
+    "url": "https://en.wikipedia.org/wiki/Swarna_Jayanti_Shahari_Rozgar_Yojana",
+    "revision_id": 1283229763,
+    "revision_date": "2025-03-31T06:10:51Z",
+    "fetched_at": "2027-01-01T09:57:34+00:00",
+    "characters": 1285,
+    "sha256": "2e3e0368691fdb9613fd366a43aeb0447de1c2885396c991b2402a50c9003bc5",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-74977330",
+    "title": "Target Olympic Podium Scheme",
+    "url": "https://en.wikipedia.org/wiki/Target_Olympic_Podium_Scheme",
+    "revision_id": 1388077739,
+    "revision_date": "2026-11-26T14:03:25Z",
+    "fetched_at": "2027-01-01T10:02:18+00:00",
+    "characters": 717,
+    "sha256": "c0aade0debdb5142c6a8d886d4833f3bd98aebfba137bbbbbef83bbedcfb92f5",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-63232038",
+    "title": "Technical Education Quality Improvement Programme",
+    "url": "https://en.wikipedia.org/wiki/Technical_Education_Quality_Improvement_Programme",
+    "revision_id": 1387760997,
+    "revision_date": "2026-11-25T09:18:30Z",
+    "fetched_at": "2027-01-01T10:01:16+00:00",
+    "characters": 972,
+    "sha256": "45c2336f8dc2483f32cac2b1d7279634e8e254b7237c3cbe7c5dc44712a8d180",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-47694621",
+    "title": "Telangana Ku Haritha Hāram",
+    "url": "https://en.wikipedia.org/wiki/Telangana_Ku_Haritha_H%C4%81ram",
+    "revision_id": 1388162984,
+    "revision_date": "2026-11-26T21:34:28Z",
+    "fetched_at": "2027-01-01T09:59:27+00:00",
+    "characters": 8401,
+    "sha256": "d03d300f807486a0e9a45c6c311470894617dcd53d4b08c349b7349f16ea26f1",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-56873119",
+    "title": "Telangana Sheep Distribution scheme",
+    "url": "https://en.wikipedia.org/wiki/Telangana_Sheep_Distribution_scheme",
+    "revision_id": 1388163005,
+    "revision_date": "2026-11-26T21:34:35Z",
+    "fetched_at": "2027-01-01T10:00:33+00:00",
+    "characters": 1908,
+    "sha256": "73c1fa7df56e0a8d2ac5936506f5b5774c73ffaaae8986afa3068b30196823a1",
+    "categories": [
+     "Category:Government schemes in Telangana"
+    ]
+   },
+   {
+    "doc_id": "wiki-11645121",
+    "title": "Tobacco cessation clinics in India",
+    "url": "https://en.wikipedia.org/wiki/Tobacco_cessation_clinics_in_India",
+    "revision_id": 1389913676,
+    "revision_date": "2026-12-06T12:20:48Z",
+    "fetched_at": "2027-01-01T09:56:26+00:00",
+    "characters": 1372,
+    "sha256": "e6590bcb3ffc66e4b10829e532bf1722af2b84c4d97e7afdcc7ee6287bce970e",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-53651539",
+    "title": "UDAN",
+    "url": "https://en.wikipedia.org/wiki/UDAN",
+    "revision_id": 1393508164,
+    "revision_date": "2026-12-27T08:14:25Z",
+    "fetched_at": "2027-01-01T10:00:12+00:00",
+    "characters": 23625,
+    "sha256": "1251ddbb98b76a026323cfca1a86e27e54f2603d0dacca8b9d7b990cc3082d4b",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-48792988",
+    "title": "Ujjwal DISCOM Assurance Yojana",
+    "url": "https://en.wikipedia.org/wiki/Ujjwal_DISCOM_Assurance_Yojana",
+    "revision_id": 1360886390,
+    "revision_date": "2026-06-24T07:22:51Z",
+    "fetched_at": "2027-01-01T09:59:35+00:00",
+    "characters": 1436,
+    "sha256": "b727c65d6b7366fbb50bcfa996169f3ff73abf0669e626c275d9dd0a17d50eed",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-34564790",
+    "title": "Universal Immunisation Programme",
+    "url": "https://en.wikipedia.org/wiki/Universal_Immunisation_Programme",
+    "revision_id": 1393659686,
+    "revision_date": "2026-12-28T07:47:51Z",
+    "fetched_at": "2027-01-01T09:57:21+00:00",
+    "characters": 3138,
+    "sha256": "3b509b6d83e4059370b7f0a05fd17213dd5ec8123d2ac9fb432d6e6b119102d0",
+    "categories": [
+     "Category:Health programmes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-46863788",
+    "title": "Uzhavar Santhai",
+    "url": "https://en.wikipedia.org/wiki/Uzhavar_Santhai",
+    "revision_id": 1376896169,
+    "revision_date": "2026-09-26T21:13:48Z",
+    "fetched_at": "2027-01-01T09:59:17+00:00",
+    "characters": 927,
+    "sha256": "151a1a3f229ca5e6b14675e177176b9200a70ecf7bc5cf135ad14a520248a5a7",
+    "categories": [
+     "Category:Government welfare schemes in Tamil Nadu"
+    ]
+   },
+   {
+    "doc_id": "wiki-62933042",
+    "title": "Vajpayee Arogyasri Yojana",
+    "url": "https://en.wikipedia.org/wiki/Vajpayee_Arogyasri_Yojana",
+    "revision_id": 1388084518,
+    "revision_date": "2026-11-26T14:36:39Z",
+    "fetched_at": "2027-01-01T10:01:12+00:00",
+    "characters": 1159,
+    "sha256": "4c1702876bdbbe8e2afe0f2b5ddb5efa4623ce955b68f5dd30209a51b730f058",
+    "categories": [
+     "Category:Health programmes in India",
+     "Category:Government schemes in Karnataka"
+    ]
+   },
+   {
+    "doc_id": "wiki-39595000",
+    "title": "Welfare schemes for women in India",
+    "url": "https://en.wikipedia.org/wiki/Welfare_schemes_for_women_in_India",
+    "revision_id": 1365991841,
+    "revision_date": "2026-07-25T16:42:02Z",
+    "fetched_at": "2027-01-01T09:57:53+00:00",
+    "characters": 3357,
+    "sha256": "1ea72b0731b2deb6702b7c0cf1a4bbe02d2202ba1ae4942adea2a8b9aeff78c6",
+    "categories": [
+     "Category:Government schemes in India"
+    ]
+   },
+   {
+    "doc_id": "wiki-77528040",
+    "title": "West Bengal Centralised Admission Portal",
+    "url": "https://en.wikipedia.org/wiki/West_Bengal_Centralised_Admission_Portal",
+    "revision_id": 1385623795,
+    "revision_date": "2026-11-14T08:13:50Z",
+    "fetched_at": "2027-01-01T10:02:32+00:00",
+    "characters": 1444,
+    "sha256": "707e60a302ef875afcd932a6b51a73b49540ce69280b0209617842bcb1786ec9",
+    "categories": [
+     "Category:Government schemes in West Bengal"
+    ]
+   }
+  ]
+ }
+}

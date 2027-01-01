@@ -45,6 +45,7 @@ DROPPED_SECTIONS = {
 }
 
 HEADING = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$")
+FOOTNOTE_MARK = re.compile(r"\[\d+\]")  # [1]: Wikipedia's plain text leaves a few of them in
 
 
 # --- Cleaning -------------------------------------------------------------------------------------
@@ -65,7 +66,7 @@ def sections(text):
 def clean(extract):
     """Wikipedia's plain text without the sections above, without empty headings and odd spaces."""
     kept, dropped_level = [], None
-    for level, heading, lines in sections(tidy(extract)):
+    for level, heading, lines in sections(tidy(FOOTNOTE_MARK.sub("", extract))):
         if dropped_level is not None and level > dropped_level:
             continue  # a part of a dropped section
         dropped_level = level if heading.lower() in DROPPED_SECTIONS else None
@@ -200,8 +201,9 @@ licence. The MIT licence of this repository is for the code only.
 
 **What was changed.** The texts are Wikipedia's own plain text version, which has no tables, no info
 boxes, no pictures and no footnotes. From it these things were removed: the sections "See also",
-"References", "External links" and others of that kind, headings with no text under them, and
-characters that show nothing. Special spaces became normal spaces. No word was added or reworded.
+"References", "External links" and others of that kind, headings with no text under them, footnote
+marks such as [1], and characters that show nothing. Special spaces became normal spaces. No word
+was added or reworded.
 
 **When.** Fetched on {manifest["fetched_to"][:10]} (UTC) from Wikipedia's API. The articles may have
 changed since then. The link on each revision id opens the exact version that was used.
