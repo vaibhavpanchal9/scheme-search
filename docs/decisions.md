@@ -94,3 +94,42 @@ in `CLAUDE.md`.
 The local commits were rebuilt before the first push, into one commit for stage 0. Reason: the first
 version of the plan was in them. So entry (4), which speaks of three commits, describes commits that
 were never public. Nothing that was public has been changed.
+
+## 2027-01-01 (7): how the Wikipedia articles are fetched, cleaned and left out
+
+Written before the fetch. SPEC.md section 4.1 gives the rules. This entry says how the code reads them.
+
+**Which pages.** Articles in "Category:Government schemes in India" and in its subcategories, one
+level down. Only articles count: no templates, portals or talk pages. An article that is in several
+of these categories counts once.
+
+**How it asks** (`schemesearch/fetch_wikipedia.py`):
+
+- Only Wikipedia's own API. The User-Agent holds the full link to the author's GitHub profile.
+- One request at a time, and one second of rest after every answer. So there is never more than one
+  request per second.
+- After the answer 429 ("too many requests") it stops and waits: one minute, then two, then three, or
+  longer if Wikipedia says so. After five such answers in a row it gives up. The same holds when the
+  API says that its servers are behind. Any other error stops the script at once.
+- The text and the revision id of an article come in the same request. So they belong together.
+- Every raw answer stays in `cache/wikipedia/`, outside git. A change to the cleaning needs no second
+  fetch.
+- A run stops before it makes more than 400 requests.
+
+**What counts as text** (`schemesearch/corpus.py`). Wikipedia's own plain text version of the
+article. It has no tables and no info boxes. Reason: it needs no parser of our own for Wikipedia's
+page language, and every step after it can be explained. The price: facts that stand only in a table
+are missing. From this text we remove:
+
+- the sections "See also", "References", "Notes", "External links" and others of that kind. Reason:
+  "See also" is a list of other schemes' names, so an article would match a search for a different
+  scheme.
+- headings that have no text under them, because their table is gone.
+- characters that show nothing. Special spaces become normal spaces.
+
+**What is left out**, each page under the first rule that fits: redirects, titles that start with
+"List of", and articles with less than 500 characters. The characters are counted after the
+cleaning, because that is the text the search will see. The manifest counts and names them all.
+
+If the texts show that the cleaning must change, that is a new entry here, before the documents are
+frozen.

@@ -41,6 +41,14 @@ The virtual environment is `.venv`, with Python 3.12, the same version as CI.
 
 CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 
+```
+.venv/bin/python -m schemesearch.fetch_wikipedia list    # ask first: which pages are in the category
+.venv/bin/python -m schemesearch.fetch_wikipedia texts   # ask first: one request for each article
+.venv/bin/python -m schemesearch.corpus                  # cache/ -> data/, no network
+```
+
+Only `fetch_wikipedia.py` may use the network. A test holds that.
+
 ## Where things are
 
 - `schemesearch/`: the code.
@@ -54,5 +62,6 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main.
 
 ## What is done, and what waits
 
-- Stage 0 (setup): in work.
+- Stage 0 (setup): done on 1 January 2027, the first push was green.
+- Stage 1 (the Wikipedia articles, the pilot pages): in work.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
