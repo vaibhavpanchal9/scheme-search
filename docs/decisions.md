@@ -263,3 +263,41 @@ exactly three. It fits the Indian way (1,00,000) and the western way (100,000). 
 - A number such as "1,00,000" now counts as one word for the length of a passage. Before, it was three.
 
 Everything else in entry (11) stays.
+
+## 2027-01-01 (13): the model for meaning search, and how it is used
+
+Written before the code of stage 3. No vector of a real document is made before the documents are
+frozen in stage 1b.
+
+**The model** is `intfloat/multilingual-e5-small`, the first choice of SPEC.md section 6. The exact
+revision is pinned: `614241f622f53c4eeff9890bdc4f31cfecc418b3`. Read on its page before the download:
+
+- Licence: MIT. It is open to everyone, without an account.
+- Only the files that are needed are downloaded: the weights once, as `model.safetensors` (470.64 MB),
+  the tokenizer and the small settings files. The same weights in other formats are left out.
+- Vaibhav's conditions for the yes were the MIT licence and less than 2 GB in all.
+
+**The packages** are `torch` 2.16.0 and `sentence-transformers` 6.3.0, in a file of their own,
+`requirements-model.txt`. Only a machine that makes vectors needs them. CI does not install them, and
+no test in CI needs the model.
+
+**How a text becomes a vector:**
+
+- "query: " stands before each question and "passage: " before each passage. The model was trained with
+  these words, and its page asks for them in every language. An added title comes after the prefix.
+- Average pooling: the vector of a text is the average of the vectors of its tokens. A token is a
+  piece of a word. Then the vector is brought to length 1.
+- On the CPU. Reason: every computer has one, so anyone can repeat it.
+- The model reads at most 512 tokens. What is longer is cut off at the end. After the freeze, the
+  passages that are longer are counted for all four settings, and the numbers go into this log.
+
+**How vectors are compared:**
+
+- The score is the dot product. For vectors of length 1 it says how much they point the same way.
+- Scores are computed with 64-bit numbers and rounded to 6 decimals before the ranking. Reason: two
+  computers can differ in the last digits. With the rounding, the Mac and CI give the same order.
+- A document gets the score of its best passage, and ties go by doc_id, as in entry (11).
+
+**The saved vectors** go into `artifacts/`, with a list that holds the sha256 of each file, the sha256
+of the texts they were made from, the model and its revision. So nobody can mix up the vectors of one
+setting with the passages of another: the program refuses them.
