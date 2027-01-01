@@ -42,6 +42,10 @@ DROPPED_SECTIONS = {
     "external links",
     "notes and references",
     "references and notes",
+    # These three are lists of sources too. Each stands in one article only (log entry 10).
+    "additional reading",
+    "further consideration",
+    "published works",
 }
 
 HEADING = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$")

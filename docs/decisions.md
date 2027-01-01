@@ -167,3 +167,17 @@ texts do. Other words in square brackets stay, because they belong to the senten
 
 This was seen in the raw answers in the cache, before the documents were frozen and before any
 question was written. No second fetch was needed.
+
+## 2027-01-01 (10): three more headings that are only lists of sources
+
+Vaibhav found a list of sources that the cleaning had left in: "Additional reading" in the article
+"Kudumbashree". The look for such headings had been made when 181 of the 224 texts were fetched, and
+it was not repeated at the end. It is repeated now, on all of them. It looked at the names of the
+headings, and also at lines that look like a source. Two more were found: "Further consideration" in
+"Nikshay Poshan Yojana" and "Published works" in "Maharashtra Arthik Vikas Mahamandal".
+
+All three headings are dropped now. Each stands in one article only, so no other text changes. Lists
+of a scheme's own results stay, such as the books of the "National Translation Mission".
+
+The files in `data/` are built again from the same raw answers. The documents are not frozen yet, and
+no question is written yet.

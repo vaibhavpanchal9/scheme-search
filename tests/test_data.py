@@ -82,6 +82,8 @@ def test_the_texts_are_clean(articles):
     for a in articles:
         assert a["text"] == corpus.tidy(a["text"]), a["title"]
         assert "\n\n\n" not in a["text"] and "== " not in a["text"], a["title"]
+        headings = {block.split("\n")[0].lower() for block in a["text"].split("\n\n")}
+        assert not headings & corpus.DROPPED_SECTIONS, a["title"]
 
 
 def test_the_attribution_names_every_article_with_link_and_revision(manifest):

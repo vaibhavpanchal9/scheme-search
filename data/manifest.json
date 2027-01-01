@@ -2,8 +2,8 @@
  "wikipedia": {
   "file": {
    "path": "data/wiki.jsonl",
-   "bytes": 1081252,
-   "sha256": "b51d3c18057f64e703bac73c71f50835baeaabef4a7b6457a5ef909975d7fcda"
+   "bytes": 1079863,
+   "sha256": "e23b93302852ef2e892d54ae4dbbb790662b0c43966c382c19e12946a74cb6bd"
   },
   "category": "Category:Government schemes in India",
   "categories": [
@@ -1290,8 +1290,8 @@
     "revision_id": 1394013536,
     "revision_date": "2026-12-30T07:56:54Z",
     "fetched_at": "2027-01-01T10:01:56+00:00",
-    "characters": 10277,
-    "sha256": "c9ab2f2b1b8fc209966b912c38c231ca509c9ee9989ec90ec75937b7513835ab",
+    "characters": 9654,
+    "sha256": "f9c1563e48e51a8e08e2d023524ad1c839732b5daeb4aea7cc95133bc38faea5",
     "categories": [
      "Category:Government welfare schemes in Kerala"
     ]
@@ -1355,8 +1355,8 @@
     "revision_id": 1383287434,
     "revision_date": "2026-11-01T23:05:49Z",
     "fetched_at": "2027-01-01T10:00:45+00:00",
-    "characters": 1228,
-    "sha256": "d83558f5638bf3ac4dfc1f934df426fda2814c6ccca1587fb97dad0722385a4d",
+    "characters": 767,
+    "sha256": "284c3c3af70c16ad6a2de4fa018532da9516ecd5bcd06395374643a9a90f8dba",
     "categories": [
      "Category:Government schemes in Maharashtra"
     ]
@@ -1861,8 +1861,8 @@
     "revision_id": 1311586809,
     "revision_date": "2025-09-15T22:26:42Z",
     "fetched_at": "2027-01-01T10:01:39+00:00",
-    "characters": 1405,
-    "sha256": "391d5fce9a87e57638d5176e4339901185df0563b610dc0fe84662d7b72e9830",
+    "characters": 1129,
+    "sha256": "4ee6c955cf374e6bb52a60d6990c25ce188ce07c5d55891a708bf7f1b77e2de1",
     "categories": [
      "Category:Government schemes in India",
      "Category:Health programmes in India"
