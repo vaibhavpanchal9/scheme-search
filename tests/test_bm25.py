@@ -101,3 +101,15 @@ def test_it_agrees_with_the_slow_version_on_random_texts():
         question = " ".join(dice.choices(vocabulary, k=5))
         slow = {n: slow_bm25(texts, question, n) for n in range(60)}
         assert index.scores(question) == pytest.approx({n: s for n, s in slow.items() if s > 0})
+
+
+def test_a_true_tie_goes_by_doc_id_although_the_sums_differ_in_the_last_digit():
+    # "one" and "four" are equally rare, and "a" and "b" are equally long. So both score the same.
+    rest = ["four two five one", "two three five four", "two one five three", "three one", "four"]
+    rest += ["two three four five", "one"]
+    texts = [("a", "two three four"), ("b", "one two three")]
+    search = BM25([*texts, *((f"z{n}", text) for n, text in enumerate(rest))])
+    assert search.idf("one") == search.idf("four")
+    hits = search.rank("one two three four")
+    assert [hit.doc_id for hit in hits][:2] == ["a", "b"]
+    assert hits[0].score == hits[1].score

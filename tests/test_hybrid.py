@@ -21,3 +21,14 @@ def test_ties_go_by_doc_id():
 
 def test_a_document_that_only_one_method_ranks_gets_nothing_from_the_other():
     assert fuse([], ["x"]) == [("x", 1 / 61)]
+
+
+def test_a_true_tie_from_different_places_goes_by_doc_id():
+    # 1/63 + 1/140 and 1/84 + 1/90 are both exactly 29/1260. As floats they differ.
+    assert 1 / 63 + 1 / 140 != 1 / 84 + 1 / 90
+    for first, second in (("a", "b"), ("b", "a")):
+        one, two = [f"x{n}" for n in range(80)], [f"y{n}" for n in range(80)]
+        one[2], two[79] = first, first
+        one[23], two[29] = second, second
+        order = [doc_id for doc_id, _ in fuse(one, two)]
+        assert order.index("a") + 1 == order.index("b")

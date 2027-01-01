@@ -16,6 +16,7 @@ from schemesearch.text import words
 
 K1 = 1.2
 B = 0.75
+DECIMALS = 6  # so that equal scores are equal on every computer (log entry 18)
 
 
 class BM25:
@@ -45,7 +46,7 @@ class BM25:
                 slowed = K1 * (1 - B + B * self.lengths[number] / self.average)
                 gain = idf * tf * (K1 + 1) / (tf + slowed)
                 scores[number] = scores.get(number, 0.0) + gain
-        return scores
+        return {number: round(score, DECIMALS) for number, score in scores.items()}
 
     def rank(self, question):
         return rank(self.doc_ids, self.scores(question))
