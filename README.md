@@ -1,0 +1,143 @@
+# scheme-search
+
+scheme-search measures which kind of search finds the right Indian government scheme for a question in
+plain words.
+
+**Live page:** *not online yet. The link comes here.*
+
+This is a search test and not an official source. It is not connected to myScheme or to the Government
+of India.
+
+## What was found
+
+*Comes after the test.*
+
+## How it works
+
+**The documents.** There are 282: 215 articles of the English Wikipedia and 67 official pages of
+[myScheme](https://www.myscheme.gov.in/). A script fetched the articles through Wikipedia's API. The
+official pages were saved by hand, because the site's terms forbid bots.
+
+**The questions.** Vaibhav Panchal writes 100 questions, as a person asks who does not know the name of
+the scheme. Every third one is in Hinglish: Hindi in Latin letters, mixed with English. The first 30
+(*dev*) choose two settings, and the other 70 (*test*) are the exam.
+
+**The four methods.**
+
+1. **Title only.** Keyword search that reads nothing but the titles. It is the floor: it shows how far
+   names alone get.
+2. **Keyword search (BM25).** It looks for the words that a question shares with a document, and rare
+   words count more. It fails if a person uses other words than the document.
+3. **Meaning search.** A small language model turns each text into a list of numbers, and texts with a
+   similar meaning get similar numbers. So "money for a farmer" can match "income support". The model is
+   `intfloat/multilingual-e5-small`.
+4. **Both together (hybrid).** It merges the two rankings by their places. A document that stands high in
+   both comes out on top.
+
+**The score.** For each question we look for the first right document in the top 10. First place gives
+1 point, second place 1/2, third place 1/3, and no place in the top 10 gives 0. The average is called
+MRR@10, and it is the main number.
+
+## Why the numbers can be trusted
+
+Every decision stands in a [log](docs/decisions.md), with its date and its reason. An old entry is never
+changed. A correction is a new entry, such as [entry 12][e12].
+
+- **The rules were written before the results.** How the search and the measuring work is in
+  [entry 11][e11]. What is scored, and which sentences are allowed afterwards, is in [entry 17][e17].
+- **The documents were frozen before the first question.** [Entry 28][e28] names the sha256 of each file,
+  which is its fingerprint. A test fails if one of them changes.
+- **The test is scored once.** A guard refuses to start before the rules are committed, and it refuses a
+  second run ([entry 17][e17]).
+- **Every number has a range.** It shows how far the number could move with other questions. "A is better
+  than B" is written only if the 95% range of their difference does not include 0. Otherwise it says "this
+  test cannot tell them apart".
+- **CI computes every result again.** It does so on each push, from the saved vectors
+  ([entry 29][e29]), and compares each number with the saved one.
+
+What the tests hold, and how we know that they can fail, is in [docs/testing.md](docs/testing.md).
+
+## What is weak or missing
+
+- **Up to 6 of the 75 saved places.** The plan was to save the first 5 schemes of 15 categories. At 6
+  places the name of the file did not fit the scheme inside. So the saved page may not be the one that the
+  site showed there. No page was chosen by its content ([entry 22][e22]).
+- **The steps of a second way to apply.** 2 official pages offer both "Online" and "Offline". Only the
+  steps of the way that was open are in the text ([entry 15][e15]).
+- **Facts that stand only in tables.** Wikipedia's plain text has no tables and no info boxes. What an
+  article says only there cannot be found.
+- **Only 70 test questions.** Small differences between the methods cannot be seen. Three claims are made
+  from the same test, each with its own 95% range. So the chance that at least one of them is wrong is
+  higher than for a single claim.
+- **One person wrote all the questions.** Other people ask in other ways.
+- **No Hindi letters.** The questions are in English or Hinglish. The keyword search does not read Hindi
+  letters at all.
+- **No written answers.** The project finds documents. It writes no answer and gives no advice.
+- **A pair of documents can be missing.** If two documents describe the same scheme, both count as right.
+  One such pair was found by comparing names and openings. Nobody read all texts in full
+  ([entry 27][e27]).
+
+## How to run it
+
+You need Python 3.12. These commands are for macOS and Linux.
+
+```
+git clone https://github.com/vaibhavpanchal9/scheme-search.git
+cd scheme-search
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+
+.venv/bin/python -m pytest -q                       # the tests
+.venv/bin/python -m schemesearch.evaluate check     # compute every saved result again and compare
+.venv/bin/python -m schemesearch.cli "a question"   # the keyword search
+```
+
+**The page** needs Node 26. For now it shows made-up data, and it says so at the top.
+
+```
+npm --prefix web ci
+.venv/bin/python -m schemesearch.web_index check    # the index, and what Python finds
+npm --prefix web run check                          # lint, types, tests, the same as Python, build
+npm --prefix web run dev                            # open the page on this computer
+```
+
+**The vectors** are in `artifacts/`, so nobody has to make them again. Whoever wants to needs about
+1.6 GB on the disk. On another computer the last digits can differ.
+
+```
+.venv/bin/python -m pip install -r requirements-model.txt
+.venv/bin/python -m schemesearch.embed download     # the model, once
+.venv/bin/python -m schemesearch.embed passages     # writes the files in artifacts/ again
+```
+
+## Who did what
+
+| Who | What |
+|---|---|
+| Vaibhav Panchal | Decides what is built and approves the rules. Saves the official pages by hand. Writes every question. Confirms which documents belong to the same scheme. Approves every install, download and push. |
+| Claude, an AI by Anthropic | Helped to write the plan. Writes the code, the tests and the first draft of the documents, in Claude Code and under the rules of the plan. Reviews the report of each stage in a separate chat. |
+
+No AI writes or rewords a question. The plan is [SPEC.md](SPEC.md), and the rules for the questions are in
+[questions/GUIDE.md](questions/GUIDE.md).
+
+## Licences
+
+- **The code:** [MIT](LICENSE).
+- **The Wikipedia texts** in `data/wiki.jsonl`:
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were written by the contributors of
+  Wikipedia.
+- **The official texts** in `data/official.jsonl`: the source is myScheme. Its
+  [copyright policy](https://www.myscheme.gov.in/copyright-policy) allows to reproduce them accurately and
+  with the source named. They may have changed since they were saved.
+- **The model:** MIT. It is not in this repository.
+
+[data/ATTRIBUTION.md](data/ATTRIBUTION.md) names every article and every page, with link and date.
+
+[e11]: docs/decisions.md#2027-01-01-11-how-the-search-and-the-measuring-work-before-their-code
+[e12]: docs/decisions.md#2027-01-01-12-a-comma-inside-a-number-is-dropped-corrects-choice-1-of-entry-11
+[e15]: docs/decisions.md#2027-01-01-15-official-pages-with-online-and-offline
+[e17]: docs/decisions.md#2027-01-01-17-the-scoring-its-claims-and-the-guard-of-the-test
+[e22]: docs/decisions.md#2027-01-01-22-the-saved-pages-and-five-names-that-did-not-fit
+[e27]: docs/decisions.md#2027-01-01-27-the-pairs-are-decided-and-how-the-list-of-schemes-is-made
+[e28]: docs/decisions.md#2027-01-01-28-the-documents-are-frozen
+[e29]: docs/decisions.md#2027-01-01-29-the-vectors-of-the-passages-are-saved
