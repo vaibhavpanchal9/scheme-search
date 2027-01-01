@@ -40,6 +40,7 @@ The virtual environment is `.venv`, with Python 3.12, the same version as CI.
 ```
 
 CI (`.github/workflows/ci.yml`) runs these three on every push to main, and `evaluate check`.
+A second job does the same for `web/`, and checks the browser's search against Python.
 
 ```
 .venv/bin/python -m schemesearch.fetch_wikipedia list    # ask first: which pages are in the category
@@ -70,6 +71,13 @@ CI (`.github/workflows/ci.yml`) runs these three on every push to main, and `eva
 .venv/bin/python -m schemesearch.evaluate check             # compute results/ again, writes nothing
 ```
 
+```
+npm --prefix web ci                                         # ask first: the packages of web/
+.venv/bin/python -m schemesearch.web_index check            # the index, and what Python finds
+npm --prefix web run check                                  # lint, types, tests, the same as Python
+.venv/bin/python -m schemesearch.web_index build <setting>  # the page's index, after dev has chosen
+```
+
 `guard.py` refuses `dev` and `test` if the rules of log entry 17 are not met. Never go around it.
 
 Only `fetch_wikipedia.py` and `embed.py download` may use the network. A test holds that. No test may
@@ -89,6 +97,8 @@ need the model.
 - `cache/`: the raw answers of Wikipedia's API, and the model for meaning search. **Not in git.**
 - `artifacts/`: the saved vectors, with their sha256 (from stage 3).
 - `questions/`: the guide, and from stage 1b the order, the skips and the questions.
+- `web/`: the page. So far the keyword search in the browser and its check. `web/check/` is **not in
+  git**, and nobody opens it: it holds what a search finds in the real documents.
 - `results/`: written by `evaluate.py` only, never by hand.
 - `private/`: the author's own notes. **Not in git.**
 - `docs/decisions.md`: the log of decisions.
@@ -106,4 +116,6 @@ need the model.
   vectors wait for the freeze of stage 1b.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
+- Stage 4, first part: the keyword search in the browser and its check against Python are done on
+  1 January 2027, log entry (19). The page has no design and no text yet.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
