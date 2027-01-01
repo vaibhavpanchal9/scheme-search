@@ -7,7 +7,16 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["src/**", "scripts/**", "*.ts", "*.json", "!package-lock.json"]
+    "includes": [
+      "src/**",
+      "scripts/**",
+      "browser/**",
+      "*.ts",
+      "*.json",
+      "index.html",
+      "!package-lock.json",
+      "!browser/pictures"
+    ]
   },
   "formatter": {
     "enabled": true,
@@ -33,5 +42,17 @@
         "organizeImports": "on"
       }
     }
-  }
+  },
+  "overrides": [
+    {
+      "includes": ["src/parts/Results.tsx"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "noRedundantRoles": "off"
+          }
+        }
+      }
+    }
+  ]
 }

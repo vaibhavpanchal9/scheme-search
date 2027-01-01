@@ -64,3 +64,6 @@ jobs:
         run: python -m schemesearch.web_index check
       - name: the browser's search finds the same
         run: npm run agree
+      # The page with its made-up files. This shows that it can be built. Nothing is put online.
+      - name: build the page
+        run: npm run build:made-up

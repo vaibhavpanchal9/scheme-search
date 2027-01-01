@@ -2,10 +2,20 @@
 // index file that Python wrote (schemesearch/web_index.py). Here no logarithm is computed.
 import { words } from "./words.ts";
 
-export type Shown = { doc_id: string; title: string; url: string; source: string };
+/** What the page shows of a document. An article has a revision_id, an official page has saved_on. */
+export type Shown = {
+  doc_id: string;
+  title: string;
+  url: string;
+  source: string;
+  revision_id?: number;
+  saved_on?: string;
+};
 
 /** The index file. Passage n is the n-th entry of each list in `passages`. */
 export type IndexFile = {
+  /** Only the invented file has this mark. */
+  made_up?: boolean;
   setting: string;
   k1: number;
   b: number;

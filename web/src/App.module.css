@@ -1,0 +1,43 @@
+.page {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 5rem;
+}
+
+.madeUp {
+  max-width: none;
+  margin-bottom: 1rem;
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--tint);
+}
+
+.headline {
+  padding-top: 2.5rem;
+}
+
+.what {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.not {
+  margin-top: 0.75rem;
+  font-weight: 600;
+}
+
+@media (max-width: 40rem) {
+  .page {
+    padding: 1rem 1rem 3rem;
+  }
+
+  .headline {
+    padding-top: 1rem;
+  }
+
+  .what {
+    font-size: 1.125rem;
+  }
+}

@@ -1,0 +1,126 @@
+/* Plain and calm: white, large type, one dark blue (docs/decisions.md, 2027-01-01 (20)). */
+:root {
+  --ink: #1a1f2b;
+  --quiet: #4a5364;
+  --accent: #1b3a6b;
+  --tint: #e6edf7;
+  --line: #cbd3df;
+  --edge: #6b7688;
+  --prose: 42rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 112.5%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  line-height: 1.6;
+  accent-color: var(--accent);
+  caret-color: var(--accent);
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: 1.625rem;
+  letter-spacing: -0.01em;
+}
+
+h3 {
+  font-size: 1.1875rem;
+  line-height: 1.35;
+}
+
+p {
+  margin: 0;
+  max-width: var(--prose);
+  text-wrap: pretty;
+}
+
+ul,
+ol,
+dl,
+dd,
+blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #122a50;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 40rem) {
+  h1 {
+    font-size: 1.9375rem;
+  }
+
+  h2 {
+    font-size: 1.4375rem;
+  }
+}

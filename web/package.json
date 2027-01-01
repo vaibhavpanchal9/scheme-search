@@ -3,17 +3,22 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "description": "The page of scheme-search. So far only the keyword search and its check against Python.",
+  "description": "The page of scheme-search: the keyword search in the browser, the results and the questions of the test.",
   "engines": {
     "node": ">=26"
   },
   "scripts": {
+    "dev": "vite --mode made-up",
+    "build": "vite build",
+    "build:made-up": "vite build --mode made-up",
+    "preview": "vite preview",
     "lint": "biome check --error-on-warnings .",
     "format": "biome check --write .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "agree": "node scripts/agree.mjs",
-    "check": "npm run lint && npm run typecheck && npm run test && npm run agree"
+    "look": "node browser/look.mjs",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run agree && npm run build:made-up"
   },
   "dependencies": {
     "react": "19.3.1",
