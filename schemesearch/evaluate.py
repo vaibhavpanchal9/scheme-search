@@ -17,9 +17,9 @@ from decimal import ROUND_CEILING, ROUND_DOWN, ROUND_FLOOR, Decimal
 from schemesearch import dense, guard
 from schemesearch.bm25 import passage_search, title_search
 from schemesearch.bootstrap import DRAWS, SEED, interval, interval_of_difference
-from schemesearch.chunk import cut
+from schemesearch.chunk import SETTINGS, cut, name_of
 from schemesearch.corpus import load
-from schemesearch.embed import SETTINGS, for_passage, for_question, name_of
+from schemesearch.embed import for_passage, for_question
 from schemesearch.folders import Folders
 from schemesearch.hybrid import fuse
 from schemesearch.metrics import TOP, by_question, place

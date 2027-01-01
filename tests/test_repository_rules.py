@@ -7,8 +7,9 @@ import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# Folders that stay on the Mac: the saved official pages, personal notes, Wikipedia's raw answers.
-NEVER_IN_GIT = ("official_raw/", "private/", "cache/")
+# Folders that stay on the Mac: the saved official pages, personal notes, Wikipedia's raw answers,
+# and what Python finds for the check of the browser's search.
+NEVER_IN_GIT = ("official_raw/", "private/", "cache/", "web/check/")
 
 
 def test_gitignore_keeps_private_files_secrets_and_caches_out():

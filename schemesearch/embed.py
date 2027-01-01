@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 from schemesearch import guard
-from schemesearch.chunk import cut
+from schemesearch.chunk import SETTINGS, cut, name_of
 from schemesearch.corpus import load
 from schemesearch.dense import ARTIFACTS, save
 from schemesearch.folders import Folders
@@ -41,8 +41,6 @@ FILES = (  # the weights once, the tokenizer, and the small settings files
 MOST_TOKENS = 512
 BATCH = 32
 
-SETTINGS = [(limit, with_title) for limit in (150, 300) for with_title in (False, True)]
-
 
 def for_question(question):
     return f"query: {question}"
@@ -51,11 +49,6 @@ def for_question(question):
 def for_passage(passage):
     """If the setting adds the title, passage.searched begins with it: it follows the prefix."""
     return f"passage: {passage.searched}"
-
-
-def name_of(limit, with_title):
-    """The name of the saved vectors of one setting, for example passages_150_title."""
-    return f"passages_{limit}{'_title' if with_title else ''}"
 
 
 def download():

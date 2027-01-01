@@ -12,6 +12,9 @@ from schemesearch.text import words
 SENTENCE_END = re.compile(r"\n+|(?<=[.!?]) +(?=[A-Z])")
 PIECE = re.compile(r"\S+\s*")  # anything up to the next space, with the space
 
+# The four settings that dev chooses from: at most so many words, and the title added or not.
+SETTINGS = [(limit, with_title) for limit in (150, 300) for with_title in (False, True)]
+
 
 class Passage(NamedTuple):
     doc_id: str
@@ -56,3 +59,8 @@ def cut(documents, limit, with_title):
         for d in documents
         for text in passages(d["text"], limit)
     ]
+
+
+def name_of(limit, with_title):
+    """The name of the saved vectors of one setting, for example passages_150_title."""
+    return f"passages_{limit}{'_title' if with_title else ''}"
