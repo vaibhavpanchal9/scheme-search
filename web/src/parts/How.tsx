@@ -16,8 +16,15 @@ export function How() {
         Keyword search (BM25) looks for the same words. Meaning search compares the meaning, with the small language
         model multilingual-e5-small. Hybrid search merges the two lists.
       </p>
-      <p>The settings were chosen on other questions. The rules were written down first, and the test ran once.</p>
+      <p>
+        The settings were chosen on the dev questions. The rules were written down first, and the test ran once, on the
+        test questions.
+      </p>
+      <p>Vaibhav made the rules and wrote the questions, and Claude Code wrote the code.</p>
       <ul className={styles.links}>
+        <li>
+          <a href={`${REPOSITORY}/blob/main/README.md#what-is-weak-or-missing`}>What is weak or missing</a>
+        </li>
         <li>
           <a href={REPOSITORY}>The code, the data and the questions</a>
         </li>

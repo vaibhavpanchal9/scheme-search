@@ -1,7 +1,8 @@
-// The format of results/test.json, as schemesearch/evaluate.py writes it. Only what the page reads.
+// The format of the files in results/, as schemesearch/evaluate.py writes them. Only what the page reads.
 
 export const METHODS = ["title", "bm25", "meaning", "hybrid"] as const;
-export const MEASURES = ["recall@1", "recall@5", "recall@10", "mrr@10"] as const;
+/** The main number comes first. */
+export const MEASURES = ["mrr@10", "recall@1", "recall@5", "recall@10"] as const;
 export type Method = (typeof METHODS)[number];
 export type Measure = (typeof MEASURES)[number];
 
@@ -26,6 +27,9 @@ export type TestFile = {
   differences: { first: Method; second: Method; difference: Record<Measure, WithRange>; claim: string }[];
   by_question: Question[];
 };
+
+/** The result of dev with the chosen setting. Its averages are not shown: the setting was chosen on them. */
+export type DevFile = Pick<TestFile, "made_up" | "by_question">;
 
 export const NAMES: Record<Method, string> = {
   title: "Title-only search",

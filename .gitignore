@@ -29,6 +29,7 @@ web/dist/
 web/public/index.json
 web/check/
 web/public/test.json
+web/public/dev.json
 web/browser/pictures/
 
 # Editors and local settings

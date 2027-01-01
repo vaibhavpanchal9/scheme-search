@@ -1,36 +1,45 @@
 import { useId } from "react";
 import { range, three } from "../data/numbers.ts";
-import { MEASURES, METHODS, NAMES, type TestFile } from "../data/types.ts";
+import { MEASURES, METHODS, type Measure, NAMES, type TestFile } from "../data/types.ts";
 import type { Loaded } from "../data/useFile.ts";
+import { Chart } from "./Chart.tsx";
 import { Failed } from "./Failed.tsx";
 import styles from "./parts.module.css";
 
-const HEADS = { "recall@1": "Recall@1", "recall@5": "Recall@5", "recall@10": "Recall@10", "mrr@10": "MRR@10" };
+/** Plain words for each column, and the technical name below. */
+const HEADS: Record<Measure, [string, string]> = {
+  "mrr@10": ["MRR@10", "the main number"],
+  "recall@1": ["At place 1", "Recall@1"],
+  "recall@5": ["In the first 5", "Recall@5"],
+  "recall@10": ["In the first 10", "Recall@10"],
+};
 
-/** The results of the test. Who is better is said by the sentences of the file, and by nothing else here. */
+/** The numbers of the test. Who is better is said by the sentences above the search box, and not here. */
 export function Results({ test }: { test: Loaded<TestFile> }) {
   const id = useId();
   return (
-    <section className={styles.section} aria-labelledby={id}>
-      <h2 id={id}>The results of the test</h2>
-      {test.state === "loading" && <p className={styles.waiting}>Loading the results.</p>}
-      {test.state === "failed" && <Failed what="The results" again={test.again} />}
-      {test.state === "ready" && <Table test={test.data} />}
+    <section className={styles.section} id="numbers" aria-labelledby={id}>
+      <h2 id={id}>The numbers</h2>
+      {test.state === "loading" && <p className={styles.waiting}>Loading the numbers.</p>}
+      {test.state === "failed" && <Failed what="The numbers" again={test.again} />}
+      {test.state === "ready" && <Numbers test={test.data} />}
     </section>
   );
 }
 
-function Table({ test }: { test: TestFile }) {
+function Numbers({ test }: { test: TestFile }) {
   return (
     <>
       <p>
         {test.questions} questions, {test.documents} documents. For each question the right scheme is known.
       </p>
+      <Chart test={test} />
       {/* On a phone the rows become blocks. The roles are written out, because some browsers forget that it
           is a table when its parts are shown in another way. */}
       <table className={styles.table} role="table">
         <caption>
-          How often each search finds the right scheme. Below each value: its 95% range.
+          MRR@10, and the share of questions with the right scheme at place 1, in the first 5 and in the first 10. Below
+          each value: its 95% range.
           {test.made_up && " These numbers are invented."}
         </caption>
         <thead role="rowgroup">
@@ -40,7 +49,7 @@ function Table({ test }: { test: TestFile }) {
             </th>
             {MEASURES.map((measure) => (
               <th scope="col" role="columnheader" key={measure}>
-                {HEADS[measure]}
+                {HEADS[measure][0]} <span className={styles.technical}>{HEADS[measure][1]}</span>
               </th>
             ))}
           </tr>
@@ -56,7 +65,7 @@ function Table({ test }: { test: TestFile }) {
                 return (
                   <td role="cell" key={measure}>
                     <span className={styles.label} aria-hidden="true">
-                      {HEADS[measure]}
+                      {HEADS[measure][0]} <span className={styles.technical}>{HEADS[measure][1]}</span>
                     </span>
                     <span className={styles.value}>{three(value)}</span>{" "}
                     <span className={styles.range}>{range(low, high)}</span>
@@ -68,32 +77,28 @@ function Table({ test }: { test: TestFile }) {
         </tbody>
       </table>
       <dl className={styles.terms}>
-        <dt>Recall@5</dt>
-        <dd>The share of questions with the right scheme among the first 5 documents.</dd>
         <dt>MRR@10</dt>
         <dd>
-          The main number. A question counts 1 if the right scheme is at place 1, 1/2 at place 2, and so on to 1/10.
-          After that it counts 0. This is the average.
+          A question counts 1 if the right scheme is at place 1, 1/2 at place 2, and so on to 1/10. After that it counts
+          0. This is the average.
         </dd>
         <dt>BM25</dt>
         <dd>The keyword search, the one in the box above.</dd>
         <dt>Title-only search</dt>
         <dd>It reads the titles alone. It shows how far names alone get, and nothing is claimed about it.</dd>
       </dl>
-      <h3>What this test can say</h3>
+      <h3>What stands behind the three sentences at the top</h3>
       <p>
         One search is called better only if the 95% range of the difference in MRR@10 does not include 0. This rule was
-        fixed before the test.
+        fixed before the test. Whether two lines in the chart overlap decides nothing: every question went to all
+        searches, so the difference is measured question by question.
       </p>
-      <ul className={styles.claims}>
-        {test.differences.map(({ first, second, difference, claim }) => {
+      <ul className={styles.differences}>
+        {test.differences.map(({ first, second, difference }) => {
           const [value, low, high] = difference["mrr@10"];
           return (
             <li key={`${first} ${second}`}>
-              <strong>{claim}</strong>
-              <span>
-                {NAMES[first]} minus {NAMES[second]}: {three(value)} ({range(low, high)})
-              </span>
+              {NAMES[first]} minus {NAMES[second]}: {three(value)} ({range(low, high)})
             </li>
           );
         })}

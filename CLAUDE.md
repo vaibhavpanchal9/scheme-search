@@ -128,7 +128,7 @@ Checks that put faults into the code run with the network blocked.
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
   1 January 2027, log entry (19).
-- Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20) and
-  (21). It is not online. It still needs the real files, a check that no made-up file goes online, and
+- Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20), (21)
+  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. It still needs the real files, a check that no made-up file goes online, and
   the deploy.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

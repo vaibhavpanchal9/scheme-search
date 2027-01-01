@@ -1,4 +1,4 @@
-"""The made-up files of the page: web/made-up/index.json and test.json (log entry 20).
+"""The made-up files of the page: index.json, test.json and dev.json in web/made-up/ (log entry 20).
 
     python tests/made_up_page.py
 
@@ -193,6 +193,15 @@ The idea came from a teacher who first brought books to her pupils by bicycle.""
     },
 }
 
+# The questions of dev. In the real project they belong to other schemes than those of the test.
+DEV_QUESTIONS = (
+    ("grey-shawl", "my grandmother is 70 and has nothing to live on, is there money every month?"),
+    ("first-steps", "who gives food to toddlers in the village at lunch time"),
+    ("solar-pump", "khet me paani dene ke liye dhoop se chalne wali machine milegi kya?"),
+    ("lantern", "can my father learn to write his name after work"),
+    ("second-roof", "heavy rain broke the tiles of our house, will someone pay for new ones?"),
+)
+
 
 def files(root):
     """A project like the real one, in a folder of its own."""
@@ -215,20 +224,25 @@ def files(root):
             pairs.append((scheme, doc_id))
         language = "hinglish" if number % 3 == 0 else "en"
         questions.append((f"q{30 + number:03}", made_up["question"], language, scheme, ""))
+    dev = [
+        (f"q{number:03}", question, "hinglish" if number % 3 == 0 else "en", scheme, "")
+        for number, (scheme, question) in enumerate(DEV_QUESTIONS, start=1)
+    ]
     for name, rows in (("wiki.jsonl", articles), ("official.jsonl", pages)):
         text = "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows)
         (folders.data / name).write_text(text, encoding="utf-8")
     for path, columns, rows in (
         (folders.schemes, SCHEME_COLUMNS, pairs),
         (folders.part("test"), QUESTION_COLUMNS, questions),
+        (folders.part("dev"), QUESTION_COLUMNS, dev),
     ):
         text = "".join("\t".join(row) + "\n" for row in [columns, *rows])
         path.write_text(text, encoding="utf-8")
-    add_vectors(folders, dict((doc_id, scheme) for scheme, doc_id in pairs), questions)
+    add_vectors(folders, dict((doc_id, scheme) for scheme, doc_id in pairs), questions, dev)
     return folders
 
 
-def add_vectors(folders, scheme_of, questions):
+def add_vectors(folders, scheme_of, questions, dev):
     """Each scheme gets a random direction. Its passages and its question lie somewhere near it."""
     random = np.random.default_rng(SEED)
     meaning = {scheme: random.normal(size=NUMBERS) for scheme in SCHEMES}
@@ -241,18 +255,22 @@ def add_vectors(folders, scheme_of, questions):
     texts = [for_passage(p) for p in passages]
     vectors = [near(scheme_of[p.doc_id], 0.5) for p in passages]
     dense.save(name_of(*SETTING), texts, vectors, {}, folders.artifacts)
-    texts = [for_question(question) for _, question, *_ in questions]
-    vectors = [near(scheme, 1.1) for _, _, _, scheme, _ in questions]
-    dense.save("questions_test", texts, vectors, {}, folders.artifacts)
+    for part, rows in (("test", questions), ("dev", dev)):
+        texts = [for_question(question) for _, question, *_ in rows]
+        vectors = [near(scheme, 1.1) for _, _, _, scheme, _ in rows]
+        dense.save(f"questions_{part}", texts, vectors, {}, folders.artifacts)
 
 
 def make():
-    """The two files of the page, as the real scripts make them, with the mark that they are made up."""
+    """The files of the page, as the real scripts make them, with the mark that they are made up."""
     with tempfile.TemporaryDirectory() as folder:
         folders = files(Path(folder) / "project")
-        index = web_index.build(load(folders.data), *SETTING)
-        result = evaluate.evaluate(folders, "test", SETTING)
-    return {"index.json": {"made_up": True, **index}, "test.json": {"made_up": True, **result}}
+        contents = {
+            "index.json": web_index.build(load(folders.data), *SETTING),
+            "test.json": evaluate.evaluate(folders, "test", SETTING),
+            "dev.json": evaluate.evaluate(folders, "dev", SETTING),
+        }
+    return {name: {"made_up": True, **content} for name, content in contents.items()}
 
 
 if __name__ == "__main__":

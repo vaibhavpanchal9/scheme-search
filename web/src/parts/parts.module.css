@@ -38,6 +38,11 @@
   color: var(--quiet);
 }
 
+.waitingShort {
+  min-height: 11rem;
+  color: var(--quiet);
+}
+
 /* Buttons beside the main one. */
 .second {
   background: #fff;
@@ -73,7 +78,6 @@
   grid-template-columns: 1fr auto;
   gap: 0.5rem 0.75rem;
   width: 100%;
-  max-width: var(--prose);
 }
 
 .form label {
@@ -106,7 +110,6 @@
   display: grid;
   gap: 2rem;
   width: 100%;
-  max-width: var(--prose);
   margin-top: 0.5rem;
 }
 
@@ -127,7 +130,64 @@
   font-weight: 600;
 }
 
-/* The results. */
+/* The finding. */
+.claims {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* The chart. One colour for all methods. */
+.chart {
+  width: 100%;
+  margin: 0.5rem 0 1rem;
+}
+
+.chart figcaption {
+  max-width: var(--prose);
+  margin-bottom: 1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  align-items: center;
+}
+
+.track,
+.axis {
+  display: block;
+  width: 100%;
+  /* Whole pixels: else the grid lines have a small gap between two rows. */
+  height: 48px;
+  overflow: visible;
+}
+
+.axis {
+  height: 1.75rem;
+  fill: var(--quiet);
+  font-size: 0.9375rem;
+}
+
+.grid {
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.spread {
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+
+.dot {
+  fill: var(--accent);
+  stroke: #fff;
+  stroke-width: 2;
+}
+
+/* The table. */
 .table {
   width: 100%;
   border-collapse: collapse;
@@ -152,6 +212,13 @@
   border-bottom-color: var(--ink);
 }
 
+.technical {
+  display: block;
+  color: var(--quiet);
+  font-size: 0.9375rem;
+  font-weight: 400;
+}
+
 .label {
   display: none;
 }
@@ -170,25 +237,20 @@
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 0.5rem 1.5rem;
-  max-width: 50rem;
+}
+
+.terms dd {
+  max-width: var(--prose);
+  text-wrap: pretty;
 }
 
 .terms dt {
   font-weight: 600;
 }
 
-.claims {
+.differences {
   display: grid;
-  gap: 1rem;
-}
-
-.claims strong,
-.claims span {
-  display: block;
-}
-
-.claims span {
-  color: var(--quiet);
+  gap: 0.375rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -291,6 +353,25 @@
 
   .form {
     grid-template-columns: 1fr;
+  }
+
+  .claims {
+    gap: 0.75rem;
+    font-size: 1.1875rem;
+  }
+
+  /* The name of a method stands above its line. */
+  .row {
+    grid-template-columns: 1fr;
+    margin-top: 0.5rem;
+  }
+
+  .row:last-child {
+    margin-top: 0;
+  }
+
+  .track {
+    height: 36px;
   }
 
   .picker {

@@ -1,5 +1,6 @@
 .page {
-  max-width: 68rem;
+  /* One column of 880 pixels, and the space at its sides. */
+  max-width: calc(880px + 4rem);
   margin: 0 auto;
   padding: 1.5rem 2rem 5rem;
 }
@@ -17,8 +18,13 @@
   padding-top: 2.5rem;
 }
 
+.author {
+  margin-top: 0.5rem;
+  font-size: 1.125rem;
+}
+
 .what {
-  margin-top: 1rem;
+  margin-top: 1.25rem;
   font-size: 1.25rem;
   line-height: 1.5;
 }

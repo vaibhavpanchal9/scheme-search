@@ -55,8 +55,10 @@ async function open([width, height], beforeIndex) {
 }
 
 async function look(page, name) {
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.screenshot({ path: `${PICTURES}${name}-first-screen.png` });
   // One picture for each part: a browser cannot draw a picture as high as the whole page on a phone.
-  const parts = { top: page.locator("header"), search: 0, results: 1, questions: 2, how: 3 };
+  const parts = { top: page.locator("header"), finding: 0, search: 1, numbers: 2, questions: 3, how: 4 };
   for (const [part, where] of Object.entries(parts)) {
     const box = typeof where === "number" ? page.locator("main > section").nth(where) : where;
     const { y, height } = await box.boundingBox();
@@ -111,7 +113,7 @@ try {
       .getByRole("button", { name: /whole passage/ })
       .first()
       .click();
-    await page.getByRole("combobox").selectOption({ index: 6 });
+    await page.getByRole("combobox").selectOption({ index: 13 }); // a dev question
     await look(page, `${name}-2-after-a-search`);
     await page.context().close();
   }
@@ -119,16 +121,28 @@ try {
   // The keyboard alone.
   const page = await open(WIDTHS.desktop);
   await page.getByRole("combobox").waitFor();
-  await page.keyboard.press("Tab");
-  expect((await focus(page)).tag === "INPUT", "keyboard: the first Tab goes to the search box");
+  const first = [];
+  for (let n = 0; n < 3; n += 1) {
+    await page.keyboard.press("Tab");
+    first.push(await focus(page));
+  }
+  expect(
+    first.map(({ name, tag }) => (tag === "INPUT" ? tag : name)).join(", ") ===
+      "Vaibhav Panchal, See the numbers, INPUT",
+    "keyboard: Tab goes to the author, to the numbers, and then to the search box",
+  );
+  expect(
+    first.every(({ ring }) => ring),
+    "keyboard: these three show the focus",
+  );
   await page.keyboard.type("a free meal for small children");
   await page.keyboard.press("Enter");
   await page.locator("mark").first().waitFor();
   expect(true, "keyboard: Enter searches");
   const controls = await page.locator("a[href], button, input, select").count();
-  const reached = new Set(["INPUT 0"]);
+  const reached = new Set(["A 0", "A 1", "INPUT 2"]);
   const without = [];
-  for (let n = 1; n < controls; n += 1) {
+  for (let n = 3; n < controls; n += 1) {
     await page.keyboard.press("Tab");
     const at = await focus(page);
     reached.add(`${at.tag} ${n}`);
@@ -146,6 +160,18 @@ try {
   await page.getByRole("button", { name: "Next" }).focus();
   await page.keyboard.press("Enter");
   expect((await page.locator("blockquote").textContent()) !== before, "keyboard: Next shows another question");
+  await page.getByRole("link", { name: "See the numbers" }).focus();
+  await page.keyboard.press("Enter");
+  const top = await page.evaluate(() => document.querySelector("#numbers").getBoundingClientRect().top);
+  expect(Math.abs(top) < 5, "keyboard: See the numbers goes to the numbers");
+  const column = await page.evaluate(() => {
+    const { left, right } = document.querySelector("main").getBoundingClientRect();
+    return { width: right - left, left, right: document.documentElement.clientWidth - right };
+  });
+  expect(
+    Math.abs(column.width - 880) < 1 && Math.abs(column.left - column.right) < 1,
+    `one centred column: ${column.width} pixels`,
+  );
   await page.context().close();
 
   // The index is held back. The page must be there without it, and answer as soon as it comes.
