@@ -1,0 +1,96 @@
+# Decisions
+
+Every decision of this project, with its date and its reason. New entries go at the end.
+An old entry is never rewritten: a correction is a new entry that names the old one.
+
+## 2027-01-01 (1): the plan, the name, the licence of the code
+
+The plan is `SPEC.md`, written on 1 January 2027. The deadline is Sunday 3 January 2027, 23:59
+Indian time. The name stays `scheme-search`. The code is under the MIT licence. Name and licence
+are the defaults of SPEC.md, section 18.
+
+## 2027-01-01 (2): Python 3.12 on the Mac
+
+The Mac has three versions of Python: 3.15.2, 3.14.10 and 3.12.16. The virtual environment `.venv`
+uses 3.12.16.
+
+Reason: CI runs 3.12, so the Mac and CI run the same version and install the same packages.
+Python 3.12 is also old enough that the packages of stage 3 (the model) have ready builds for it.
+For 3.15 this was not checked.
+
+## 2027-01-01 (3): the packages
+
+Installed into `.venv` with Vaibhav's yes: `pytest` 9.2.0 (the tests), `ruff` 0.17.8 (the lint) and
+`numpy` 2.6.0 (the maths, needed from stage 2). The requirements files name these exact versions.
+
+Reason for exact versions: the Mac and CI must run the same code, also next month.
+
+Fetching and cleaning the documents use only Python's standard library. Reason: fewer packages to
+trust and to explain, and anyone can rebuild the documents with plain Python.
+
+`requirements.txt` holds what the search and the evaluation need to run. `requirements-dev.txt`
+adds what checks the code. The model's packages get their own file in stage 3, because CI does not
+need them: CI works from the saved vectors.
+
+## 2027-01-01 (4): the saved official pages stay out of git
+
+`official_raw/` is in `.gitignore`. The pages that Vaibhav saves by hand stay on his Mac.
+
+Reason: SPEC.md section 4.2 says that the repository holds only the text of an official page, its
+link and the date it was saved. A page saved as a single file holds the whole page, not only its
+text. Section 10 of SPEC.md listed the saved pages as part of the repository. That was a mistake,
+and it is corrected there today.
+
+What follows from it:
+
+- The manifest keeps the sha256 of each saved page. So the text in the repository can be tied to
+  one exact saved file, by anyone who has that file.
+- No test may need the saved pages. The parser is tested on a small made-up page in `tests/`.
+- Two tests hold the rule: `official_raw/` stays in `.gitignore`, and git tracks no file in it.
+
+When this rule arrived, three commits existed and nothing was pushed. None of them holds a saved
+page: `git log --all -- official_raw` printed nothing, and the folder was still empty.
+
+## 2027-01-01 (5): PyTorch fits this Mac and Python 3.12
+
+Stage 3 needs PyTorch. Checked today, before anything of it is installed:
+
+- The Mac: Apple M4 (arm64), 10 cores, 16 GB of memory, macOS 27.3.1, 36 GiB of disk free.
+- `pip index versions torch`, run in `.venv`, names 2.16.0 as the newest version that pip accepts
+  for this Mac and Python 3.12.
+- PyPI's file for it is `torch-2.16.0-cp312-cp312-macosx_14_0_arm64.whl`, 125.0 MB. It asks for
+  Python 3.11 or newer and macOS 14 or newer.
+
+So the choice of entry (2) stands: Python 3.12, the same as CI. Nothing of PyTorch is downloaded
+yet. That waits for Vaibhav's yes in stage 3.
+
+## 2027-01-01 (6): the public plan, and three changed rules
+
+`SPEC.md` is now the public version of the plan. It leaves out the timetable by the hour and
+personal notes. The longer first version stays on the author's Mac, in `private/`, outside git.
+`SPEC.md` is the plan: where the two differ, `SPEC.md` wins.
+
+The two versions were compared line by line. Three rules changed, on purpose. This was before the
+documents were fetched and before any question was written:
+
+1. **Section 5, the words of a title.** Before: a question that uses any word of its scheme's title
+   is reworded. Now: an ordinary word may stay, such as "pension", "farmer" or "loan". Names, short
+   forms and 4 words in a row are still reworded. Reason: people use these ordinary words. A full
+   ban would take away what keyword search works with, and so it would favour meaning search.
+2. **Section 7, point 3, the default method of the live page.** Before: the best method on dev. Now:
+   the best method on dev only if the page can run every method (Tier 2). Reason: the static page
+   runs keyword search only. It cannot offer a method that it does not have, and it says so.
+3. **Section 9, rule 6, who may read the test questions.** Before: no script reads them before the
+   log entry of section 7. Now: the wording check may read them, and no search may run on them.
+   Reason: section 5 needs that check before the freeze, so the two sections contradicted each
+   other. The check compares words and runs no search. The proof in section 8 follows from this:
+   until the test is scored, the comparison of the browser's search with Python's uses the 30 dev
+   questions only.
+
+No other rule is lost. One step of the first version is not in `SPEC.md`: Vaibhav sees a picture of
+the page before it goes online. It is a step of the work and no rule of the measuring, so it is kept
+in `CLAUDE.md`.
+
+The local commits were rebuilt before the first push, into one commit for stage 0. Reason: the first
+version of the plan was in them. So entry (4), which speaks of three commits, describes commits that
+were never public. Nothing that was public has been changed.

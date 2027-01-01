@@ -1,0 +1,3 @@
+# What the search and the evaluation need to run. Exact versions, so that the Mac and CI agree.
+# Fetching and cleaning the documents need nothing from here: they use Python's standard library.
+numpy==2.6.0

@@ -1,0 +1,58 @@
+# scheme-search: rules for Claude Code
+
+**What this is.** A test of three ways to search Indian government scheme documents: keyword search
+(BM25), meaning search (embeddings), and both together. The measuring is the product.
+
+**The plan is `SPEC.md`.** Read it before any work. Deadline: Sunday 3 January 2027, 23:59 Indian time.
+The folder `private/` holds the author's timetable and notes. It is not in git, and it is not the
+plan: where the two differ, `SPEC.md` wins. Nothing from it goes into a file or a commit message.
+
+## The rules (SPEC.md, section 9)
+
+1. **Ask before** any install, any download, any push, and anything that deletes. Commits inside a
+   stage are allowed by the message that starts the stage.
+2. **Never open myscheme.gov.in.** No script, no browser tool, no fetch. Its terms of use forbid
+   bots. Vaibhav saves those pages by hand into `official_raw/`. Reading the saved files is fine.
+3. **No secret is needed** for the core. If Tier 2 needs a token, it lives only in the host's
+   settings or in GitHub's secrets. Never read, print or commit a `.env` file.
+4. **Rules before results.** A decision goes into `docs/decisions.md` and is committed before the
+   thing it decides. An old entry is never rewritten. A correction is a new entry.
+5. **Numbers only from files.** Every number in the README and on the page comes from `results/`,
+   written by a script. A test holds them to the files.
+6. **No search runs on the test questions** (`questions/test.tsv`) before the log entry of SPEC.md
+   section 7, and they are scored once. Before that entry only the wording check of SPEC.md section 5
+   reads them. It compares words and runs no search.
+7. **Fast and small.** One stage at a time. Stop at its "done when". Reports of at most 15 lines.
+   Plain searches, no background readers.
+8. **Simple language** in every document. Short sentences.
+9. **Nothing is claimed that is not built.** What is missing is named in the README.
+
+One more step, for stage 7: Vaibhav sees a picture of the live page before it goes online.
+
+## How to run things
+
+The virtual environment is `.venv`, with Python 3.12, the same version as CI.
+
+```
+.venv/bin/python -m pytest -q              # the tests
+.venv/bin/python -m ruff check .           # lint: mistakes, unused names, import order
+.venv/bin/python -m ruff format --check .  # the layout of the code
+```
+
+CI (`.github/workflows/ci.yml`) runs these three on every push to main.
+
+## Where things are
+
+- `schemesearch/`: the code.
+- `tests/`: the tests.
+- `data/`: the frozen documents, with manifest and attribution.
+- `official_raw/`: the official pages, as Vaibhav saved them. **Not in git.** The manifest keeps the
+  sha256 of each. No test may need them: the parser is tested on a small made-up page.
+- `cache/`: the raw answers of Wikipedia's API. **Not in git.**
+- `private/`: the author's own notes. **Not in git.**
+- `docs/decisions.md`: the log of decisions.
+
+## What is done, and what waits
+
+- Stage 0 (setup): in work.
+- Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

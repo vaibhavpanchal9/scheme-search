@@ -1,0 +1,33 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Secrets. The project needs none, and none may ever be committed.
+.env
+.env.*
+
+# The author's timetable and personal notes. They stay on the Mac. The plan is SPEC.md.
+private/
+
+# The official pages, as saved by hand. They stay on the Mac. The repository holds only their text,
+# their link, their date and their sha256 (SPEC.md section 4.2; docs/decisions.md, 2027-01-01 (4)).
+official_raw/
+
+# The raw answers of Wikipedia's API. Kept on the Mac so that a change to the cleaning needs no
+# second fetch.
+cache/
+
+# macOS
+.DS_Store
+
+# The web page (stage 7)
+node_modules/
+web/dist/
+
+# Editors and local settings
+.idea/
+.vscode/
+.claude/settings.local.json

@@ -1,0 +1,13 @@
+# Settings for the tools. The packages themselves are in requirements.txt and requirements-dev.txt.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]          # so that the tests can import the package schemesearch
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+# E, W: style.  F: mistakes such as unused or undefined names.  I: order of imports.  B: likely bugs.
+select = ["E", "W", "F", "I", "B"]

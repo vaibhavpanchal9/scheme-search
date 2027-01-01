@@ -1,0 +1,4 @@
+# What is needed to check the code: the tests and the lint. CI installs this file.
+-r requirements.txt
+pytest==9.2.0
+ruff==0.17.8
