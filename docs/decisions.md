@@ -321,3 +321,97 @@ Checked with the real model, on a few made-up sentences and with the network blo
 
 This check is no result of the project. No real document and no question of Vaibhav was used, and
 nothing was chosen by it.
+
+## 2027-01-01 (15): official pages with "Online" and "Offline"
+
+Some official pages offer two ways to apply, "Online" and "Offline". Chrome saves only the one that is
+open. Vaibhav decided: such a page is saved once, as it opens. So the other way to apply is missing in
+our text, and the README will say so. Who can apply and what they get is complete.
+
+## 2027-01-01 (16): the tool for writing the questions
+
+Written before its code. The tool is `python -m schemesearch.write_questions`. Vaibhav writes every
+question. The tool shows, asks, checks and saves. It writes no question and proposes no words.
+
+**What it does**
+
+1. It goes down `questions/order.md` and shows the next scheme: title, link and about 250 words of
+   text, and more if asked.
+2. A scheme can be skipped with a short reason. Skips go into `questions/skipped.tsv`.
+3. Before the question is typed, the screen is cleared. Title and text are hidden while Vaibhav
+   writes, so that he does not copy words. He can look again, and then they are hidden again. Every
+   third question is in Hinglish: numbers 3, 6, 9 and so on.
+4. The question is checked at once. Flagged are 4 words in a row from the scheme's documents, and
+   words of the title. Small words such as "of", "for" and "the" are not flagged.
+5. It saves after every question. Questions 1 to 30 go into `dev.tsv`, 31 to 100 into `test.tsv`.
+6. It runs no search and shows no search result. A test holds that it does not even load the search.
+
+**In detail**
+
+- If a scheme has an official page and an article, the official page is shown first, because it says
+  first what is given and to whom. The check reads all documents of the scheme.
+- A word is a word of entries (11) and (12), so "6000" in a question and "6,000" in a document are the
+  same. The list of small words is in `schemesearch/questions.py`. Single letters count as small.
+- 4 copied words in a row must be reworded: the tool does not save them. Only if all four are small
+  words they are not flagged. A word of the title can be kept if it is an ordinary word. A name or a
+  short form may not be kept. The tool cannot tell these apart, so that is Vaibhav's decision.
+- The column `note` holds "kept: ..." with the kept words, and "reworded" if an earlier version was
+  flagged. So the log can later say how many questions were flagged and how many kept a word.
+- The column `lang` is `en` or `hinglish`. A question with Hindi letters is not saved.
+- The tool reads `test.tsv` to go on where it stopped. This is part of the wording check that SPEC.md
+  section 9, rule 6 allows. It compares words and runs no search.
+
+**The files it needs** come with stage 1b. `data/schemes.tsv` has one line for each document, with the
+columns `scheme_id` and `doc_id`. In `questions/order.md` each scheme is a line such as
+"1. `scheme-id` Title".
+
+## 2027-01-01 (17): the scoring, its claims, and the guard of the test
+
+Written before its code, and before any question exists. The program is `schemesearch/evaluate.py`.
+
+**What is scored.** Four methods: title-only search, BM25, meaning search, hybrid. For each question
+and method the file holds the top 10 and the place of the first right document. A right document is
+any document of the question's scheme. Then come the averages of Recall@1, @5, @10 and MRR@10, each
+with its range.
+
+**Claims** are made for three pairs only: meaning search against BM25, hybrid against BM25, and hybrid
+against meaning search.
+
+- A claim is read from the 95% range of the difference in MRR@10 on the test. If the range does not
+  include 0, it says "A is better than B". Otherwise it says "this test cannot tell them apart".
+- Title-only search is a floor. It is shown, and nothing is claimed about it.
+- On dev the three differences are shown with their ranges, and no claim is made.
+- Three claims are made from one test, each with its own 95% range. So the chance that at least one of
+  them is wrong is higher than for a single claim. The README will say this.
+
+**The views** show numbers with ranges. No differences and no claims are made from them.
+
+- By source: "Wikipedia alone" and "official pages alone". The collection then holds only the
+  documents of that source, the searches are built again for it, and only the questions count that
+  have a right document there.
+- By language: the English and the Hinglish questions, each searched in the whole collection.
+- Where the first right document comes from: for each method the share of questions where it is an
+  article, an official page, or not in the top 10.
+
+**On dev** all four settings are scored, one file for each: `results/dev_passages_150.json` and so on.
+`results/dev_choice.json` holds the choice by the rule of entry (11), choice 7. Dev is scored only if
+the sha256 of `dev.tsv` stands in the committed log. So the questions are frozen first.
+
+**The guard of the test.** `evaluate.py test` runs only if all of this is true:
+
+1. The committed version of this log has an entry with "before the test is scored" in its heading.
+   That is the entry of SPEC.md section 7.
+2. This entry names the sha256 of `questions/test.tsv` as the file is now.
+3. This entry names the chosen setting, in the form "chosen setting: `passages_150`", and it is the
+   one in `results/dev_choice.json`.
+4. `results/test.json` does not exist, and no earlier commit has it either. So deleting the file does
+   not open the test again.
+
+The same guard stands before the step that makes the vectors of the test questions.
+
+**Repeating a result is not a second run.** `evaluate.py check` computes every result file again, with
+the settings that stand in it, and says whether each number is the same. It writes nothing and accepts
+no other setting. CI uses it, and anyone who wants to check the numbers.
+
+**Numbers.** The files hold 6 decimals, and claims and choices are read from these. The tables show 3
+decimals. A value is cut off there and not rounded up, and a range is only ever made wider.
