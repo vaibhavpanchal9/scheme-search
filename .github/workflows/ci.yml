@@ -30,3 +30,5 @@ jobs:
         run: python -m ruff format --check .
       - name: tests
         run: python -m pytest -q
+      - name: results (compute every saved number again and compare)
+        run: python -m schemesearch.evaluate check

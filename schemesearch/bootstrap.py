@@ -5,6 +5,8 @@ We have 70 test questions, not all the questions that people could ask. So we dr
 the average moves. The range holds the middle 95% of these averages.
 """
 
+from functools import lru_cache
+
 import numpy as np
 
 DRAWS = 10_000
@@ -12,9 +14,12 @@ SEED = 20270101
 EDGES = (2.5, 97.5)
 
 
+@lru_cache
 def draws(questions):
     """10,000 rows of question numbers. The fixed seed gives every method the same rows."""
-    return np.random.default_rng(SEED).integers(0, questions, size=(DRAWS, questions))
+    rows = np.random.default_rng(SEED).integers(0, questions, size=(DRAWS, questions))
+    rows.flags.writeable = False  # kept for the next method, so nobody may change it
+    return rows
 
 
 def interval(values, rows=None):
