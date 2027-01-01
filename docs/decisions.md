@@ -133,3 +133,27 @@ cleaning, because that is the text the search will see. The manifest counts and 
 
 If the texts show that the cleaning must change, that is a new entry here, before the documents are
 frozen.
+
+## 2027-01-01 (8): the official pages can be read, and how
+
+Vaibhav saved three pilot pages by hand in Chrome as "Webpage, Single File" (.mhtml): one each from
+agriculture, education and health. All three can be read, so this way of saving stays.
+
+**How they are read** (`schemesearch/parse_official.py`). The page gives each part of a scheme its
+own id. We keep seven parts: details, benefits, eligibility, exclusions, application process,
+documents required, and the questions with their answers. None of the three pilot pages has the part
+"exclusions". That name is a guess, so an unknown part with a heading is reported and not lost in
+silence. We leave out the list of links, the site's menus and its small windows. Nothing is
+reworded.
+
+**The check.** A second reading, written in a different way, cut the same parts out of the page code
+and compared them letter by letter, without spaces. All 18 parts of the three pages were the same.
+
+**Which pages, in detail.** The first 5 schemes of each category, in the site's own order, without a
+filter. A scheme that is already saved under another category is not saved again, and no sixth one
+takes its place. Reason: so the site's order decides, and nobody's taste. If a page is saved twice,
+it counts once, by its address.
+
+**The file name** is `category_position_short-name.mhtml`. Category and position must be there. The
+short name is for the eye, so capitals and brackets in it are fine. The guide for saving is
+`docs/saving_official_pages.md`.

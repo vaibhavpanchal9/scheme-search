@@ -9,7 +9,6 @@ It never uses the network. The same cache always gives the same three files.
 import json
 import re
 import sys
-import unicodedata
 from pathlib import Path
 
 from schemesearch.fetch_wikipedia import (
@@ -22,6 +21,7 @@ from schemesearch.fetch_wikipedia import (
     sha256,
     text_question,
 )
+from schemesearch.text import tidy
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 MIN_CHARACTERS = 500
@@ -45,8 +45,6 @@ DROPPED_SECTIONS = {
 }
 
 HEADING = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$")
-INVISIBLE = re.compile("[\u00ad\u200b\u200e\u200f\u2060\ufeff]")  # characters that show nothing
-SPACES = re.compile(r"[^\S\n]+")  # any run of spaces, also the special ones, but not a new line
 
 
 # --- Cleaning -------------------------------------------------------------------------------------
@@ -66,11 +64,8 @@ def sections(text):
 
 def clean(extract):
     """Wikipedia's plain text without the sections above, without empty headings and odd spaces."""
-    text = unicodedata.normalize("NFC", extract)
-    text = SPACES.sub(" ", INVISIBLE.sub("", text))
-
     kept, dropped_level = [], None
-    for level, heading, lines in sections(text):
+    for level, heading, lines in sections(tidy(extract)):
         if dropped_level is not None and level > dropped_level:
             continue  # a part of a dropped section
         dropped_level = level if heading.lower() in DROPPED_SECTIONS else None
