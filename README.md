@@ -1,5 +1,7 @@
 # scheme-search
 
+**In work until Sunday 3 January 2027. The test has not run yet, so some sentences describe the plan.**
+
 scheme-search measures which kind of search finds the right Indian government scheme for a question in
 plain words.
 

@@ -86,6 +86,8 @@ npm --prefix web run look                                   # pictures and check
 Only `fetch_wikipedia.py` and `embed.py download` may use the network. A test holds that. No test may
 need the model.
 
+Checks that put faults into the code run with the network blocked.
+
 ```
 .venv/bin/python -m schemesearch.parse_official          # check the saved pages, no network
 .venv/bin/python -m schemesearch.official                # official_raw/ -> data/, after corpus
