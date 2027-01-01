@@ -476,3 +476,46 @@ the words of entries (11) and (12), BM25, the best passage of each document, tie
   reads it, because no search result may be seen before the questions are frozen.
 
 The check of SPEC.md section 8 with the real questions comes later, when they are frozen.
+
+## 2027-01-01 (20): the first version of the page, with made-up data
+
+Written before its code. The page is built now and filled later. It is not put online yet.
+
+**The data.** The page reads two files: `index.json` (entry 19) and `test.json`, which is
+`results/test.json` as `evaluate.py` writes it. The questions, the places and the claims stand in
+`test.json`.
+
+- For now both files are made up. `tests/made_up_page.py` invents schemes, documents, questions and
+  vectors, and sends them through the real scripts. So the format is the real one. A test makes the
+  files again and compares them with the ones in `web/made-up/`.
+- Both made-up files hold `"made_up": true`. Then the page says at the top and at the table that
+  everything is invented. The real scripts never write this mark. Later only the files are swapped.
+- Each document in the index also gets what its source line needs: `revision_id` for a Wikipedia
+  article, `saved_on` for an official page (the date as 2027-01-01).
+
+**What the page says about the test.**
+
+- The table shows the four methods in a fixed order, each number with its 95% range. Values are cut off
+  after 3 decimals and ranges are only made wider, as in entry (17).
+- The best number is not marked, by bold type or colour. That would be a claim.
+- The only sentences about who is better are the three claims in `test.json`. The page writes none.
+- It says that the search box runs the keyword search only, and that nothing typed is sent anywhere.
+
+**The search box.**
+
+- It shows 5 documents, and 5 more on request. For each: title, source, link, the best passage, and the
+  licence or the saving date. Official pages also say "it may have changed".
+- The passage is shown as a piece of about 45 words, where most of the question's words are, letter for
+  letter. A button shows the whole passage.
+- The question's words are marked, but not small words such as "for" and "the". These count in the search
+  too, and marking them would only make the text hard to read.
+- The index is fetched after the page is drawn. Whoever asks before it is there gets the answer as soon
+  as it is.
+
+**The look.** White, large type, one accent colour: a dark blue, `#1b3a6b`. No green, no emblem, no flag
+colours, so that nobody takes the page for myScheme or another official site. The typeface is the one
+of the visitor's system, so no font is loaded. Nothing moves.
+
+**The checks.** Vitest tests the parts with the made-up files, and CI builds the page. On the Mac, a
+script opens the built page in the installed Chrome at 360 and 1280 pixels. It takes pictures, looks
+for faults with axe, and uses the page with the keyboard alone.
