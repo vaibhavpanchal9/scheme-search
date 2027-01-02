@@ -152,7 +152,10 @@ Checks that put faults into the code run with the network blocked.
   It reads three files: `index.json`, `test.json` and `dev.json`. The two facts that stand in none of them
   are in `web/src/data/exam.ts`, and a test compares them with the log. The way
   of the real files, the last check and the workflow `page.yml`: log entry (36).
-- **The page is online** since 2 January 2027, log entry (42): https://vaibhavpanchal9.github.io/scheme-search/
+- Stage 6: "Where each method loses" is in the README since 2 January 2027. `test_readme.py` computes its
+  numbers, places and shared words again.
+- **The page is online** since 2 January 2027, log entries (42) and (43):
+  https://vaibhavpanchal9.github.io/scheme-search/
   A push does not change it. Only the workflow `page.yml` does, started by hand, with a yes.
 - After the test: the analysis and the README's numbers are written from the result, log entries (35), (36).
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

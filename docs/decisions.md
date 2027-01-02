@@ -1015,3 +1015,27 @@ search shows its first 5 documents. This was done once, on one computer, by a sc
 repository.
 
 **What follows.** A push does not change the page. Whoever wants to change it starts the workflow again.
+
+## 2027-01-02 (43): the answer sheet is straight, and online (changes entry 41)
+
+**What was wrong.** Vaibhav saw it in a picture. The lines of the sheet jumped by up to one pixel at the edges
+of its cells. The columns were not whole pixels wide. Numbers such as 40 and 100 crossed the lines. And the
+claims, the sheet and the search box each began at another place.
+
+**What changed.**
+
+- Each line is drawn once, from edge to edge. Before, its parts were drawn in two ways.
+- Every column is whole pixels wide: 12 on a screen of 1280 pixels, 13 from 1360 pixels on, and fewer on a
+  narrower one. Entry (41) said about 13 for a laptop. The other ways to open a question are the same.
+- The numbers stand in a head above the sheet, as 31 to 40, 41 to 50 and so on. Only the open question shows
+  its own number.
+- The claims, the columns and the search box begin at the same line.
+- The bubbles keep their meaning. Every count and every claim is the same.
+
+**The ruler.** No check had seen the fault. Now the check in Chrome measures the lines in a picture, on four
+kinds of screens. It fails on the old sheet. It passes on the new one, with the made-up and with the real data.
+
+**Online now:** commit `c3828c1066a822b7e160d71f84ea80c4ada9f1f4`, since 2 January 2027, 17:40 Indian time. The
+run is https://github.com/vaibhavpanchal9/scheme-search/actions/runs/53295203000. Afterwards the live page was
+opened in Chrome at 360 and 1280 pixels. The new sheet is there, the three data files are the real ones, a click
+opens its question, and a search works.
