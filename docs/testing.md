@@ -29,9 +29,8 @@ No test needs the network, the model, the saved official pages or a secret.
 
 **The same search twice.** The page has its own keyword search, in TypeScript. CI draws 300 lists of random
 words from the documents and sends them through Python and through TypeScript. The top 10 must be the same:
-documents, order, scores to the last digit, and passages. This is done for all four settings. The 30 dev
-questions take the same way, and the 70 test questions as soon as the test is scored. It prints only how
-many are the same, because nobody may see a search result before the questions are frozen.
+documents, order, scores to the last digit, and passages. This is done for all four settings. The 100
+questions take the same way. It prints only how many are the same.
 
 **CI** runs all of this on every push to main: lint, tests, the check of the results, the comparison of the
 two searches, and a build of the page. A second workflow puts the page online. It starts only by hand, runs
@@ -76,15 +75,19 @@ page gives no count.
 
 ## Checks that were made once, by hand or with a second program
 
-- **The scoring** was written a second time as a separate program and compared on random made-up data, and
-  later on the 30 dev questions. It found that equal scores could be ordered by the last digit of a sum
-  ([entry 18](decisions.md#2027-01-01-18-equal-scores-must-be-equal-for-the-computer-too)).
+- **The scoring** was written a second time as a separate program and compared on random made-up data. It
+  found that equal scores could be ordered by the last digit of a sum
+  ([entry 18](decisions.md#2027-01-01-18-equal-scores-must-be-equal-for-the-computer-too)). Later it was
+  compared on the 30 dev questions and on the 70 test questions. On the test one top 10 was different at
+  first, and the mistake was in the second program
+  ([entry 40](decisions.md#2027-01-02-40-the-test-was-scored-once)).
 - **The official pages** were read a second time in another way, and all parts were the same. Both readings
   had the same gap: on one page the site's own small windows stood in the text. A look for their words
   found it
   ([entry 25](decisions.md#2027-01-01-25-small-windows-inside-a-part-are-left-out)).
 - **The vectors** of a sample of passages were computed a second time in another way
-  ([entry 29](decisions.md#2027-01-01-29-the-vectors-of-the-passages-are-saved)).
+  ([entry 29](decisions.md#2027-01-01-29-the-vectors-of-the-passages-are-saved)). So were the vectors of all
+  100 questions.
 - **The page** was opened in Chrome at 360 and 1280 pixels, with the keyboard alone, with a slow index, and
   with axe, a program that looks for barriers.
 

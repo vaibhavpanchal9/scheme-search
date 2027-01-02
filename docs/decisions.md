@@ -917,3 +917,36 @@ Written before any search has run on a test question. In the words of Vaibhav:
 
 The questions were prepared outside the tool and entered afterwards. So the tool did not hide the text while
 they were written. Before the freeze all 100 questions passed the same check of the wording.
+
+## 2027-01-02 (40): the test was scored, once
+
+Done after entry (38) was on GitHub, and in the order of its part 6. The code is the one that entry (38)
+names. Nothing in `schemesearch/` was changed. The program stopped with no error. Before it, one command had
+a typing mistake of Claude Code in the shell. So no program started, and no file was written.
+
+| File | sha256 |
+|---|---|
+| `results/test.json` | `65b7ac25498d51d381adc58705006285243c14b3eff591afa5182ca354d86668` |
+| `results/test_tables.md` | `d2c5fce571c7e131789545315d62f2db6fe413386d0866ab3777107042a20aa4` |
+| `results/test_analysis.md` | `cc845f7cae07b7f20f3240de0d78aa4e0652f38dbef223156d9c3aad113cfb12` |
+| `artifacts/questions_test.npy` | `65c149b3689c408d3e5f5d5095b6fa8be30395e37318939500f7b57c0641f08b` |
+
+The three claims, word for word from `results/test.json`:
+
+- Meaning search and BM25: this test cannot tell them apart.
+- Hybrid search is better than BM25.
+- Hybrid search and Meaning search: this test cannot tell them apart.
+
+Nothing else is claimed. All numbers are in the files above.
+
+**Checked:**
+
+- `evaluate check` computed all result files again. They are the same.
+- A second program, written separately, scored the test too. It shares only the cut passages and the saved
+  vectors with the first one. It finds the same places, the same top 10, the same numbers and ranges, also by
+  language and by source, and the same three claims.
+- In its first run one top 10 was different: question 51, keyword search, places 8 and 9. The mistake was in
+  the second program. It made "12" out of "1,2", against the rule of entry (12). That changed one word in 2
+  of the 894 passages. With the rule of entry (12) in the second program all is the same.
+- The vectors of the 70 questions were made a second time, with the average made by hand. No number differs by
+  0.000001 or more.

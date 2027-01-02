@@ -106,6 +106,15 @@ def test_the_order_names_every_scheme_once():
                 "results/dev_choice.json",
             ),
         ),
+        (
+            "the test was scored, once",
+            (
+                "results/test.json",
+                "results/test_tables.md",
+                "results/test_analysis.md",
+                "artifacts/questions_test.npy",
+            ),
+        ),
     ],
 )
 def test_the_frozen_files_are_the_ones_that_the_log_names(heading, paths):

@@ -1,7 +1,5 @@
 # scheme-search
 
-**In work until Sunday 3 January 2027. The test has not run yet, so some sentences describe the plan.**
-
 scheme-search measures which kind of search finds the right Indian government scheme for a question in
 plain words.
 
@@ -14,7 +12,24 @@ of India.
 
 <!-- results: written by schemesearch/readme.py, not by hand -->
 
-*Comes after the test.*
+70 test questions, 282 documents. The texts were cut into passages of at most 300 words, with the title added.
+
+- **Meaning search and BM25: this test cannot tell them apart.**
+- **Hybrid search is better than BM25.**
+- **Hybrid search and Meaning search: this test cannot tell them apart.**
+
+| Method | MRR@10 | At place 1 | In the first 5 | In the first 10 |
+|---|---|---|---|---|
+| Title-only search | 0.021 (0.004 to 0.044) | 0.000 (0.000 to 0.000) | 0.057 (0.014 to 0.115) | 0.071 (0.014 to 0.143) |
+| BM25 | 0.472 (0.367 to 0.579) | 0.400 (0.285 to 0.515) | 0.585 (0.471 to 0.700) | 0.614 (0.500 to 0.729) |
+| Meaning search | 0.547 (0.445 to 0.646) | 0.442 (0.328 to 0.558) | 0.671 (0.557 to 0.772) | 0.800 (0.700 to 0.886) |
+| Hybrid search | 0.553 (0.450 to 0.657) | 0.471 (0.357 to 0.586) | 0.685 (0.571 to 0.786) | 0.742 (0.642 to 0.843) |
+
+MRR@10 is the main number. The others say how often the right scheme stood there.
+In brackets: the 95% range. Only the three sentences above are claims.
+
+More: [all tables](results/test_tables.md), [where the methods differ](results/test_analysis.md),
+and [every question with its top 10](results/test.json).
 
 <!-- end of results -->
 
@@ -24,7 +39,7 @@ of India.
 [myScheme](https://www.myscheme.gov.in/). A script fetched the articles through Wikipedia's API. The
 official pages were saved by hand, because the site's terms forbid bots.
 
-**The questions.** Vaibhav Panchal writes 100 questions, as a person asks who does not know the name of
+**The questions.** Vaibhav Panchal wrote 100 questions, as a person asks who does not know the name of
 the scheme. Every third one is in Hinglish: Hindi in Latin letters, mixed with English. The first 30
 (*dev*) choose two settings, and the other 70 (*test*) are the exam.
 

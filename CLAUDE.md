@@ -52,8 +52,8 @@ A second job does the same for `web/`, and checks the browser's search against P
 .venv/bin/python -m schemesearch.cli "a question"        # search, with BM25 or the titles alone
 ```
 
-All 100 questions are frozen since 2 January 2027, so Vaibhav may see dev's results now (log entries 33
-and 38). **The test questions still wait:** no vectors of them and no search on them before Vaibhav says so.
+The test was scored on 2 January 2027, once (log entry 40). **It is never scored again**, and the guard
+refuses it. A search on the test questions after that is a look "after the test" and gets its own file.
 
 ```
 .venv/bin/python -m pip install -r requirements-model.txt   # ask first: only to make vectors
@@ -61,14 +61,14 @@ and 38). **The test questions still wait:** no vectors of them and no search on 
 .venv/bin/python -m schemesearch.embed lengths              # after the freeze: what is too long
 .venv/bin/python -m schemesearch.embed passages             # after the freeze: the vectors
 .venv/bin/python -m schemesearch.embed dev                  # after the freeze of dev.tsv
-.venv/bin/python -m schemesearch.embed test                 # after the log entry of SPEC.md section 7
+.venv/bin/python -m schemesearch.embed test                 # done. The guard refuses it now.
 ```
 
 ```
 .venv/bin/python -m schemesearch.write_questions            # Vaibhav writes the questions. No search.
 .venv/bin/python -m schemesearch.write_questions check      # the wording of all saved questions
 .venv/bin/python -m schemesearch.evaluate dev               # after the freeze of dev.tsv
-.venv/bin/python -m schemesearch.evaluate test              # ONCE, after the entry of SPEC.md section 7
+.venv/bin/python -m schemesearch.evaluate test              # done, ONCE. The guard refuses it now.
 .venv/bin/python -m schemesearch.evaluate check             # compute results/ again, writes nothing
 ```
 
@@ -137,18 +137,19 @@ Checks that put faults into the code run with the network blocked.
 - The 30 dev questions are frozen, and dev is scored, since 1 January 2027: log entries (31) to (34).
   **`questions/dev.tsv` does not change any more.**
 - The 70 test questions are frozen since 2 January 2027, log entries (37) and (38). **`questions/test.tsv`
-  does not change any more.** Entry (38) is the one of SPEC.md section 7. The test has not run yet. Until it
-  is scored, nothing in `schemesearch/` changes, except for a correction as part 6 of entry (38) allows.
+  does not change any more.** Entry (38) is the one of SPEC.md section 7.
+- The test was scored on 2 January 2027, log entry (40). **`results/test*` and `artifacts/` do not change any
+  more.** If a mistake is found, part 6 of entry (38) says what happens. The three claims and the numbers
+  are in the README. Nothing else is claimed.
 - Stage 3 (meaning search): the vectors of all passages are in `artifacts/` since 1 January 2027, log
-  entries (13) and (29). Those of the dev questions too (34). Those of the test questions wait for
-  Vaibhav's yes.
+  entries (13) and (29). Those of the questions too, (34) and (40).
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
   1 January 2027, log entry (19).
 - Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20), (21)
-  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. The way of the real files, the last check and the workflow `page.yml` are
-  built and tested with made-up data, log entry (36). GitHub Pages is not switched on yet.
-- After the test: the analysis and the README's numbers are built, log entries (35) and (36). The README's
-  line "In work until" has to go then.
+  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. The way
+  of the real files, the last check and the workflow `page.yml` are built, log entry (36). The workflow has
+  never run, and GitHub Pages is not switched on yet.
+- After the test: the analysis and the README's numbers are written from the result, log entries (35), (36).
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
