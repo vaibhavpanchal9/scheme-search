@@ -4,7 +4,10 @@ import json
 
 import pytest
 
+from schemesearch import cli
+from schemesearch.chunk import SETTINGS, name_of
 from schemesearch.cli import main
+from schemesearch.folders import Folders
 
 
 @pytest.fixture
@@ -34,9 +37,26 @@ def test_it_searches_both_sources_and_shows_title_source_link_and_passage(folder
 def test_title_search_top_and_added_title(folder, capsys):
     main(["pension", "--method", "title"], folder)
     assert capsys.readouterr().out.startswith("1. Farmer Pension  (official, score ")
-    main(["pension"], folder)
+    main(["pension", "--no-with-title"], folder)
     assert capsys.readouterr().out == "No document shares a word with this question.\n"
-    main(["pension", "--with-title"], folder)
-    assert capsys.readouterr().out.startswith("1. Farmer Pension")
+    for added in (["pension"], ["pension", "--with-title"]):
+        main(added, folder)
+        assert capsys.readouterr().out.startswith("1. Farmer Pension")
     main(["money for farmers", "--top", "1"], folder)
     assert "2. " not in capsys.readouterr().out
+
+
+def test_the_default_is_the_chosen_setting_and_the_others_can_be_asked_for(folder, monkeypatch):
+    used = []
+    monkeypatch.setattr(
+        cli, "search", lambda documents, question, method, *setting: used.append(setting) or []
+    )
+    main(["a question"], folder)
+    choice = json.loads((Folders().results / "dev_choice.json").read_text(encoding="utf-8"))
+    assert [name_of(*setting) for setting in used] == [choice["chosen"]]
+
+    used.clear()
+    for words, with_title in SETTINGS:
+        title = "--with-title" if with_title else "--no-with-title"
+        main(["a question", "--words", str(words), title], folder)
+    assert used == SETTINGS

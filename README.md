@@ -212,6 +212,8 @@ No AI writes or rewords a question. The plan is [SPEC.md](SPEC.md), and the rule
 ## Licences
 
 - **The code:** [MIT](LICENSE).
+- **The questions** in `questions/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), by Vaibhav
+  Panchal.
 - **The Wikipedia texts** in `data/wiki.jsonl`:
   [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were written by the contributors of
   Wikipedia.

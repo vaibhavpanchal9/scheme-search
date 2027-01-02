@@ -2,8 +2,9 @@
 
     python -m schemesearch.cli "yearly money for a small farmer"
     python -m schemesearch.cli "yearly money for a small farmer" --method title --top 3
+    python -m schemesearch.cli "yearly money for a small farmer" --words 150 --no-with-title
 
-Meaning search and hybrid come with the vectors of stage 3.
+Without other words it cuts the texts as the exam and the live page do: 300 words, with the title.
 """
 
 import argparse
@@ -30,8 +31,13 @@ def main(argv=None, folder=DATA):
     parser = argparse.ArgumentParser(description="Search the scheme documents.")
     parser.add_argument("question")
     parser.add_argument("--method", choices=["bm25", "title"], default="bm25")
-    parser.add_argument("--words", type=int, choices=[150, 300], default=150, help="passage length")
-    parser.add_argument("--with-title", action="store_true", help="add the title to each passage")
+    parser.add_argument("--words", type=int, choices=[150, 300], default=300, help="passage length")
+    parser.add_argument(
+        "--with-title",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="add the title to each passage, or not",
+    )
     parser.add_argument("--top", type=int, default=5, help="how many documents to show")
     args = parser.parse_args(argv)
 

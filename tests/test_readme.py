@@ -34,7 +34,7 @@ FIXED = {
     *("1", "2", "3", "4"),  # the four methods, and "1 point"
     *("1/2", "1/3", "0", "10", "95%"),  # how the score and the ranges work
     *("5", "15", "6"),  # the plan of the saved pages, and the places that may be wrong (entry 22)
-    *("3.12", "26", "1.6", "4.0"),  # Python, Node, GB on the disk, CC BY-SA
+    *("3.12", "26", "1.6", "4.0"),  # Python, Node, GB on the disk, CC BY-SA and CC BY
 }
 
 
@@ -82,6 +82,14 @@ def test_the_setting_that_was_better_for_bm25_on_dev_is_named():
         f"against {three(chosen['bm25'])} with the chosen setting "
         f"([the numbers](results/dev_choice.json)). With {DEV} questions this can be chance."
     ) in " ".join(README.split())
+
+
+def test_the_licence_of_the_questions_is_named():
+    licences = " ".join(README.split("\n## Licences\n")[1].split())
+    assert (
+        "- **The questions** in `questions/`: "
+        "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), by Vaibhav Panchal."
+    ) in licences
 
 
 # --- "Where each method loses" --------------------------------------------------------------------

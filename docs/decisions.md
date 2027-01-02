@@ -1051,3 +1051,20 @@ question. Vaibhav's answer is **no**. It was given on Saturday, 2 January 2027, 
 
 So the search box stays keyword search only, and it says so. What meaning search and hybrid search found for the
 100 questions stays on the page.
+
+## 2027-01-02 (45): the licence of the questions, and the default of the command
+
+Two small points after v1.0. The tag stays on commit `6503032`.
+
+**1. The questions are under CC BY 4.0, by Vaibhav Panchal.** It counts for the questions in `questions/`.
+SPEC.md, section 18, planned this licence, but the README did not name it. Now it does, and a test holds it.
+
+**2. The command `schemesearch.cli` uses the setting of the exam and of the live page**: 300 words, with the
+title. Before, it used 150 words without the title, which was set before dev had chosen. So the command could
+show other documents than the page for the same question. `--words 150` and `--no-with-title` still choose the
+other settings. A test compares the default with the chosen setting in `results/dev_choice.json`.
+
+- An older test of the command expected that a word of the title alone finds nothing. That was the old default.
+  The test now asks for it with `--no-with-title`, and checks the new default besides.
+- No result changes: the scoring and the page take their setting from `results/dev_choice.json`, and not from
+  the command. Nothing in `data/`, `questions/`, `results/` or `artifacts/` was changed.
