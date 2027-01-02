@@ -141,6 +141,15 @@ def test_where_each_method_loses_makes_no_claim():
     assert not re.search(r"\b(better|worse|best|worst|beats?|wins?|stronger|weaker)\b", LOSES)
 
 
+@pytest.mark.parametrize("name", ["README.md", "docs/testing.md"])
+def test_no_command_has_a_comment_behind_it(name):
+    """In a terminal on a Mac, zsh takes "# the tests" for three more arguments, and it fails."""
+    text = (FOLDERS.root / name).read_text(encoding="utf-8")
+    blocks = re.findall(r"^```\n(.*?)^```$", text, flags=re.S | re.M)
+    assert len(blocks) == text.count("```") // 2 > 0
+    assert [line for block in blocks for line in block.splitlines() if "#" in line] == []
+
+
 def test_the_readme_says_whether_the_test_has_run():
     scored = (FOLDERS.results / "test.json").exists()
     assert ("The test has not run yet" in README) is not scored

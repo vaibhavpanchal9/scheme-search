@@ -149,37 +149,50 @@ git clone https://github.com/vaibhavpanchal9/scheme-search.git
 cd scheme-search
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
-
-.venv/bin/python -m pytest -q                       # the tests
-.venv/bin/python -m schemesearch.evaluate check     # compute every saved result again and compare
-.venv/bin/python -m schemesearch.cli "a question"   # the keyword search
 ```
 
-**The page** needs Node 26. These commands show it with made-up data, and it says so at the top.
+Then run the tests, compute every saved result again and compare it, and try the keyword search:
+
+```
+.venv/bin/python -m pytest -q
+.venv/bin/python -m schemesearch.evaluate check
+.venv/bin/python -m schemesearch.cli "a question"
+```
+
+**The page** needs Node 26. The second command writes the index of the search, and what Python finds with it.
+The third one checks the page: lint, types, tests, the same search as in Python, and a build.
 
 ```
 npm --prefix web ci
-.venv/bin/python -m schemesearch.web_index check    # the index, and what Python finds
-npm --prefix web run check                          # lint, types, tests, the same as Python, build
-npm --prefix web run dev                            # open the page on this computer
+.venv/bin/python -m schemesearch.web_index check
+npm --prefix web run check
 ```
 
-And these show it with the real results:
+This shows the page with made-up data, and it says so at the top. The command prints the address to open, and
+Ctrl+C stops it.
 
 ```
-.venv/bin/python -m schemesearch.page write         # the real files of the page
+npm --prefix web run dev
+```
+
+And this shows it with the real results. It writes the real files, builds the page, checks that the built page
+is the real one, and then prints the address.
+
+```
+.venv/bin/python -m schemesearch.page write
 npm --prefix web run build
-.venv/bin/python -m schemesearch.page check         # is the built page the real one?
+.venv/bin/python -m schemesearch.page check
 npm --prefix web run preview
 ```
 
 **The vectors** are in `artifacts/`, so nobody has to make them again. Whoever wants to needs about
-1.6 GB on the disk. On another computer the last digits can differ.
+1.6 GB on the disk. On another computer the last digits can differ. The second command fetches the model, and
+the third one writes the files in `artifacts/` again.
 
 ```
 .venv/bin/python -m pip install -r requirements-model.txt
-.venv/bin/python -m schemesearch.embed download     # the model, once
-.venv/bin/python -m schemesearch.embed passages     # writes the files in artifacts/ again
+.venv/bin/python -m schemesearch.embed download
+.venv/bin/python -m schemesearch.embed passages
 ```
 
 ## Who did what

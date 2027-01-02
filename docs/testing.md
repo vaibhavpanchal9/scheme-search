@@ -1,10 +1,13 @@
 # How this project is tested
 
 ```
-.venv/bin/python -m pytest -q                       # the Python tests
-.venv/bin/python -m schemesearch.evaluate check     # compute every saved result again
-npm --prefix web run check                          # lint, types, tests, the same as Python, build
+.venv/bin/python -m pytest -q
+.venv/bin/python -m schemesearch.evaluate check
+npm --prefix web run check
 ```
+
+The first command runs the Python tests. The second one computes every saved result again. The third one
+checks the page: lint, types, tests, the same search as in Python, and a build.
 
 No test needs the network, the model, the saved official pages or a secret.
 
