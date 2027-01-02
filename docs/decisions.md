@@ -950,3 +950,50 @@ Nothing else is claimed. All numbers are in the files above.
   of the 894 passages. With the rule of entry (12) in the second program all is the same.
 - The vectors of the 70 questions were made a second time, with the average made by hand. No number differs by
   0.000001 or more.
+
+## 2027-01-02 (41): the page becomes an answer sheet (changes entries 20 and 30)
+
+Written before its code. The page is still not online.
+
+**The choice.** Three directions were drawn as pictures, with the real data: an answer sheet, shapes, and an
+exam night. Vaibhav chose the answer sheet, with the layout of the exam night, where more fits on the first
+screen. The drafts of the two others are not in the repository.
+
+**The idea.** The test is an exam. The four searches are the students, and the test questions are the exam. So
+the page looks like the form of such an exam, with bubbles filled by pencil.
+
+**What changes:**
+
+- **The look.** Pink paper, lines in a darker pink, and pencil black. Before, it was white with one dark blue,
+  in one column of 880 pixels. The typeface is Archivo. Its file is in `web/src/fonts/` with its free licence,
+  the SIL Open Font License, and nothing is loaded from another server.
+- **The answer sheet.** One row for each search, in the fixed order, and one bubble for each test question. The
+  bubble shows if the right scheme was at place 1, at place 2 to 5, at place 6 to 10, or not in the first 10.
+  The last column counts the questions with the right scheme in the first 5. Everything comes from `test.json`.
+  The sheet shows what happened. It makes no claim, and no row stands out.
+- **One question is one column.** A click anywhere in it opens the question, with the first 5 documents of
+  every search, and the column is marked in all four rows. On a phone each search has lines of 10 bubbles.
+- **Hinglish questions** have a small mark next to their number, and a legend says what it is. The page writes no
+  sentence about them, because that would be a claim.
+- **The search box stands directly under the sheet.** Next to it stands for how many test questions the keyword
+  search has the right scheme in the first 5, and that the right one can be missing. The page counts this from
+  `test.json`. Below the box stands what was asked for last: the open question, or the results of a search.
+- **The three example questions are gone.** A button at the open question searches with it instead.
+- **All questions** stand in a list, ten at a time. The dev questions stay apart.
+
+**What stays.** The three claims word for word, and no other sentence about who is better. The chart and the
+table, with the ranges and the rule for cutting off. No average of the dev questions. The mark for made-up
+data. The line "A search test, not an official source". No emblem, no flag colours, no green.
+
+**Two facts that are not in `test.json`.** The head of the form shows the date of the exam, and that it was
+run once. Both come from entry (40). A test compares them with this log.
+
+**Motion.** The bubbles are filled once, when the sheet appears. A visitor whose computer asks for less
+motion sees them filled from the start.
+
+**A limit.** On a laptop a column is about 13 pixels wide. WCAG 2.2 asks for 24, or for another way to do the
+same. The other ways are the arrow keys, the buttons "Previous" and "Next", and the list of all questions. The
+check in Chrome leaves out the columns by name and measures all other controls.
+
+**The tests.** The page tests change where the page changes. What they protect stays: the claims, the numbers,
+the ranges, the marks at the right scheme, and the dev questions apart.
