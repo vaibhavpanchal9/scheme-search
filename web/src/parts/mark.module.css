@@ -1,0 +1,75 @@
+/* One bubble: printed empty, and filled by pencil. */
+.mark {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 0.72rem;
+  height: 1.375rem;
+  overflow: hidden;
+  border: 1.5px solid var(--pencil);
+  border-radius: 50%;
+  background: var(--paper);
+  /* The fill is the information. So it stays in the high contrast mode of the computer, and on paper. */
+  forced-color-adjust: none;
+  print-color-adjust: exact;
+}
+
+.mark::before {
+  position: absolute;
+  inset: auto 0 0;
+  background: var(--pencil);
+  content: "";
+}
+
+.one::before {
+  top: -1px;
+}
+
+.five::before {
+  top: 46%;
+}
+
+.ten::before {
+  top: 78%;
+}
+
+.missed {
+  border-color: var(--rule);
+}
+
+.missed::before {
+  content: none;
+}
+
+.hinglish {
+  flex: none;
+  width: 0.4375rem;
+  height: 0.4375rem;
+  fill: var(--deep);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+  font-size: 0.9375rem;
+  font-stretch: 92%;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.legend li {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.legend .mark {
+  width: 0.65rem;
+  height: 1.125rem;
+}
+
+.legend .hinglish {
+  width: 0.5625rem;
+  height: 0.5625rem;
+}

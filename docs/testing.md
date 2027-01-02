@@ -22,10 +22,10 @@ No test needs the network, the model, the saved official pages or a secret.
 | The measuring | Averages and ranges, worked out by hand. The draws are the same each time. | `test_metrics.py`, `test_bootstrap.py` |
 | The scoring | What may be claimed and what not. A value is cut off and never rounded up, and a range is only made wider. | `test_evaluate.py` |
 | The guard | No scoring before the rules are committed, and none for a changed file or another setting. No second run, also if the result file was deleted. | `test_guard.py` |
-| After the test | What the analysis counts, worked out by hand, and that it makes no claim. The README holds exactly the numbers of the result file, and every other number in it is on a list. Nothing goes online if the result is missing, invented or made from other files. | `test_analysis.py`, `test_readme.py`, `test_page.py`, `test_guard.py` |
+| After the test | What the analysis counts, worked out by hand, and that it makes no claim. The README holds exactly the numbers of the result file, and every other number in it is on a list. Nothing goes online if the result is missing, invented or made from other files. The page names the date of the exam, and how often it ran, as the log does. | `test_analysis.py`, `test_readme.py`, `test_page.py`, `test_guard.py` |
 | The questions | Copied words, words of the title and a text that is there twice are flagged. The text is hidden while a question is typed. The tool does not even load a search. | `test_questions.py`, `test_write_questions.py` |
 | The repository | Saved pages, private notes, caches and secrets stay out of git. | `test_repository_rules.py` |
-| The browser | The same word rule, scores and order as in Python. What the page shows, and that only the claims of the result file say who is better. | `test_web_index.py`, `web/src/**/*.test.ts(x)` |
+| The browser | The same word rule, scores and order as in Python. What the page shows: every bubble of the answer sheet, every count, number and range, and the right scheme of each question, as the file says. Only the claims of the result file say who is better. | `test_web_index.py`, `web/src/**/*.test.ts(x)` |
 
 **The same search twice.** The page has its own keyword search, in TypeScript. CI draws 300 lists of random
 words from the documents and sends them through Python and through TypeScript. The top 10 must be the same:
@@ -88,8 +88,12 @@ page gives no count.
 - **The vectors** of a sample of passages were computed a second time in another way
   ([entry 29](decisions.md#2027-01-01-29-the-vectors-of-the-passages-are-saved)). So were the vectors of all
   100 questions.
-- **The page** was opened in Chrome at 360 and 1280 pixels, with the keyboard alone, with a slow index, and
-  with axe, a program that looks for barriers.
+- **The page** is opened in Chrome by a script, `npm --prefix web run look`. It looks at 360, 820 and 1280
+  pixels, with a mouse, with the keyboard alone, with a slow index, with "reduce motion" and in the high
+  contrast mode, and it uses axe, a program that looks for barriers. It runs on one computer and not in CI,
+  because it needs Chrome. The first version of its check of the high contrast mode passed while the search
+  box could not be read. A picture showed it. Then the check was made stricter, and it failed until the page
+  was right.
 
 ## What is not tested
 

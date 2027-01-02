@@ -1,0 +1,162 @@
+.box {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  gap: 0.5rem 1.25rem;
+  padding: 0.9rem 1.1rem 0.9rem 0.75rem;
+  background: var(--deep);
+  color: var(--paper);
+}
+
+.box h2 {
+  align-self: center;
+  font-size: 1.25rem;
+}
+
+.box form {
+  display: flex;
+}
+
+.box input {
+  flex: 1;
+  min-width: 0;
+  height: 3rem;
+  padding: 0 0.9rem;
+  border: 1px solid transparent; /* to be seen in the high contrast mode */
+  background: var(--paper);
+  color: var(--pencil);
+}
+
+.box input::placeholder {
+  color: #6d5a65;
+  opacity: 1;
+}
+
+/* The cross that empties the box, in the colour of the text. */
+.box input::-webkit-search-cancel-button {
+  width: 1.5rem;
+  height: 1.5rem;
+  appearance: none;
+  background: var(--pencil);
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.25' stroke-linecap='round'%3E%3Cpath d='M7 7l10 10M17 7L7 17'/%3E%3C/svg%3E");
+  cursor: pointer;
+  forced-color-adjust: none;
+}
+
+.box button {
+  border-color: var(--pencil);
+  background: var(--pencil);
+  color: var(--paper);
+}
+
+.box button:hover {
+  background: var(--paper);
+  color: var(--pencil);
+}
+
+.box :focus-visible {
+  outline-color: var(--paper);
+}
+
+.box p {
+  grid-column: 2;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+@media (min-width: 64em) {
+  .box p span {
+    display: block;
+  }
+}
+
+/* What the search finds: lines of the form, one for each document. */
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--rule);
+  border-top: 0;
+  background: var(--screen);
+}
+
+.hits {
+  border: 1.5px solid var(--rule);
+  border-top: 0;
+  background: var(--paper);
+  counter-reset: place;
+}
+
+.hits > li {
+  display: grid;
+  grid-template-columns: 2.5rem 19rem minmax(0, 1fr);
+  gap: 0 1.25rem;
+  padding: 1rem 1.25rem 0.75rem 0;
+  counter-increment: place;
+}
+
+.hits > li + li {
+  border-top: 1px solid var(--rule);
+}
+
+.hits > li::before {
+  color: var(--deep);
+  content: counter(place);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  text-align: right;
+}
+
+.source {
+  margin-top: 0.3rem;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.passage {
+  max-width: 44rem;
+  overflow-wrap: break-word;
+}
+
+.passage mark {
+  padding: 0 0.1em;
+  background: var(--screen);
+  color: inherit;
+  font-weight: 600;
+}
+
+.more {
+  padding: 1rem 1.25rem;
+  border: 1.5px solid var(--rule);
+  border-top: 0;
+  background: var(--paper);
+}
+
+@media (max-width: 63.99em) {
+  .box {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 1rem 0.9rem;
+  }
+
+  .box p {
+    grid-column: 1;
+  }
+
+  .hits > li {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    gap: 0.5rem 0.75rem;
+    padding-right: 0.9rem;
+  }
+
+  .hits > li > div:last-child {
+    grid-column: 2;
+  }
+}
+
+@media (max-width: 40em) {
+  .box input {
+    padding: 0 0.6rem;
+  }
+}

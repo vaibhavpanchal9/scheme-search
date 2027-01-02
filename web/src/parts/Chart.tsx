@@ -1,6 +1,6 @@
 import { range, three } from "../data/numbers.ts";
 import { METHODS, NAMES, type TestFile } from "../data/types.ts";
-import styles from "./parts.module.css";
+import styles from "./results.module.css";
 
 const TICKS = [0, 0.25, 0.5, 0.75, 1];
 const MIDDLE = "50%";

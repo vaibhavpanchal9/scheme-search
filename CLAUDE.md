@@ -117,9 +117,10 @@ Checks that put faults into the code run with the network blocked.
 - `cache/`: the raw answers of Wikipedia's API, and the model for meaning search. **Not in git.**
 - `artifacts/`: the saved vectors, with their sha256 (from stage 3).
 - `questions/`: the guide, and from stage 1b the order, the skips and the questions.
-- `web/`: the page. `web/made-up/` holds invented files in the real format, for the first version and
-  the tests. `web/browser/pictures/` holds the pictures, **not in git**. `web/check/` is **not in
-  git**, and nobody opens it: it holds what a search finds in the real documents.
+- `web/`: the page. Its only typeface is Archivo, in `web/src/fonts/` with its licence. `web/made-up/` holds
+  invented files in the real format, for the first version and the tests. `web/browser/pictures/` holds the
+  pictures, **not in git**. `web/check/` is **not in git**, and nobody opens it: it holds what a search finds
+  in the real documents.
 - `results/`: written by `evaluate.py` only, never by hand.
 - `private/`: the author's own notes. **Not in git.**
 - `docs/decisions.md`: the log of decisions.
@@ -147,8 +148,9 @@ Checks that put faults into the code run with the network blocked.
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
   1 January 2027, log entry (19).
-- Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20), (21)
-  and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. The way
+- Stage 7: the page is an answer sheet since 2 January 2027, log entry (41), which changes (20) and (30).
+  It reads three files: `index.json`, `test.json` and `dev.json`. The two facts that stand in none of them
+  are in `web/src/data/exam.ts`, and a test compares them with the log. It is not online. The way
   of the real files, the last check and the workflow `page.yml` are built, log entry (36). The workflow has
   never run, and GitHub Pages is not switched on yet.
 - After the test: the analysis and the README's numbers are written from the result, log entries (35), (36).

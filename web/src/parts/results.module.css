@@ -1,0 +1,198 @@
+.waiting {
+  min-height: 50rem;
+  padding: 1.5rem;
+}
+
+.terms dt {
+  margin-top: 0.75rem;
+  font-weight: 700;
+}
+
+.terms dd {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+/* The chart: a pencil bubble for the value, and a pencil line for the range. */
+.chart {
+  padding: 1.5rem;
+}
+
+.chart figcaption {
+  margin-bottom: 0.75rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 9.5rem minmax(0, 1fr);
+  align-items: center;
+  padding-right: 1rem;
+}
+
+.row > span {
+  font-weight: 600;
+}
+
+.track,
+.axis {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+
+.track {
+  height: 2.75rem;
+}
+
+.axis {
+  height: 1.5rem;
+  fill: var(--deep);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.grid {
+  stroke: var(--screen);
+}
+
+.spread {
+  stroke: var(--pencil);
+  stroke-width: 2;
+}
+
+.dot {
+  fill: var(--pencil);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+
+.table caption {
+  padding: 1.1rem 1.5rem 1rem;
+  border-top: 1px solid var(--rule);
+  text-align: left;
+  text-wrap: pretty;
+}
+
+.table th,
+.table td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.35;
+  text-align: left;
+  vertical-align: top;
+}
+
+.table :is(th, td) + :is(th, td) {
+  border-left: 1px solid var(--screen);
+}
+
+.table thead th,
+.table tbody th {
+  background: var(--pink);
+}
+
+.table th:first-child {
+  padding-left: 1.5rem;
+}
+
+.technical {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.label {
+  display: none;
+}
+
+.value {
+  display: block;
+  font-size: 1.1875rem;
+}
+
+.range {
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.behind p {
+  max-width: 46rem;
+  margin: 0.4rem 0 1rem;
+}
+
+.differences {
+  border-top: 1px solid var(--rule);
+  font-variant-numeric: tabular-nums;
+}
+
+.differences li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+@media (max-width: 40em) {
+  .chart {
+    padding: 1rem 0.9rem;
+  }
+
+  /* The name of a search stands above its line. */
+  .row {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0 0.5rem;
+  }
+
+  .row > span {
+    margin: 0.35rem 0 0 -0.5rem;
+  }
+
+  .track {
+    height: 2rem;
+  }
+
+  /* Each search becomes a block: its name, and below it the four numbers two by two. */
+  .table,
+  .table tbody,
+  .table caption {
+    display: block;
+  }
+
+  .table caption {
+    padding: 1rem 0.9rem;
+  }
+
+  .table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .table tbody tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--rule);
+  }
+
+  .table tbody th {
+    grid-column: 1 / -1;
+  }
+
+  .table tbody :is(th, td),
+  .table tbody th:first-child {
+    padding: 0.5rem 0.9rem;
+    border: 0;
+  }
+
+  .label {
+    display: block;
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+}

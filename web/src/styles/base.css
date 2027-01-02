@@ -1,12 +1,38 @@
-/* Plain and calm: white, large type, one dark blue (docs/decisions.md, 2027-01-01 (20)). */
+/* The form of an exam: pink paper, lines in a darker pink, pencil black (docs/decisions.md, 2027-01-02 (41)). */
+@font-face {
+  font-family: Archivo;
+  src: url("../fonts/archivo.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
 :root {
-  --ink: #1a1f2b;
-  --quiet: #4a5364;
-  --accent: #1b3a6b;
-  --tint: #e6edf7;
-  --line: #cbd3df;
-  --edge: #6b7688;
-  --prose: 42rem;
+  --pink: #fbdde8; /* the paper around the form */
+  --screen: #f6bdd1; /* a printed cell */
+  --rule: #d9477f; /* a printed line */
+  --deep: #9c0f47; /* printed text, and the strip of the search box */
+  --pencil: #232129;
+  --paper: #fffafc; /* where somebody writes */
+}
+
+/* The high contrast mode of the computer. The browser gives text and lines the colours of the visitor. What
+   is drawn, and what is marked as open, has to ask for them. */
+@media (forced-colors: active) {
+  svg,
+  input,
+  [data-level],
+  [aria-pressed="true"] {
+    --screen: GrayText;
+    --rule: CanvasText;
+    --deep: CanvasText;
+    --pencil: CanvasText;
+    --paper: Canvas;
+  }
+
+  [aria-pressed="true"] {
+    forced-color-adjust: none;
+  }
 }
 
 *,
@@ -16,61 +42,65 @@
 }
 
 html {
-  font-size: 112.5%;
   -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 0.75rem;
 }
 
 body {
   margin: 0;
-  background: #fff;
-  color: var(--ink);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
-  line-height: 1.6;
-  accent-color: var(--accent);
-  caret-color: var(--accent);
+  background: var(--pink);
+  color: var(--pencil);
+  font-family: Archivo, Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  accent-color: var(--pencil);
+  caret-color: var(--pencil);
 }
 
 ::selection {
-  background: var(--accent);
-  color: #fff;
+  background: var(--pencil);
+  color: var(--pink);
+}
+
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote,
+fieldset,
+figure {
+  margin: 0;
+  padding: 0;
+  border: 0;
 }
 
 h1,
 h2,
 h3 {
-  margin: 0;
-  line-height: 1.2;
   text-wrap: balance;
-}
-
-h1 {
-  font-size: 2.5rem;
-  letter-spacing: -0.02em;
 }
 
 h2 {
   font-size: 1.625rem;
-  letter-spacing: -0.01em;
+  font-stretch: 108%;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  line-height: 1.1;
 }
 
 h3 {
-  font-size: 1.1875rem;
-  line-height: 1.35;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.3;
 }
 
-p {
-  margin: 0;
-  max-width: var(--prose);
+p,
+dd {
   text-wrap: pretty;
-}
-
-ul,
-ol,
-dl,
-dd,
-blockquote {
-  margin: 0;
-  padding: 0;
 }
 
 ul,
@@ -79,48 +109,69 @@ ol {
 }
 
 a {
-  color: var(--accent);
+  color: inherit;
+  text-decoration-color: var(--rule);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.18em;
+  text-underline-offset: 0.2em;
 }
 
 a:hover {
+  text-decoration-color: currentColor;
   text-decoration-thickness: 2px;
 }
 
 button,
-input,
-select {
-  font: inherit;
+input {
+  border-radius: 0;
   color: inherit;
+  font: inherit;
 }
 
 button {
   min-height: 2.75rem;
-  padding: 0.5rem 1.25rem;
-  border: 1px solid var(--accent);
-  border-radius: 6px;
-  background: var(--accent);
-  color: #fff;
-  font-weight: 600;
+  padding: 0.25rem 1.1rem;
+  border: 1.5px solid var(--pencil);
+  background: var(--paper);
+  font-weight: 700;
   cursor: pointer;
 }
 
-button:hover {
-  background: #122a50;
+button:hover,
+button[aria-pressed="true"] {
+  background: var(--pencil);
+  color: var(--paper);
+}
+
+.as-link,
+.as-link:hover {
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: underline;
+  text-decoration-color: var(--rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+.as-link:hover {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: 2px;
 }
 
 :focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
+  outline: 3px solid var(--pencil);
+  outline-offset: 2px;
 }
 
-@media (max-width: 40rem) {
-  h1 {
-    font-size: 1.9375rem;
-  }
-
-  h2 {
-    font-size: 1.4375rem;
-  }
+/* For a screen reader only. */
+.unseen {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }

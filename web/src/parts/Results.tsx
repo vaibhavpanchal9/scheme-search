@@ -4,7 +4,8 @@ import { MEASURES, METHODS, type Measure, NAMES, type TestFile } from "../data/t
 import type { Loaded } from "../data/useFile.ts";
 import { Chart } from "./Chart.tsx";
 import { Failed } from "./Failed.tsx";
-import styles from "./parts.module.css";
+import form from "./form.module.css";
+import styles from "./results.module.css";
 
 /** Plain words for each column, and the technical name below. */
 const HEADS: Record<Measure, [string, string]> = {
@@ -14,14 +15,37 @@ const HEADS: Record<Measure, [string, string]> = {
   "recall@10": ["In the first 10", "Recall@10"],
 };
 
-/** The numbers of the test. Who is better is said by the sentences above the search box, and not here. */
+/** The numbers of the test. Who is better is said by the sentences at the top, and not here. */
 export function Results({ test }: { test: Loaded<TestFile> }) {
   const id = useId();
   return (
-    <section className={styles.section} id="numbers" aria-labelledby={id}>
-      <h2 id={id}>The numbers</h2>
+    <section className={form.part} id="numbers" aria-labelledby={id}>
+      <div className={form.side}>
+        <h2 id={id}>The numbers</h2>
+        {test.state === "ready" && (
+          <p>
+            {test.data.questions} questions, {test.data.documents} documents. For each question the right scheme is
+            known.
+          </p>
+        )}
+        <dl className={styles.terms}>
+          <dt>MRR@10</dt>
+          <dd>
+            A question counts 1 if the right scheme is at place 1, 1/2 at place 2, and so on to 1/10. After that it
+            counts 0. This is the average.
+          </dd>
+          <dt>95% range</dt>
+          <dd>The range the number moves in when the questions are drawn again and again.</dd>
+          <dt>Title-only search</dt>
+          <dd>It reads the titles alone. It shows how far names alone get, and nothing is claimed about it.</dd>
+        </dl>
+      </div>
       {test.state === "loading" && <p className={styles.waiting}>Loading the numbers.</p>}
-      {test.state === "failed" && <Failed what="The numbers" again={test.again} />}
+      {test.state === "failed" && (
+        <div className={form.block}>
+          <Failed what="The numbers" again={test.again} />
+        </div>
+      )}
       {test.state === "ready" && <Numbers test={test.data} />}
     </section>
   );
@@ -29,10 +53,7 @@ export function Results({ test }: { test: Loaded<TestFile> }) {
 
 function Numbers({ test }: { test: TestFile }) {
   return (
-    <>
-      <p>
-        {test.questions} questions, {test.documents} documents. For each question the right scheme is known.
-      </p>
+    <div>
       <Chart test={test} />
       {/* On a phone the rows become blocks. The roles are written out, because some browsers forget that it
           is a table when its parts are shown in another way. */}
@@ -76,33 +97,24 @@ function Numbers({ test }: { test: TestFile }) {
           ))}
         </tbody>
       </table>
-      <dl className={styles.terms}>
-        <dt>MRR@10</dt>
-        <dd>
-          A question counts 1 if the right scheme is at place 1, 1/2 at place 2, and so on to 1/10. After that it counts
-          0. This is the average.
-        </dd>
-        <dt>BM25</dt>
-        <dd>The keyword search, the one in the box above.</dd>
-        <dt>Title-only search</dt>
-        <dd>It reads the titles alone. It shows how far names alone get, and nothing is claimed about it.</dd>
-      </dl>
-      <h3>What stands behind the three sentences at the top</h3>
-      <p>
-        One search is called better only if the 95% range of the difference in MRR@10 does not include 0. This rule was
-        fixed before the test. Whether two lines in the chart overlap decides nothing: every question went to all
-        searches, so the difference is measured question by question.
-      </p>
-      <ul className={styles.differences}>
-        {test.differences.map(({ first, second, difference }) => {
-          const [value, low, high] = difference["mrr@10"];
-          return (
-            <li key={`${first} ${second}`}>
-              {NAMES[first]} minus {NAMES[second]}: {three(value)} ({range(low, high)})
-            </li>
-          );
-        })}
-      </ul>
-    </>
+      <div className={`${form.block} ${styles.behind}`}>
+        <h3>What stands behind the three sentences at the top</h3>
+        <p>
+          One search is called better only if the 95% range of the difference in MRR@10 does not include 0. This rule
+          was fixed before the test. Whether two lines in the chart overlap decides nothing: every question went to all
+          searches, so the difference is measured question by question.
+        </p>
+        <ul className={styles.differences}>
+          {test.differences.map(({ first, second, difference }) => {
+            const [value, low, high] = difference["mrr@10"];
+            return (
+              <li key={`${first} ${second}`}>
+                {NAMES[first]} minus {NAMES[second]}: {three(value)} ({range(low, high)})
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+    </div>
   );
 }

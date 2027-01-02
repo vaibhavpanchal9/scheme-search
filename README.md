@@ -119,13 +119,22 @@ python3.12 -m venv .venv
 .venv/bin/python -m schemesearch.cli "a question"   # the keyword search
 ```
 
-**The page** needs Node 26. For now it shows made-up data, and it says so at the top.
+**The page** needs Node 26. These commands show it with made-up data, and it says so at the top.
 
 ```
 npm --prefix web ci
 .venv/bin/python -m schemesearch.web_index check    # the index, and what Python finds
 npm --prefix web run check                          # lint, types, tests, the same as Python, build
 npm --prefix web run dev                            # open the page on this computer
+```
+
+And these show it with the real results:
+
+```
+.venv/bin/python -m schemesearch.page write         # the real files of the page
+npm --prefix web run build
+.venv/bin/python -m schemesearch.page check         # is the built page the real one?
+npm --prefix web run preview
 ```
 
 **The vectors** are in `artifacts/`, so nobody has to make them again. Whoever wants to needs about
@@ -157,6 +166,7 @@ No AI writes or rewords a question. The plan is [SPEC.md](SPEC.md), and the rule
   [copyright policy](https://www.myscheme.gov.in/copyright-policy) allows to reproduce them accurately and
   with the source named. They may have changed since they were saved.
 - **The model:** MIT. It is not in this repository.
+- **The typeface of the page**, Archivo: [SIL Open Font License](web/src/fonts/OFL.txt).
 
 [data/ATTRIBUTION.md](data/ATTRIBUTION.md) names every article and every page, with link and date.
 

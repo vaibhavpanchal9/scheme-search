@@ -1,0 +1,290 @@
+.desk {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.35rem 2rem;
+  align-items: center;
+  margin-top: 1.4rem;
+}
+
+.desk > :is(.paper, .waiting, p[role="alert"]) {
+  grid-column: 1 / -1;
+}
+
+.desk > ul {
+  grid-row: 1;
+  grid-column: 2;
+  justify-self: end;
+}
+
+.desk > .lead {
+  grid-column: 1 / -1;
+}
+
+.waiting {
+  min-height: 15rem;
+}
+
+.paper {
+  --head: 10.5rem;
+  --tail: 6rem;
+  --row: 2.9rem;
+  --foot: 2rem;
+  margin-top: 0.35rem;
+  border: 1.5px solid var(--rule);
+  background: var(--paper);
+}
+
+/* The wide sheet: four rows with their names and counts, and over them one button for each column. */
+.rows {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(4, var(--row)) var(--foot);
+  grid-template-columns: var(--head) minmax(0, 1fr) var(--tail);
+}
+
+.who {
+  grid-column: 1;
+  display: grid;
+  align-content: center;
+  padding: 0 0.75rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--pink);
+  line-height: 1.25;
+}
+
+.who strong {
+  font-stretch: 94%;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.who span {
+  font-size: 0.875rem;
+  font-stretch: 90%;
+}
+
+.count {
+  grid-column: 3;
+  display: grid;
+  align-content: center;
+  padding: 0 0.75rem 0 0.9rem;
+  border-bottom: 1px solid var(--rule);
+  border-left: 1px solid var(--rule);
+  font-size: 0.875rem;
+  font-stretch: 90%;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.count b {
+  font-size: 1.1875rem;
+  font-stretch: 100%;
+  font-weight: 800;
+}
+
+.columns {
+  position: relative;
+  grid-row: 1 / -1;
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(var(--questions), minmax(0, 1fr));
+}
+
+/* The lines between the rows go over the columns, and every tenth column has a line. */
+.columns::after {
+  position: absolute;
+  inset: 0 0 var(--foot);
+  background: repeating-linear-gradient(
+    transparent 0 calc(var(--row) - 1px),
+    var(--rule) calc(var(--row) - 1px) var(--row)
+  );
+  content: "";
+  pointer-events: none;
+}
+
+.column {
+  position: relative;
+  display: grid;
+  grid-template-rows: repeat(4, var(--row)) var(--foot);
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  justify-items: center;
+  align-items: center;
+}
+
+.column:hover {
+  background: var(--pink);
+  color: inherit;
+}
+
+.column[aria-pressed="true"] {
+  background: var(--screen);
+  color: inherit;
+}
+
+.column:focus-visible {
+  z-index: 1;
+  outline-offset: 0;
+}
+
+.column:nth-child(10n):not(:last-child) {
+  box-shadow: inset -1px 0 var(--screen);
+}
+
+/* Where the columns are narrower than a bubble, the bubbles get narrower too. */
+.column > [data-level] {
+  width: min(0.72rem, 100% - 2px);
+}
+
+.number {
+  display: grid;
+  align-self: stretch;
+  grid-template-rows: 0.65rem 1fr;
+  color: var(--deep);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  justify-items: center;
+}
+
+.number svg {
+  grid-row: 1;
+  align-self: end;
+}
+
+.number span {
+  grid-row: 2;
+  align-self: center;
+  /* A number is wider than its column. It may stand over the columns next to it. */
+  margin: 0 -1rem;
+}
+
+.column[aria-pressed="true"] .number span {
+  padding: 0 0.2rem;
+  background: var(--pencil);
+  color: var(--paper);
+}
+
+[aria-pressed="true"] [data-level="missed"] {
+  border-color: var(--deep);
+}
+
+/* The small sheet: a block for each search, and lines of ten. */
+.blocks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.blocks > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  border-bottom: 1px solid var(--rule);
+}
+
+.blocks > div:nth-child(odd) {
+  border-right: 1px solid var(--rule);
+}
+
+.blocks .who,
+.blocks .count {
+  grid-row: 1;
+  grid-column: auto;
+  padding: 0.35rem 0.6rem 0.4rem;
+  border: 0;
+  background: var(--pink);
+  line-height: 1.3;
+}
+
+.lines {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.75rem repeat(10, minmax(0, 1fr));
+  padding: 0.25rem 0.25rem 0.35rem 0;
+}
+
+.line {
+  grid-column: 1;
+  align-self: center;
+  color: var(--deep);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cell {
+  position: relative;
+  display: grid;
+  min-height: 1.95rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  place-items: center;
+}
+
+.cell:hover {
+  background: var(--pink);
+}
+
+.cell[aria-pressed="true"] {
+  background: var(--screen);
+}
+
+.cell [data-level] {
+  width: 1.05rem;
+  height: 1.45rem;
+}
+
+.cell svg {
+  position: absolute;
+  top: 0.15rem;
+  right: 0.1rem;
+}
+
+/* The one movement of the page: the pencil fills the sheet, from the first question to the last. */
+@media (prefers-reduced-motion: no-preference) {
+  .paper [data-level]::before {
+    animation: fill 0.45s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+    animation-delay: calc(0.15s + var(--place) * 11ms);
+  }
+
+  @keyframes fill {
+    from {
+      clip-path: inset(100% 0 0);
+    }
+  }
+}
+
+@media (max-width: 63.99em) {
+  .desk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .desk > ul {
+    grid-row: auto;
+    grid-column: 1;
+    justify-self: start;
+  }
+}
+
+@media (max-width: 40em) {
+  .desk {
+    margin-top: 2rem;
+  }
+
+  .waiting {
+    min-height: 70rem;
+  }
+
+  .blocks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .blocks > div:nth-child(odd) {
+    border-right: 0;
+  }
+}

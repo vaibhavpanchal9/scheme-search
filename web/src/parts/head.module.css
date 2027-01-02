@@ -1,0 +1,240 @@
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem 2.5rem;
+  align-items: start;
+}
+
+.madeUp {
+  grid-column: 1 / -1;
+  margin-bottom: -0.5rem;
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--pencil);
+  background: var(--paper);
+}
+
+.head h1 {
+  font-size: clamp(2.5rem, calc((100vw - 38rem) / 10.2), 4rem);
+  font-stretch: 112%;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.head h1 span {
+  display: block;
+  white-space: nowrap;
+}
+
+.what {
+  max-width: 44rem;
+  margin-top: 0.8rem;
+  line-height: 1.45;
+}
+
+.not {
+  margin-top: 0.6rem;
+  font-weight: 700;
+}
+
+/* On a wide screen the search box is already on the first screen. */
+.go {
+  display: none;
+}
+
+.boxes {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto 1fr;
+  gap: 0.75rem 1.5rem;
+}
+
+.name {
+  grid-column: 1 / 3;
+}
+
+.name a {
+  display: block;
+  width: max-content;
+  text-decoration: none;
+}
+
+.date {
+  grid-column: 3;
+  grid-row: 1 / 3;
+}
+
+.label {
+  margin-bottom: 0.25rem;
+  color: var(--deep);
+  font-size: 0.875rem;
+  font-stretch: 84%;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.cells,
+.digits {
+  display: grid;
+  width: max-content;
+  border: 1.5px solid var(--rule);
+  background: var(--paper);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.cells {
+  grid-auto-columns: 1.75rem;
+  grid-auto-flow: column;
+}
+
+.digits {
+  grid-template-columns: repeat(8, 1.5rem);
+}
+
+.cell,
+.gap,
+.digits b {
+  display: grid;
+  height: 1.8rem;
+  border-left: 1px solid var(--screen);
+  font-weight: 600;
+  place-items: center;
+}
+
+.digits b {
+  margin-bottom: 0.15rem;
+  border-bottom: 1.5px solid var(--rule);
+}
+
+.cell:first-child,
+.digits span:first-child b {
+  border-left: 0;
+}
+
+/* Two lines for the two names. On a phone it is one line, with an empty box between them. */
+.name .cells {
+  grid-template-columns: repeat(7, 1.75rem);
+  grid-auto-flow: row;
+}
+
+.name a:hover .cells {
+  background: var(--pencil);
+  color: var(--paper);
+}
+
+.name .gap {
+  display: none;
+}
+
+.gap + .cell {
+  border-left: 0;
+}
+
+.gap ~ .cell {
+  border-top: 1px solid var(--screen);
+}
+
+.digits i {
+  display: grid;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin: 0 auto 0.1rem;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  color: var(--deep);
+  font-size: 0.5625rem;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1;
+  place-items: center;
+}
+
+.digits .filled {
+  border-color: var(--pencil);
+  background: var(--pencil);
+  color: transparent;
+  forced-color-adjust: none;
+  print-color-adjust: exact;
+}
+
+@media (forced-colors: active) {
+  .digits .filled {
+    border-color: CanvasText;
+    background: CanvasText;
+  }
+}
+
+@media (max-width: 63.99em) {
+  .head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .head h1 {
+    font-size: clamp(2rem, 8.6vw, 4rem);
+  }
+
+  .not {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+    align-items: center;
+  }
+
+  .go {
+    display: block;
+    order: -1;
+    padding: 0.65rem 1.25rem;
+    background: var(--pencil);
+    color: var(--paper);
+    text-decoration: none;
+  }
+
+  .boxes {
+    justify-content: start;
+  }
+}
+
+@media (max-width: 40em) {
+  .head h1 {
+    font-size: clamp(2.25rem, 11.4vw, 3.25rem);
+    font-stretch: 104%;
+  }
+
+  .head h1 span {
+    display: inline;
+    white-space: normal;
+  }
+
+  .what {
+    margin-top: 0.75rem;
+  }
+
+  /* Only the name: one line, one box for each letter. */
+  .count,
+  .times,
+  .date {
+    display: none;
+  }
+
+  .name .cells {
+    grid-template-columns: none;
+    grid-auto-columns: clamp(1.2rem, 5.7vw, 1.75rem);
+    grid-auto-flow: column;
+    font-size: 0.9375rem;
+  }
+
+  .name .gap {
+    display: grid;
+  }
+
+  .name :is(.cell, .gap) {
+    height: 1.6rem;
+    border-top: 0;
+  }
+
+  .gap + .cell {
+    border-left: 1px solid var(--screen);
+  }
+}

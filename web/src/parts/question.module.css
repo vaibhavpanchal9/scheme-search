@@ -1,0 +1,193 @@
+.open {
+  display: grid;
+  grid-template-columns: 19rem minmax(0, 1fr);
+  border: 1.5px solid var(--rule);
+  border-top: 0;
+  background: var(--paper);
+}
+
+.asked {
+  padding: 1.25rem 1.5rem 1.5rem;
+  background: var(--screen);
+}
+
+.asked h2 {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  font-size: 1.0625rem;
+  font-stretch: 100%;
+  letter-spacing: 0;
+}
+
+.asked blockquote {
+  margin: 0.4rem 0 0.9rem;
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.32;
+  text-wrap: pretty;
+}
+
+.scheme strong {
+  font-weight: 700;
+}
+
+.steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  margin-top: 1.1rem;
+}
+
+.steps > :nth-child(3) {
+  flex-basis: 100%;
+}
+
+/* On a wide screen the sheet is in sight anyway. */
+.back {
+  display: none;
+}
+
+.waiting {
+  min-height: 24rem;
+  padding: 1.25rem 1.5rem;
+}
+
+/* The four lists, side by side. */
+.answers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.answers > div {
+  padding: 1.25rem 1rem;
+}
+
+.answers > div + div {
+  border-left: 1px solid var(--screen);
+}
+
+.answers h3 {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.place {
+  min-height: 2.7em;
+  margin: 0.35rem 0 0.75rem;
+}
+
+.answers ol {
+  counter-reset: place;
+}
+
+.answers li {
+  position: relative;
+  padding: 0.5rem 0.5rem 0.5rem 1.6rem;
+  margin: 0 -0.5rem;
+  border-top: 1px solid var(--screen);
+  counter-increment: place;
+}
+
+.answers li::before {
+  position: absolute;
+  left: 0.5rem;
+  color: var(--deep);
+  content: counter(place);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.from {
+  display: block;
+  font-size: 0.875rem;
+}
+
+.answers .right {
+  background: var(--pencil);
+  color: var(--paper);
+}
+
+.answers .right::before {
+  color: inherit;
+}
+
+.right a {
+  font-weight: 600;
+}
+
+.right :focus-visible {
+  outline-color: var(--paper);
+}
+
+.tick {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+  font-weight: 700;
+}
+
+.tick svg {
+  width: 1rem;
+  height: 1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.25;
+}
+
+@media (max-width: 63.99em) {
+  .open {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .back {
+    display: block;
+    padding: 0.5rem 0;
+    font-weight: 600;
+  }
+
+  .answers {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .answers > div:nth-child(3) {
+    border-left: 0;
+  }
+
+  .answers > div:nth-child(n + 3) {
+    border-top: 1px solid var(--rule);
+  }
+}
+
+@media (max-width: 40em) {
+  .asked {
+    padding: 1rem 0.9rem 1.1rem;
+  }
+
+  .asked blockquote {
+    font-size: 1.1875rem;
+  }
+
+  .answers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .answers > div {
+    padding: 0.9rem;
+  }
+
+  .answers > div + div {
+    border-top: 1px solid var(--rule);
+    border-left: 0;
+  }
+
+  .place {
+    min-height: 0;
+    margin-bottom: 0.5rem;
+  }
+}

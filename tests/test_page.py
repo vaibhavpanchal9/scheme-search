@@ -1,4 +1,7 @@
-"""The real page: its files, the last check, and the workflow that publishes it (log entry 36)."""
+"""The real page: its files, the last check, and the workflow that publishes it (log entry 36).
+
+And what the page says without a result file, with its typeface (log entry 41).
+"""
 
 import json
 import re
@@ -89,6 +92,25 @@ def test_before_the_test_nothing_is_written_and_nothing_may_go_online(tmp_path):
         with pytest.raises(guard.NotAllowed, match="not scored"):
             step(folders)
     assert not (folders.root / "web").exists()
+
+
+# --- What the page says without a result file -------------------------------------------------
+
+
+def test_the_date_of_the_exam_and_how_often_it_ran_are_those_of_the_log():
+    log = (ROOT / "docs" / "decisions.md").read_text(encoding="utf-8")
+    runs = re.findall(r"^## (\S+) \(\d+\): the test was scored", log, flags=re.M)
+    facts = (ROOT / "web" / "src" / "data" / "exam.ts").read_text(encoding="utf-8")
+    assert re.findall(r'^export const EXAM_DAY = "(.*)";$', facts, flags=re.M) == [runs[0]]
+    assert re.findall(r"^export const TIMES_RUN = (\d+);$", facts, flags=re.M) == [str(len(runs))]
+
+
+def test_the_only_typeface_is_archivo_with_its_licence():
+    fonts = ROOT / "web" / "src" / "fonts"
+    assert sorted(path.name for path in fonts.iterdir()) == ["OFL.txt", "archivo.woff2"]
+    licence = (fonts / "OFL.txt").read_text(encoding="utf-8")
+    assert "Archivo" in licence.splitlines()[0]
+    assert "SIL OPEN FONT LICENSE" in licence
 
 
 # --- The workflow ---------------------------------------------------------------------------------
