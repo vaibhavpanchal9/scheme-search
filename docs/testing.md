@@ -106,7 +106,8 @@ page gives no count.
 - The model does not run in CI. CI works from the saved vectors.
 - The saved official pages are not in the repository. So CI cannot read them again. It checks the texts that
   were made from them.
-- The page was not opened on a real phone or in Safari.
+- No program checks the page on a real phone or in Safari. Vaibhav opened the live page in both, by hand, on
+  2 January 2027, and it looked fine.
 - The order of the steps that put the page online is tested as text only. They ran twice on 2 January 2027,
   and each time the live page was then opened in Chrome, at 360 and 1280 pixels
   ([entry 42](decisions.md#2027-01-02-42-the-page-is-online),

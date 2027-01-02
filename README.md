@@ -122,6 +122,10 @@ What the tests hold, and how we know that they can fail, is in [docs/testing.md]
 - **Only 70 test questions.** Small differences between the methods cannot be seen. Three claims are made
   from the same test, each with its own 95% range. So the chance that at least one of them is wrong is
   higher than for a single claim.
+- **BM25 was not tested at its own best setting from dev.** One setting was chosen for all searches, by the
+  best average of BM25 and meaning search on the 30 dev questions. For BM25 alone, another setting had a
+  higher MRR@10 there: 0.386 with passages of 150 words and no title, against 0.336 with the chosen setting
+  ([the numbers](results/dev_choice.json)). With 30 questions this can be chance.
 - **One person wrote all the questions.** Other people ask in other ways.
 - **The text was not hidden while the questions were written.** They were prepared outside the tool that hides
   it, and entered afterwards. All of them passed the same check of the wording before the freeze

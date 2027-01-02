@@ -7,6 +7,8 @@ import made_up
 import pytest
 
 from schemesearch import guard, readme
+from schemesearch.chunk import SETTINGS, name_of
+from schemesearch.evaluate import three
 from schemesearch.folders import Folders
 from schemesearch.questions import DEV, TOTAL
 from schemesearch.text import words
@@ -18,6 +20,12 @@ WIKI, OFFICIAL = MANIFEST["wikipedia"]["pages_kept"], MANIFEST["official"]["sche
 SAVED, TEST = MANIFEST["official"]["pages_saved"], TOTAL - DEV
 LOSES = README.partition("\n## Where each method loses\n")[2].partition("\n## ")[0]
 RESULT = json.loads((FOLDERS.results / "test.json").read_text(encoding="utf-8"))["by_question"]
+
+CHOICE = json.loads((FOLDERS.results / "dev_choice.json").read_text(encoding="utf-8"))
+# For BM25 alone: the length and the title of its best setting on dev, and its number there.
+BM25 = {setting: CHOICE["mrr@10"][name_of(*setting)]["bm25"] for setting in SETTINGS}
+OWN = max(BM25, key=BM25.get)
+ON_DEV = {three(BM25[OWN]), three(CHOICE["mrr@10"][CHOICE["chosen"]]["bm25"]), str(OWN[0])}
 
 # Every number outside the markers. A new one has to be written down here, with its reason.
 FROM_FILES = {str(n) for n in (WIKI + OFFICIAL, WIKI, OFFICIAL, SAVED, TOTAL, DEV, TEST)}
@@ -43,7 +51,7 @@ def test_outside_the_markers_every_number_is_known():
     text = re.sub(r"`[^`]*`|\]\([^)]*\)|\]\[e\d+\]|[Ee]ntry \d+", " ", text)
     text = re.sub(r"MRR@10|BM25|sha256", " ", text)
     numbers = set(re.findall(r"\d+(?:[.,/]\d+)*%?", text))
-    assert numbers - FROM_FILES - FIXED == set()
+    assert numbers - FROM_FILES - ON_DEV - FIXED == set()
 
 
 @pytest.mark.parametrize(
@@ -60,6 +68,20 @@ def test_outside_the_markers_every_number_is_known():
 )
 def test_the_counts_in_the_text_are_those_of_the_files(sentence):
     assert sentence in " ".join(README.split())
+
+
+def test_the_setting_that_was_better_for_bm25_on_dev_is_named():
+    length, with_title = OWN
+    assert name_of(*OWN) != CHOICE["chosen"]
+    chosen = CHOICE["mrr@10"][CHOICE["chosen"]]
+    assert chosen["average"] == max(row["average"] for row in CHOICE["mrr@10"].values())
+    assert (
+        f"by the best average of BM25 and meaning search on the {DEV} dev questions. "
+        f"For BM25 alone, another setting had a higher MRR@10 there: {three(BM25[OWN])} "
+        f"with passages of {length} words and {'the' if with_title else 'no'} title, "
+        f"against {three(chosen['bm25'])} with the chosen setting "
+        f"([the numbers](results/dev_choice.json)). With {DEV} questions this can be chance."
+    ) in " ".join(README.split())
 
 
 # --- "Where each method loses" --------------------------------------------------------------------

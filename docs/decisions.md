@@ -1039,3 +1039,15 @@ kinds of screens. It fails on the old sheet. It passes on the new one, with the 
 run is https://github.com/vaibhavpanchal9/scheme-search/actions/runs/53295203000. Afterwards the live page was
 opened in Chrome at 360 and 1280 pixels. The new sheet is there, the three data files are the real ones, a click
 opens its question, and a search works.
+
+## 2027-01-02 (44): no Tier 2
+
+The gate of SPEC.md, section 11, asks on Sunday at 12:00 if Tier 2 is built: a live hybrid search for any
+question. Vaibhav's answer is **no**. It was given on Saturday, 2 January 2027, before the gate.
+
+- The project is complete without it. SPEC.md, section 8, calls Tier 1 alone a deployed, working project.
+- The model would need a server.
+- Then the page could no longer say that nothing a person types is sent anywhere.
+
+So the search box stays keyword search only, and it says so. What meaning search and hybrid search found for the
+100 questions stays on the page.

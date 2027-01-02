@@ -158,4 +158,5 @@ Checks that put faults into the code run with the network blocked.
   https://vaibhavpanchal9.github.io/scheme-search/
   A push does not change it. Only the workflow `page.yml` does, started by hand, with a yes.
 - After the test: the analysis and the README's numbers are written from the result, log entries (35), (36).
-- Everything else waits. The stages and their "done when" are in SPEC.md, section 11.
+- Tier 2, the live hybrid search: the answer is no, log entry (44).
+- The last step of the plan is the tag v1.0 (SPEC.md, sections 11 and 14).
