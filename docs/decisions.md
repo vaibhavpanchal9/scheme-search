@@ -997,3 +997,21 @@ check in Chrome leaves out the columns by name and measures all other controls.
 
 **The tests.** The page tests change where the page changes. What they protect stays: the claims, the numbers,
 the ranges, the marks at the right scheme, and the dev questions apart.
+
+## 2027-01-02 (42): the page is online
+
+The address is https://vaibhavpanchal9.github.io/scheme-search/. Vaibhav saw the pictures of the real page
+first and then gave the yes.
+
+- **Date:** 2 January 2027, 17:06 Indian time.
+- **Commit:** `43e159325d3b1c62afb2f128b5660000388bd54d`.
+- **How:** the workflow `page.yml` of entry (36), started once by hand. Its checks passed, and then it compared
+  the built page with the result files, byte for byte. The run is
+  https://github.com/vaibhavpanchal9/scheme-search/actions/runs/53291730231.
+
+**Looked at afterwards,** in Chrome at 360 and 1280 pixels. Every file loads, and nothing comes from another
+server. The three data files are the real ones, byte for byte. A click in the sheet opens its question, and a
+search shows its first 5 documents. This was done once, on one computer, by a script that is not in the
+repository.
+
+**What follows.** A push does not change the page. Whoever wants to change it starts the workflow again.

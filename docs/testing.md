@@ -101,5 +101,7 @@ page gives no count.
 - The saved official pages are not in the repository. So CI cannot read them again. It checks the texts that
   were made from them.
 - The page was not opened on a real phone or in Safari.
-- The step that puts the page online has not run yet. Its order is tested as text only.
+- The order of the steps that put the page online is tested as text only. They ran on 2 January 2027. Then the
+  live page was opened in Chrome once, at 360 and 1280 pixels
+  ([entry 42](decisions.md#2027-01-02-42-the-page-is-online)). No test looks at it after that.
 - No test can say whether a question is a good one, or whether its scheme is the only right answer.

@@ -3,7 +3,7 @@
 scheme-search measures which kind of search finds the right Indian government scheme for a question in
 plain words.
 
-**Live page:** *not online yet. The link comes here.*
+**Live page:** [`vaibhavpanchal9.github.io/scheme-search`](https://vaibhavpanchal9.github.io/scheme-search/)
 
 This is a search test and not an official source. It is not connected to myScheme or to the Government
 of India.
