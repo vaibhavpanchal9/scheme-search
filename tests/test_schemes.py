@@ -90,6 +90,22 @@ def test_the_order_names_every_scheme_once():
                 "results/dev_tables.md",
             ),
         ),
+        (
+            "the 70 test questions are frozen",
+            (
+                "questions/test.tsv",
+                "data/wiki.jsonl",
+                "data/official.jsonl",
+                "data/schemes.tsv",
+                "questions/order.md",
+                "questions/dev.tsv",
+                "artifacts/passages_150.npy",
+                "artifacts/passages_150_title.npy",
+                "artifacts/passages_300.npy",
+                "artifacts/passages_300_title.npy",
+                "results/dev_choice.json",
+            ),
+        ),
     ],
 )
 def test_the_frozen_files_are_the_ones_that_the_log_names(heading, paths):

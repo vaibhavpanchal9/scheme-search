@@ -834,3 +834,79 @@ checks of `ci.yml`, then the build and `page check`, and only then the deploy.
 **The browser's search.** SPEC.md section 8 promises that its check against Python uses the questions too.
 From now on it uses the 30 dev questions, and the test questions only if `results/test.json` exists. It
 prints only how many are the same.
+
+## 2027-01-02 (37): how the 100 questions were written
+
+Written before the freeze of `questions/test.tsv`. The first three points are what Vaibhav says.
+
+- Vaibhav wrote all 100 questions, without any AI.
+- Before the freeze Vaibhav repaired two questions in the tool. Question 38 had copied words. Question 50
+  had a word of the title without a note. So their lines are the last two of `questions/test.tsv`.
+- No scheme was skipped. This also holds for the few overview pages, laws and organisations in the list.
+- What follows from the last point: for a question about an overview page, a law or an organisation, other
+  documents can fit as well. Only the documents of its own scheme count as right. The README names this
+  under "What is weak or missing", and part 6 of entry (38) says what happens with such a case.
+
+## 2027-01-02 (38): the 70 test questions are frozen, and the rules before the test is scored
+
+Written, committed and pushed before any search has run on a test question.
+
+**1. The questions.** Vaibhav wrote all 70, numbers 31 to 100: 47 in English and 23 in Hinglish. From now on
+none of them changes. A wrong one stays and is named in the README.
+
+| File | sha256 |
+|---|---|
+| `questions/test.tsv` | `00729d5e71aeda40e124592b72ae7b8b672fe86b6cbfca47059d970df58f6bb8` |
+
+- Skipped schemes: 0, so there is no `questions/skipped.tsv`.
+- The check of the wording, counted from the column `note`: 12 of 70 questions were flagged while they were
+  written. 5 were reworded, and 8 kept a word of the title, 2 of these the name of a place. Question 38
+  is not in these numbers, because its `note` is empty: an earlier version had copied words, see entry
+  (37). Now nothing is flagged, and no two of the 100 questions have the same text.
+
+**2. The methods and the setting.** Title-only search, BM25 (k1 = 1.2, b = 0.75), meaning search with
+`intfloat/multilingual-e5-small`, and hybrid search (k = 60), as in the entries (11) to (13) and (18).
+All of them use the chosen setting: `passages_300_title`. Dev has chosen it by choice 7 of entry (11), see
+entry (34).
+
+| File | sha256 |
+|---|---|
+| `data/wiki.jsonl` | `e23b93302852ef2e892d54ae4dbbb790662b0c43966c382c19e12946a74cb6bd` |
+| `data/official.jsonl` | `a7378f9ba94b27ffaf715e08a39d04a5898dc1afb63cca9d99309c695799840c` |
+| `data/schemes.tsv` | `3f5453139b1c22f10ed7ec3c3ca7508f34b3669543d5ce16563ccd27001f8ff6` |
+| `questions/order.md` | `115759c0b01c2cd5f3e4f4dc0f6789a84378ca2794495cb881527ee2700af410` |
+| `questions/dev.tsv` | `d0d63c77a3e180ed1d6b136b493a736e8d50946f26ffd8b211c520a9bbd39a71` |
+| `artifacts/passages_150.npy` | `1d1293bdbba3eefdda764f7fa0e4433fb9b1782b398a5755f8c0917639738a21` |
+| `artifacts/passages_150_title.npy` | `36831886c281288e3e5d32a284d8b8b5dbd3047b2a1fd71ba2dae7dd62dfc354` |
+| `artifacts/passages_300.npy` | `9036666abe7844e98978412663f2adfad90f50f94bbe04886ce4177b19cb2b0f` |
+| `artifacts/passages_300_title.npy` | `8f57eba4e857a1aabb9c0cce2bbe84e4f8f083f7eb7882dee3d70767d2d1364b` |
+| `results/dev_choice.json` | `3eb37000390f91d38b35b586dcf706ae76c365539b5b1b6b46a6c6e4ab562329` |
+
+The code is the one of commit `fbc4f244990c2f6d0e022a85057f24c8cf451e82`. Until the test is
+scored, nothing in `schemesearch/` changes, except for such a correction as part 6 allows.
+
+**3. What may be claimed.** For the three pairs of entry (17): "A is better than B" only if the 95% range of
+their difference in MRR@10 on the test does not include 0. Otherwise: "this test cannot tell them apart". The
+README and the page take these sentences word for word from `results/test.json`.
+
+**4. What is looked at besides.** Only the views of entry (17) and the analysis of entry (35). No claim is
+made from them.
+
+**5. The live page.** The static page runs keyword search only, and it says so. If Tier 2 is built, its
+default is the method with the highest MRR@10 on dev with the chosen setting. The result of the test does not
+change that.
+
+**6. The test is scored once.**
+
+- The order: this entry is on GitHub. Then the vectors of the 70 questions, then
+  `python -m schemesearch.evaluate test`, then `evaluate check`, the analysis and the README.
+- If the program stops with an error before `results/test.json` is there, the error is corrected and
+  written into the log, and the test starts again. Nothing of the stopped run is looked at. The correction
+  may only make the program run. It changes nothing in the methods, the setting or the rules.
+- If a mistake in the code is found after the scoring, `results/test.json` stays as it is, and the
+  README names the mistake. The corrected numbers get their own file with the label "after the test". If a
+  number changes, the README shows both results side by side. A claim stays only if both results support it.
+- If a search finds a document that also answers a question but does not belong to its scheme, the
+  place stays as it is and no label is changed. The README may name such cases.
+
+**7. When Vaibhav sees the results of dev.** From this entry on, as entry (33) says.

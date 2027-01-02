@@ -52,10 +52,8 @@ A second job does the same for `web/`, and checks the browser's search against P
 .venv/bin/python -m schemesearch.cli "a question"        # search, with BM25 or the titles alone
 ```
 
-**Show no search result on the real documents** before the questions are frozen (log entry 11).
-
-**Show Vaibhav nothing of dev's results** before `test.tsv` is frozen: no number, no ranking, no example,
-and not which method was better (log entry 33). Do not print `results/`.
+All 100 questions are frozen since 2 January 2027, so Vaibhav may see dev's results now (log entries 33
+and 38). **The test questions still wait:** no vectors of them and no search on them before Vaibhav says so.
 
 ```
 .venv/bin/python -m pip install -r requirements-model.txt   # ask first: only to make vectors
@@ -137,10 +135,13 @@ Checks that put faults into the code run with the network blocked.
 - Stage 2 (words, passages, BM25, title-only search, hybrid, metrics, bootstrap, command line): the
   code is done on 1 January 2027. The choices are in the log entries (11) and (12).
 - The 30 dev questions are frozen, and dev is scored, since 1 January 2027: log entries (31) to (34).
-  **`questions/dev.tsv` does not change any more.** Vaibhav sees nothing of the results yet (33).
+  **`questions/dev.tsv` does not change any more.**
+- The 70 test questions are frozen since 2 January 2027, log entries (37) and (38). **`questions/test.tsv`
+  does not change any more.** Entry (38) is the one of SPEC.md section 7. The test has not run yet. Until it
+  is scored, nothing in `schemesearch/` changes, except for a correction as part 6 of entry (38) allows.
 - Stage 3 (meaning search): the vectors of all passages are in `artifacts/` since 1 January 2027, log
-  entries (13) and (29). Those of the dev questions too (34). Those of the test questions wait for the
-  log entry of SPEC.md section 7.
+  entries (13) and (29). Those of the dev questions too (34). Those of the test questions wait for
+  Vaibhav's yes.
 - The tool for writing the questions, the scoring and its guard: the code is done on 1 January 2027,
   log entries (16) to (18). Tested on made-up data only.
 - Stage 4, first part: the keyword search in the browser and its check against Python are done on
@@ -148,6 +149,6 @@ Checks that put faults into the code run with the network blocked.
 - Stage 7, first version: the page is built with made-up data on 1 January 2027, log entries (20), (21)
   and (30). It reads three files: `index.json`, `test.json` and `dev.json`. It is not online. The way of the real files, the last check and the workflow `page.yml` are
   built and tested with made-up data, log entry (36). GitHub Pages is not switched on yet.
-- After the test: the analysis and the README's numbers are built, log entries (35) and (36). A draft of
-  the log entry before the test lies in `private/`. The README's line "In work until" has to go then.
+- After the test: the analysis and the README's numbers are built, log entries (35) and (36). The README's
+  line "In work until" has to go then.
 - Everything else waits. The stages and their "done when" are in SPEC.md, section 11.

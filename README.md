@@ -76,6 +76,9 @@ What the tests hold, and how we know that they can fail, is in [docs/testing.md]
   from the same test, each with its own 95% range. So the chance that at least one of them is wrong is
   higher than for a single claim.
 - **One person wrote all the questions.** Other people ask in other ways.
+- **Some documents are not about one scheme.** A few are overview pages, laws or organisations. For a
+  question about one of them, other documents can fit as well. Only the documents of its own scheme count
+  as right ([entry 37][e37]).
 - **No Hindi letters.** The questions are in English or Hinglish. The keyword search does not read Hindi
   letters at all.
 - **No written answers.** The project finds documents. It writes no answer and gives no advice.
@@ -147,3 +150,4 @@ No AI writes or rewords a question. The plan is [SPEC.md](SPEC.md), and the rule
 [e27]: docs/decisions.md#2027-01-01-27-the-pairs-are-decided-and-how-the-list-of-schemes-is-made
 [e28]: docs/decisions.md#2027-01-01-28-the-documents-are-frozen
 [e29]: docs/decisions.md#2027-01-01-29-the-vectors-of-the-passages-are-saved
+[e37]: docs/decisions.md#2027-01-02-37-how-the-100-questions-were-written
