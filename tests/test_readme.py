@@ -9,12 +9,15 @@ import pytest
 from schemesearch import guard, readme
 from schemesearch.folders import Folders
 from schemesearch.questions import DEV, TOTAL
+from schemesearch.text import words
 
 FOLDERS = Folders()
 README = (FOLDERS.root / "README.md").read_text(encoding="utf-8")
 MANIFEST = json.loads((FOLDERS.data / "manifest.json").read_text(encoding="utf-8"))
 WIKI, OFFICIAL = MANIFEST["wikipedia"]["pages_kept"], MANIFEST["official"]["schemes"]
 SAVED, TEST = MANIFEST["official"]["pages_saved"], TOTAL - DEV
+LOSES = README.partition("\n## Where each method loses\n")[2].partition("\n## ")[0]
+RESULT = json.loads((FOLDERS.results / "test.json").read_text(encoding="utf-8"))["by_question"]
 
 # Every number outside the markers. A new one has to be written down here, with its reason.
 FROM_FILES = {str(n) for n in (WIKI + OFFICIAL, WIKI, OFFICIAL, SAVED, TOTAL, DEV, TEST)}
@@ -34,7 +37,8 @@ def test_between_the_markers_stands_exactly_what_the_script_writes():
 
 def test_outside_the_markers_every_number_is_known():
     before, _, after = readme.parts(README)
-    text = re.sub(r"```.*?```", " ", before + after, flags=re.S)
+    assert after.count(LOSES) == 1  # its numbers have a test of their own, a stricter one
+    text = re.sub(r"```.*?```", " ", before + after.replace(LOSES, ""), flags=re.S)
     text = re.sub(r"^\[e\d+\]: .*$", " ", text, flags=re.M)  # the addresses of the log entries
     text = re.sub(r"`[^`]*`|\]\([^)]*\)|\]\[e\d+\]|[Ee]ntry \d+", " ", text)
     text = re.sub(r"MRR@10|BM25|sha256", " ", text)
@@ -56,6 +60,85 @@ def test_outside_the_markers_every_number_is_known():
 )
 def test_the_counts_in_the_text_are_those_of_the_files(sentence):
     assert sentence in " ".join(README.split())
+
+
+# --- "Where each method loses" --------------------------------------------------------------------
+
+
+def place(number, method):
+    return next(q for q in RESULT if q["id"] == f"q{number:03}")["methods"][method]["place"]
+
+
+def example(number):
+    """The question and its right document."""
+    question = next(q for q in RESULT if q["id"] == f"q{number:03}")
+    lines = [
+        json.loads(line)
+        for name in ("wiki.jsonl", "official.jsonl")
+        for line in (FOLDERS.data / name).read_text(encoding="utf-8").splitlines()
+    ]
+    (right,) = question["right"]
+    return question["question"], next(doc for doc in lines if doc["doc_id"] == right)
+
+
+def has_not(number, method):
+    assert place(number, method) is None
+    return "does not have it in the first 10"
+
+
+def test_every_number_in_where_each_method_loses_comes_from_the_result():
+    text = " ".join(LOSES.split())
+    places = [[method["place"] for method in q["methods"].values()] for q in RESULT]
+    titles = [q["methods"]["title"]["place"] for q in RESULT]
+    title_misses = sum(p is None or p > 5 for p in titles)
+    missed = [q for q, found in zip(RESULT, places, strict=True) if found == [None] * 4]
+    hinglish = sum(q["lang"] == "hinglish" for q in missed)
+    sentences = [
+        f"on the {TEST} test questions, and no claims.",
+        f"For {title_misses} of the {TEST} questions it does not have the right scheme in the "
+        "first 5.",
+        "In the three examples below it does not have it in the first 10 either.",
+        f"BM25 {has_not(49, 'bm25')}, and meaning search has it at place {place(49, 'meaning')}.",
+        f"Meaning search {has_not(47, 'meaning')}, although",
+        f"BM25 has it at place {place(47, 'bm25')}, and hybrid search at place "
+        f"{place(47, 'hybrid')}.",
+        f"meaning search has the right scheme at place {place(49, 'meaning')}, and hybrid search "
+        f"{has_not(49, 'hybrid')}.",
+        f"For {len(missed)} of the {TEST} questions no search has the right scheme in the "
+        "first 10.",
+        f"Of these {len(missed)}, {hinglish} are in Hinglish. "
+        f"Of all {TEST}, {sum(q['lang'] == 'hinglish' for q in RESULT)} are.",
+    ]
+    for number in (47, 49, 51):
+        question, document = example(number)
+        assert place(number, "title") is None
+        sentences += [
+            f'uestion {number}: "{question}"',
+            f"The right scheme is *{document['title']}*.",
+        ]
+    assert "q051" in [q["id"] for q in missed]
+    for sentence in sentences:
+        assert sentence in text, sentence
+        text = text.replace(sentence, " ")
+    # No other number may stand here. BM25 is a name, and question 49 is an example twice.
+    assert not re.search(r"\d", text.replace("BM25", "").replace("Question 49 again.", "", 1))
+
+
+def test_the_shared_words_of_the_examples_are_those_of_the_two_texts():
+    text = " ".join(LOSES.split())
+    shared = {}
+    for number in (47, 49):
+        question, document = example(number)
+        in_document = set(words(f"{document['title']} {document['text']}"))
+        shared[number] = [w for w in dict.fromkeys(words(question)) if w in in_document]
+    assert sorted(shared[49]) == sorted(["for", "and", "to", "is", "a"])
+    assert 'They share only "for", "and", "to", "is" and "a".' in text
+    assert {"house", "build", "loan", "interest"} <= set(shared[47])
+    assert 'both texts say "house", "build", "loan" and "interest".' in text
+
+
+def test_where_each_method_loses_makes_no_claim():
+    assert not re.search(r"\b(better|worse|best|worst|beats?|wins?|stronger|weaker)\b", LOSES)
 
 
 def test_the_readme_says_whether_the_test_has_run():

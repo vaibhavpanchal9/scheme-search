@@ -5,6 +5,12 @@ plain words.
 
 **Live page:** [`vaibhavpanchal9.github.io/scheme-search`](https://vaibhavpanchal9.github.io/scheme-search/)
 
+![The first screen of the page. It looks like the form of an exam, on pink paper, with the headline "Which
+search finds the right scheme?". Below it stand the three sentences of the result. Then comes the answer
+sheet: one row for each of the four searches, and one bubble for each of the 70 test questions. A full bubble
+means that the right scheme was at place 1. Under the sheet is the box of the keyword
+search.](docs/page.png)
+
 This is a search test and not an official source. It is not connected to myScheme or to the Government
 of India.
 
@@ -32,6 +38,32 @@ More: [all tables](results/test_tables.md), [where the methods differ](results/t
 and [every question with its top 10](results/test.json).
 
 <!-- end of results -->
+
+## Where each method loses
+
+These are observations on the 70 test questions, and no claims. The examples were picked by hand, after the
+test.
+
+- **Title-only search.** For 66 of the 70 questions it does not have the right scheme in the first 5. The
+  questions are written as a person asks who does not know its name. In the three examples below it does not
+  have it in the first 10 either.
+- **BM25.** Question 49: "I have chewed gutka for ten years and want to stop. Is there a government place that
+  gives counselling and medicine to quit?" The right scheme is *Tobacco cessation clinics in India*. BM25 does
+  not have it in the first 10, and meaning search has it at place 1. The person uses other words than the
+  document. They share only "for", "and", "to", "is" and "a".
+- **Meaning search.** Question 47: "We live in a mud house and have never owned a pucca one. Does the centre
+  give money or cheaper loan interest to build a first house?" The right scheme is *Pradhan Mantri Awas
+  Yojana*. Meaning search does not have it in the first 10, although both texts say "house", "build", "loan"
+  and "interest". BM25 has it at place 1, and hybrid search at place 7.
+- **Hybrid search.** Question 49 again. It can lose what one search alone has found: meaning search has the
+  right scheme at place 1, and hybrid search does not have it in the first 10.
+- **All four.** For 11 of the 70 questions no search has the right scheme in the first 10. Of these 11, 10 are
+  in Hinglish. Of all 70, 23 are. An example is question 51: "Papa ke paas 2 acre zameen hai. Suna hai kisano
+  ko saal me 3 baar 2000 rupay bank me aate hain, kaise milega?" The right scheme is *Pradhan Mantri Kisan
+  Samman Nidhi*.
+
+[The analysis](results/test_analysis.md) lists every question that all four miss. It also compares BM25,
+meaning search and hybrid search, question by question.
 
 ## How it works
 
@@ -97,6 +129,10 @@ What the tests hold, and how we know that they can fail, is in [docs/testing.md]
 - **Some documents are not about one scheme.** A few are overview pages, laws or organisations. For a
   question about one of them, other documents can fit as well. Only the documents of its own scheme count
   as right ([entry 37][e37]).
+- **The search box on the live page is keyword search only.** Meaning search and hybrid search need the model,
+  and there is no server for it.
+- **No second model sorts the best results again.** Such a model is called a reranker. It reads the question
+  and a document together. It was not built, so this project cannot say what it would change.
 - **No Hindi letters.** The questions are in English or Hinglish. The keyword search does not read Hindi
   letters at all.
 - **No written answers.** The project finds documents. It writes no answer and gives no advice.
