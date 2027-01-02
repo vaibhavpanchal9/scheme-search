@@ -1,13 +1,13 @@
 .open {
   display: grid;
-  grid-template-columns: 19rem minmax(0, 1fr);
+  grid-template-columns: calc(var(--side) + var(--ten)) minmax(0, 1fr);
   border: 1.5px solid var(--rule);
   border-top: 0;
   background: var(--paper);
 }
 
 .asked {
-  padding: 1.25rem 1.5rem 1.5rem;
+  padding: 1.25rem 1rem 1.5rem;
   background: var(--screen);
 }
 
@@ -143,6 +143,10 @@
 @media (max-width: 63.99em) {
   .open {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .asked {
+    padding: 1.25rem 1.5rem 1.5rem;
   }
 
   .back {

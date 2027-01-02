@@ -1,5 +1,5 @@
 import { useId, useMemo, useState } from "react";
-import { inOrder, levelOf, numberOf } from "../data/sheet.ts";
+import { inOrder, inTens, levelOf, numberOf, reach } from "../data/sheet.ts";
 import { type DevFile, METHODS, type Method, type Question, type TestFile } from "../data/types.ts";
 import type { Loaded } from "../data/useFile.ts";
 import type { IndexFile, Shown } from "../search/bm25.ts";
@@ -9,7 +9,6 @@ import form from "./form.module.css";
 import { Hinglish, Legend, Mark } from "./Mark.tsx";
 import styles from "./questions.module.css";
 
-const PAGE = 10;
 const SHORT: Record<Method, string> = { title: "Title-only", bm25: "BM25", meaning: "Meaning", hybrid: "Hybrid" };
 
 type Props = { test: Loaded<TestFile>; dev: Loaded<DevFile>; index: Loaded<IndexFile> };
@@ -25,7 +24,7 @@ export function Questions({ test, dev, index }: Props) {
       note: "They only served to choose the settings.",
       members: useInOrder(dev),
     },
-  ].map((group) => ({ ...group, pages: inPages(group.members) }));
+  ].map((group) => ({ ...group, pages: inTens(group.members) }));
   const all = groups.flatMap(({ pages, name, note }) => pages.map((members) => ({ members, name, note })));
   const page = all.find(({ members }) => members[0]?.id === first) ?? all[0];
   const count = groups.reduce((sum, { members }) => sum + members.length, 0);
@@ -145,13 +144,3 @@ function Row({ question, documents }: { question: Question; documents: Shown[] |
 
 const useInOrder = (file: Loaded<DevFile>) =>
   useMemo(() => (file.state === "ready" ? inOrder(file.data.by_question) : []), [file]);
-
-/** Questions 31 to 40, 41 to 50, and so on. */
-function inPages(questions: Question[]): Question[][] {
-  const pages: Question[][] = [];
-  for (let from = 0; from < questions.length; from += PAGE) pages.push(questions.slice(from, from + PAGE));
-  return pages;
-}
-
-const reach = (page: Question[], to = " to ") =>
-  `${numberOf(page[0] as Question)}${to}${numberOf(page[page.length - 1] as Question)}`;

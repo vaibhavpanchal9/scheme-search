@@ -1,14 +1,15 @@
 /* One bubble: printed empty, and filled by pencil. */
 .mark {
+  --ring: var(--pencil);
   position: relative;
   display: block;
   flex: none;
   width: 0.72rem;
   height: 1.375rem;
   overflow: hidden;
-  border: 1.5px solid var(--pencil);
   border-radius: 50%;
   background: var(--paper);
+  box-shadow: inset 0 0 0 1.5px var(--ring);
   /* The fill is the information. So it stays in the high contrast mode of the computer, and on paper. */
   forced-color-adjust: none;
   print-color-adjust: exact;
@@ -22,19 +23,19 @@
 }
 
 .one::before {
-  top: -1px;
+  top: 0;
 }
 
 .five::before {
-  top: 46%;
+  top: 50%;
 }
 
 .ten::before {
-  top: 78%;
+  top: 75%;
 }
 
 .missed {
-  border-color: var(--rule);
+  --ring: var(--rule);
 }
 
 .missed::before {

@@ -1,5 +1,5 @@
 import { type CSSProperties, Fragment, type KeyboardEvent, type Ref, useId } from "react";
-import { inFirstFive, LEVELS, levelOf, numberOf } from "../data/sheet.ts";
+import { inFirstFive, inTens, LEVELS, levelOf, numberOf, reach } from "../data/sheet.ts";
 import { METHODS, type Method, NAMES, type Question } from "../data/types.ts";
 import { useNarrow } from "../data/useNarrow.ts";
 import { Hinglish, Legend, Mark } from "./Mark.tsx";
@@ -71,47 +71,50 @@ function Columns(props: Props) {
   const keys = useKeys(props);
   return (
     <div className={styles.rows}>
+      <div className={styles.row} aria-hidden="true">
+        <span className={styles.head}>Questions</span>
+        <span className={styles.head}>In the first 5</span>
+      </div>
       {METHODS.map((method) => (
-        <Fragment key={method}>
+        <div className={styles.row} key={method}>
           <p className={styles.who}>
             <strong>{NAMES[method]}</strong> <span>{SAYS[method]}</span>
           </p>
-          <Count questions={questions} method={method} />
-        </Fragment>
+          <Count questions={questions} method={method} headed />
+        </div>
       ))}
-      <div
-        className={styles.columns}
-        role="toolbar"
-        aria-label="The questions"
-        style={{ "--questions": questions.length } as CSSProperties}
-        onKeyDown={keys}
-      >
-        {questions.map((question, place) => {
-          const number = numberOf(question);
-          const isOpen = place === at;
-          // The number of the open question needs room, so a printed number directly beside it goes.
-          const printed = (place === 0 || number % LINE === 0) && Math.abs(place - at) > 1;
-          return (
-            <button
-              type="button"
-              key={question.id}
-              className={styles.column}
-              style={{ "--place": place } as CSSProperties}
-              tabIndex={isOpen ? 0 : -1}
-              aria-pressed={isOpen}
-              aria-label={`${nameOf(question)}. ${METHODS.map((m) => `${NAMES[m]}: ${placeOf(question, m)}`).join(", ")}`}
-              onClick={() => open(place, true)}
-            >
-              {METHODS.map((method) => (
-                <Mark key={method} level={levelOf(question.methods[method].place)} />
-              ))}
-              <span className={styles.number}>
-                {question.lang === "hinglish" && <Hinglish said={false} />}
-                {(isOpen || printed) && <span>{number}</span>}
-              </span>
-            </button>
-          );
-        })}
+      <div className={styles.columns} role="toolbar" aria-label="The questions" onKeyDown={keys}>
+        {inTens(questions).map((ten, part) => (
+          <div className={styles.ten} key={ten[0]?.id}>
+            {ten.map((question, n) => {
+              const place = part * LINE + n;
+              const isOpen = place === at;
+              return (
+                <button
+                  type="button"
+                  key={question.id}
+                  className={styles.column}
+                  style={{ "--place": place } as CSSProperties}
+                  tabIndex={isOpen ? 0 : -1}
+                  aria-pressed={isOpen}
+                  aria-label={`${nameOf(question)}. ${METHODS.map((m) => `${NAMES[m]}: ${placeOf(question, m)}`).join(", ")}`}
+                  onClick={() => open(place, true)}
+                >
+                  <span className={styles.number}>
+                    {isOpen && <b>{numberOf(question)}</b>}
+                    {question.lang === "hinglish" && <Hinglish said={false} />}
+                  </span>
+                  {METHODS.map((method) => (
+                    <Mark key={method} level={levelOf(question.methods[method].place)} />
+                  ))}
+                </button>
+              );
+            })}
+            <span className={styles.reach} aria-hidden="true">
+              {reach(ten, "\u2013")}
+            </span>
+          </div>
+        ))}
       </div>
     </div>
   );
@@ -155,13 +158,14 @@ function Blocks(props: Props) {
   );
 }
 
-function Count({ questions, method }: { questions: Question[]; method: Method }) {
+/** Under a head that says "in the first 5" only a screen reader needs to hear it again. */
+function Count({ questions, method, headed }: { questions: Question[]; method: Method; headed?: boolean }) {
   return (
     <p className={styles.count}>
       <span>
         <b>{inFirstFive(questions, method)}</b> of {questions.length}
       </span>{" "}
-      <span>in the first 5</span>
+      <span className={headed ? "unseen" : undefined}>in the first 5</span>
     </p>
   );
 }

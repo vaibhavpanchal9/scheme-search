@@ -94,6 +94,9 @@ page gives no count.
   because it needs Chrome. The first version of its check of the high contrast mode passed while the search
   box could not be read. A picture showed it. Then the check was made stricter, and it failed until the page
   was right.
+- **The lines of the answer sheet** jumped by up to one pixel at the edges of its cells. No check saw it, but
+  Vaibhav did, in a picture. Now the same script also measures the lines in a picture, on four kinds of
+  screens. It fails for the old sheet.
 
 ## What is not tested
 

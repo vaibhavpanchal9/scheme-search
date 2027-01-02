@@ -23,5 +23,15 @@ export function inFirstFive(questions: Question[], method: Method): number {
 /** In the order of their numbers. In the file the questions that were written again stand at the end. */
 export const inOrder = (questions: Question[]) => [...questions].sort((a, b) => numberOf(a) - numberOf(b));
 
+/** Questions 31 to 40, 41 to 50, and so on. */
+export function inTens(questions: Question[]): Question[][] {
+  const tens: Question[][] = [];
+  for (let from = 0; from < questions.length; from += 10) tens.push(questions.slice(from, from + 10));
+  return tens;
+}
+
+export const reach = (ten: Question[], to = " to ") =>
+  `${numberOf(ten[0] as Question)}${to}${numberOf(ten[ten.length - 1] as Question)}`;
+
 /** "q037" is question 37. */
 export const numberOf = (question: Question) => Number(question.id.slice(1));

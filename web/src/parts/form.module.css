@@ -1,4 +1,10 @@
 .form {
+  /* The grid of the page, in whole pixels. From the right: the counts, then seven tens of questions, and the
+     names get what is left. All dividing lines stand on it. */
+  --tail: 5.25rem;
+  --column: 0.5rem;
+  --ten: calc(10 * var(--column) + 5px);
+  --side: calc(100% - var(--tail) - 7 * var(--ten));
   position: relative;
   max-width: 84rem;
   margin: 0 auto;
@@ -18,10 +24,10 @@
 /* One part of the form: what it is about in the printed cell, and next to it what is written there. */
 .part {
   display: grid;
-  grid-template-columns: 19rem minmax(0, 1fr);
+  grid-template-columns: calc(var(--side) + var(--ten)) minmax(0, 1fr);
   margin-top: 2.5rem;
   border: 1.5px solid var(--rule);
-  background: linear-gradient(90deg, var(--screen) 19rem, var(--paper) 19rem);
+  background: linear-gradient(90deg, var(--screen) calc(var(--side) + var(--ten)), var(--paper) 0);
 }
 
 /* It stays in sight next to a long list. */
@@ -29,7 +35,7 @@
   position: sticky;
   top: 0;
   align-self: start;
-  padding: 1.5rem;
+  padding: 1.5rem 1rem;
 }
 
 .side > * + * {
@@ -40,6 +46,24 @@
   padding: 1.5rem;
 }
 
+@media (min-width: 72em) {
+  .form {
+    --column: 0.625rem;
+  }
+}
+
+@media (min-width: 80em) {
+  .form {
+    --column: 0.75rem;
+  }
+}
+
+@media (min-width: 85em) {
+  .form {
+    --column: 0.8125rem;
+  }
+}
+
 @media (max-width: 63.99em) {
   .part {
     grid-template-columns: minmax(0, 1fr);
@@ -48,6 +72,7 @@
 
   .side {
     position: static;
+    padding: 1.5rem;
     background: var(--screen);
   }
 }

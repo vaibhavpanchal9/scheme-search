@@ -10,6 +10,7 @@
 //     the side, and every control is large enough for a finger
 //   - on a laptop: everything from the headline to the search box is on the first screen
 //   - the answer sheet: a click anywhere in a column opens its question, and marks it in all four rows
+//   - with a ruler: its lines go straight through, on four kinds of screens, and no number crosses a line
 //   - with the keyboard alone: every control is reached, shows the focus, and works
 //   - with "reduce motion": nothing moves
 //   - in the high contrast mode: a full bubble and the dots of the chart stand out from the background
@@ -188,6 +189,63 @@ async function withTheMouse() {
   await page.context().close();
 }
 
+/** The sheet is straight. What is drawn in two ways can jump where they meet, so the lines are measured in a picture. */
+async function withARuler() {
+  for (const deviceScaleFactor of [1, 1.25, 1.5, 2]) {
+    const page = await open(WIDTHS.laptop, { motion: "reduce", deviceScaleFactor });
+    await settled(page);
+    const picture = (await page.screenshot()).toString("base64");
+    const { lines, whole, edges } = await page.evaluate(
+      async ([code, columns]) => {
+        const image = await createImageBitmap(new Blob([Uint8Array.from(atob(code), (one) => one.charCodeAt(0))]));
+        const canvas = new OffscreenCanvas(image.width, image.height).getContext("2d");
+        canvas.drawImage(image, 0, 0);
+        const buttons = [...document.querySelectorAll(columns)].map((one) => one.getBoundingClientRect());
+        const bar = document.querySelector(columns).closest('[role="toolbar"]');
+        const sheet = bar.parentElement.getBoundingClientRect();
+        const [top, bottom] = [sheet.top + 2, sheet.bottom - 2].map((one) => Math.round(one * devicePixelRatio));
+        // Here stand no words and no bubbles: with the names, beside two columns, and with the counts.
+        const places = [sheet.left + 6, buttons[10].left + 0.5, buttons.at(-1).left + 0.5, sheet.right - 5];
+        const first = [document.querySelector("main li"), bar, document.querySelector('input[type="search"]')];
+        return {
+          lines: places.map((x) => {
+            const { data } = canvas.getImageData(x * devicePixelRatio, top, 1, bottom - top);
+            const heights = [...Array(bottom - top).keys()].filter((y) => data[4 * y] - data[4 * y + 1] > 100);
+            return heights.filter((y, n) => y !== heights[n - 1] + 1).join(" ");
+          }),
+          whole: buttons.every(({ width }) => Math.abs(width - Math.round(width)) < 0.01),
+          edges: first.map((one) => one.getBoundingClientRect().left),
+        };
+      },
+      [picture, COLUMNS],
+    );
+    const screen = `ruler, ${deviceScaleFactor}x`;
+    expect(
+      new Set(lines).size === 1 && lines[0].split(" ").length === 4,
+      `${screen}: the four lines go straight through ${new Set(lines).size > 1 ? lines.join(" | ") : ""}`,
+    );
+    expect(whole, `${screen}: every column is whole pixels wide`);
+    expect(
+      Math.max(...edges) - Math.min(...edges) < 1,
+      `${screen}: the sentences, the columns and the search box begin at ${edges.join(", ")}`,
+    );
+    const columns = page.locator(COLUMNS);
+    const over = [];
+    for (const at of [0, 9, 10, (await columns.count()) - 1]) {
+      await columns.nth(at).click();
+      const inside = await columns.nth(at).evaluate((one) => {
+        const around = one.parentElement.getBoundingClientRect();
+        const number = [...one.querySelectorAll("*")].findLast((part) => /^\d+$/.test(part.textContent));
+        const { left, right } = number.getBoundingClientRect();
+        return left >= around.left && right <= around.right;
+      });
+      if (!inside) over.push(at + 1);
+    }
+    expect(over.length === 0, `${screen}: the number of the open question crosses no line ${over.join(", ")}`);
+    await page.context().close();
+  }
+}
+
 /** The sheet on a phone. */
 async function onAPhone() {
   const phone = await open(WIDTHS.phone);
@@ -363,6 +421,7 @@ try {
   await Promise.all([
     ...Object.entries(WIDTHS).map(pictures),
     withTheMouse(),
+    withARuler(),
     onAPhone(),
     withTheKeyboard(),
     withLessMotion(),
