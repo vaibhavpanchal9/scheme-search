@@ -910,3 +910,10 @@ change that.
   place stays as it is and no label is changed. The README may name such cases.
 
 **7. When Vaibhav sees the results of dev.** From this entry on, as entry (33) says.
+
+## 2027-01-02 (39): how the questions were prepared (adds to entries 16 and 37)
+
+Written before any search has run on a test question. In the words of Vaibhav:
+
+The questions were prepared outside the tool and entered afterwards. So the tool did not hide the text while
+they were written. Before the freeze all 100 questions passed the same check of the wording.
